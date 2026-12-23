@@ -57,7 +57,7 @@ Les six reprises mesurées le matin du 23 décembre 2026, entre le moment où l'
 
 - [nova.ezagroup.fr/version](https://nova.ezagroup.fr/version) montre la version en ligne et les derniers changements.
 - [Les nouveautés](https://nova.ezagroup.fr/nouveautes) racontent ce qui compte vraiment.
-- [Les étapes publiées ici](../../../releases) portent une **date**, pas un numéro.
+- [Les grandes étapes](../CHANGELOG.md) portent une **date**, pas un numéro.
 
 ---
 

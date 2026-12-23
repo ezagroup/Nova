@@ -14,7 +14,7 @@
 | <a href="https://lavalink-2.ezagroup.org"><picture><source media="(prefers-color-scheme: dark)" srcset="../marque/nova-lavalink-2-blanc.svg"><img src="../marque/nova-lavalink-2-noir.svg" height="30" alt="Nova Lavalink 2"></picture></a> | Virginie, États-Unis | [lavalink-2.ezagroup.org](https://lavalink-2.ezagroup.org) |
 | <a href="https://lavalink-3.ezagroup.org"><picture><source media="(prefers-color-scheme: dark)" srcset="../marque/nova-lavalink-3-blanc.svg"><img src="../marque/nova-lavalink-3-noir.svg" height="30" alt="Nova Lavalink 3"></picture></a> | Ohio, États-Unis | [lavalink-3.ezagroup.org](https://lavalink-3.ezagroup.org) |
 
-Les trois ensemble : [status-lavalink.ezagroup.org](https://status-lavalink.ezagroup.org). [Comment lire ces pages](../statut/serveurs-de-musique.md)
+Les trois ensemble : [status-lavalink.ezagroup.org](https://status-lavalink.ezagroup.org). À qui sont-ils ? [La page officielle](../marque/nova-lavalink.md). [Comment lire ces pages](../statut/serveurs-de-musique.md)
 
 ## Pourquoi trois, et à trois endroits ?
 

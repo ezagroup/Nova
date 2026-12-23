@@ -50,6 +50,7 @@ Dans la même carte, touche **Vérifier un lien** et colle l'adresse, ou tout le
 | **Site** | https://nova.ezagroup.fr |
 | **Serveur support** | https://discord.gg/rjuRmGbFrP |
 | **Ce dépôt** | https://github.com/ezagroup/Nova |
+| **Serveurs de musique** | https://status-lavalink.ezagroup.org ([page officielle](../marque/nova-lavalink.md)) |
 
 ## Si on te demande un accès admin
 

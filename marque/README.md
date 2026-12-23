@@ -56,7 +56,7 @@ C'est **la comète claire**, choisie par le vote de la communauté le 23 décemb
 
 ## Nova Lavalink
 
-Le logo officiel des serveurs de musique de Nova et d'EZA GROUP.
+Le logo officiel des serveurs de musique de Nova et d'EZA GROUP. **[Lire la page officielle](nova-lavalink.md)** : à qui sont ces serveurs, et comment les vérifier.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="nova-lavalink-blanc.svg"><img src="nova-lavalink-noir.svg" height="64" alt="Le logo Nova Lavalink"></picture>
 

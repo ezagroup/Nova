@@ -31,6 +31,9 @@ Chaque serveur a la sienne, avec **son** numéro, **son** emplacement et **son**
 | **2** | Virginie, États-Unis | [lavalink-2.ezagroup.org](https://lavalink-2.ezagroup.org) |
 | **3** | Ohio, États-Unis | [lavalink-3.ezagroup.org](https://lavalink-3.ezagroup.org) |
 
+> [!TIP]
+> Envie de les mettre en panne, pour de faux ? [Prends les commandes](https://nova.ezagroup.fr/nouveautes/Serveurs3#essai) sur le site.
+
 ## Les tests de lecture
 
 Toutes les dix minutes, chaque serveur s'interroge lui-même :

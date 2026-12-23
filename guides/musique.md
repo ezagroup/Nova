@@ -42,7 +42,7 @@ Rejoins un salon vocal et tape `/play`, suivi d'un titre, d'un artiste ou d'un l
 
 Plus de détails : [la radio](radio.md), [les playlists](playlists.md), [les paroles](paroles.md) et [le dépannage](depannage-musique.md).
 
-[![Nova Lavalink](https://img.shields.io/badge/Nova_Lavalink-0e0f13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iNCIgZmlsbD0id2hpdGUiLz48L3N2Zz4%3D)](https://status-lavalink.ezagroup.org)
+[![Nova Lavalink](https://img.shields.io/badge/Nova_Lavalink-3a3d52?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iNCIgZmlsbD0id2hpdGUiLz48L3N2Zz4%3D)](https://status-lavalink.ezagroup.org)
 
 Envie de savoir ce qui se passe derrière ? [La musique, vue de l'intérieur](../coulisses/musique.md) et [les trois serveurs Lavalink](../coulisses/serveurs-lavalink.md).
 

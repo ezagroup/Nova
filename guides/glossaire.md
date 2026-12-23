@@ -50,7 +50,7 @@ Un mot t'échappe ? Il est sûrement ici.
 | **Incident** | Un problème suivi par l'équipe. [Les étapes](../statut/incidents.md) |
 | **Latence** | Le temps d'un aller-retour. Plus c'est petit, mieux c'est |
 | **Lavalink** | Le programme qui fabrique le son. [Les serveurs](../coulisses/serveurs-lavalink.md) |
-| **Nova Lavalink** | Le nom et le logo de nos trois serveurs Lavalink à nous. [![Nova Lavalink](https://img.shields.io/badge/Nova_Lavalink-0e0f13?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iNCIgZmlsbD0id2hpdGUiLz48L3N2Zz4%3D)](https://status-lavalink.ezagroup.org) |
+| **Nova Lavalink** | Le nom et le logo de nos trois serveurs Lavalink à nous. [![Nova Lavalink](https://img.shields.io/badge/Nova_Lavalink-3a3d52?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iNCIgZmlsbD0id2hpdGUiLz48L3N2Zz4%3D)](https://status-lavalink.ezagroup.org) |
 | **ms** | Milliseconde : un millième de seconde |
 | **Redémarrage** | Nova s'arrête et repart, en quelques secondes |
 | **Requête** | Une question posée à un site ou à un programme |

@@ -1,6 +1,6 @@
 # Les guides de Nova
 
-Quinze guides courts. Commence par [Bien démarrer](demarrer.md), et ouvre les autres quand tu en as besoin.
+Seize guides courts. Commence par [Bien démarrer](demarrer.md), et ouvre les autres quand tu en as besoin.
 
 ### Commencer
 
@@ -41,5 +41,6 @@ Quinze guides courts. Commence par [Bien démarrer](demarrer.md), et ouvre les a
 | [**Premium**](premium.md) | Comparer le gratuit et le Premium |
 | [**Questions fréquentes**](faq.md) | Les solutions aux problèmes courants |
 | [**Reconnaître la vraie équipe**](arnaques.md) | Vérifier quelqu'un et éviter les arnaques |
+| [**Comment fonctionne Nova**](fonctionnement.md) | La musique, l'IA et la sécurité vues de l'intérieur, avec des schémas |
 
 La référence, toujours à jour, c'est la [documentation du site](https://nova.ezagroup.fr/docs).

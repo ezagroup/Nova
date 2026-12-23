@@ -38,7 +38,7 @@ Change ton mot de passe Discord, active la double authentification, puis prévie
 
 <div align="center">
 
-[← Questions fréquentes](faq.md) · [Tous les guides](README.md)
+[← Questions fréquentes](faq.md) · [Tous les guides](README.md) · [Comment fonctionne Nova →](fonctionnement.md)
 
 <sub><a href="https://nova.ezagroup.fr/docs/verifier-equipe">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

@@ -4,6 +4,9 @@ De quoi parler de Nova avec les bonnes images.
 
 ## Les badges « Propulsé par Nova »
 
+**Pour qui ?** Les gens qui utilisent Nova sur leur serveur et qui ont aussi un site internet ou une page GitHub.
+**Où ?** Sur ce site, souvent en bas de page. Un clic mène à Nova. Ça ne se met pas dans Discord, et c'est facultatif.
+
 | Aperçu | Fichier | Pour |
 |:-:|---|---|
 | <img src="badge-couleur.png" height="44" alt=""> | [badge-couleur.png](badge-couleur.png) | Tous les fonds |

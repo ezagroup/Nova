@@ -136,6 +136,7 @@ Le guide complet est ici : [Bien démarrer](guides/demarrer.md).
 | [**Premium**](guides/premium.md) | Comparer le gratuit et le Premium |
 | [**Questions fréquentes**](guides/faq.md) | Les solutions aux problèmes courants |
 | [**Reconnaître la vraie équipe**](guides/arnaques.md) | Vérifier quelqu'un et éviter les arnaques |
+| [**Comment fonctionne Nova**](guides/fonctionnement.md) | La musique, l'IA et la sécurité vues de l'intérieur, avec des schémas |
 
 Ces guides vont à l'essentiel. La référence, toujours à jour, c'est la [documentation du site](https://nova.ezagroup.fr/docs).
 
@@ -155,13 +156,21 @@ Ces guides vont à l'essentiel. La référence, toujours à jour, c'est la [docu
 
 <br>
 
-## Tu utilises Nova ? Montre-le
+## Tu as un site ? Affiche que tu utilises Nova
 
 <div align="center">
 <img src="marque/badge-couleur.png" height="44" alt="Propulsé par Nova"> <img src="marque/badge-sombre.png" height="44" alt="Propulsé par Nova"> <img src="marque/badge-clair.png" height="44" alt="Propulsé par Nova">
 </div>
 
-Ces badges sont pour ton site ou ton serveur. Tu les trouves, avec le logo, dans [le dossier marque](marque/README.md).
+Ton serveur Discord utilise Nova, et tu as aussi un **site internet** ou une page GitHub ? Tu peux y coller une de ces images, par exemple en bas de page. Un clic dessus mène à Nova. Ça ne se met pas dans Discord, et c'est facultatif.
+
+[Copier le code à coller](marque/README.md)
+
+<br>
+
+## Comment ça marche, à l'intérieur ?
+
+Où joue la musique, ce que fait l'IA avant de répondre, ce qui se passe pendant une panne : tout est expliqué avec des schémas dans [**Comment fonctionne Nova**](guides/fonctionnement.md).
 
 <br>
 

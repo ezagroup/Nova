@@ -38,6 +38,8 @@ Rejoins un salon vocal et tape `/play`, suivi d'un titre, d'un artiste ou d'un l
 | `/radio` | Écoute une radio en direct |
 | `/24-7` | Garde Nova dans le vocal, même sans musique |
 
+Envie de savoir ce qui se passe derrière ? [Comment fonctionne la musique](fonctionnement.md#la-musique).
+
 ---
 
 <div align="center">

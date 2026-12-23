@@ -14,6 +14,21 @@
 
 Ce n'est pas un audit mené par un cabinet indépendant. La méthode, les résultats et les limites sont publiés pour que chacun puisse juger.
 
+## Nova en bref
+
+Nova est un bot Discord en français, avec son site. Le bot et le site forment un seul programme, entouré de services spécialisés.
+
+<img src="../images/audit-perimetre.png" alt="Carte de Nova : les membres, le bot et le site, puis les données, la musique, l'IA et les paiements, avec le résultat de chaque contrôle" width="100%">
+
+| Partie | Contenu | Ce qui a été contrôlé |
+| --- | --- | --- |
+| Bot | 87 commandes, plus de 110 000 lignes de Python | Droits, panneaux, commandes internes, liens, images |
+| Site | nova.ezagroup.fr, 98 adresses contrôlées | Connexion, espace client, formulaires, pages publiques |
+| Musique | Deux serveurs Lavalink | Mot de passe, droits du programme |
+| IA | Google Gemini, Groq en secours | Outils que l'IA peut lancer, limites par personne |
+| Données | PostgreSQL, 178 tables | Accès publics, stockage des connexions, sauvegardes |
+| Paiements | Stripe | Prix, reçus, confirmations, abonnements |
+
 ## Méthode
 
 1. **Lecture du code :** droits, liens sortants, paiements, clés, dépendances et historique des versions.
@@ -23,9 +38,17 @@ Ce n'est pas un audit mené par un cabinet indépendant. La méthode, les résul
 
 <img src="../images/audit-essais.png" alt="Nombre d'essais : panneaux et boutons 3 105, tests automatiques 913, pages piégées ouvertes 363, coins 264, adresses du site 246, outils de l'IA 143, commandes sans droits 88, tickets et modération 78" width="100%">
 
+### Déroulé
+
+<img src="../images/audit-deroule.png" alt="Déroulé du 23 décembre 2026, de 13h48 à 15h22 : 11 corrections, puis 8, puis 2" width="100%">
+
 ## Résultats
 
 <img src="../images/audit-gravite.png" alt="Bot Discord : 3 graves, 5 moyennes, 7 faibles. Site : 2 moyennes, 3 faibles. Dépendances : 1 moyenne" width="100%">
+
+**Près de la moitié des failles viennent de droits mal vérifiés.** C'est donc la partie la plus testée : 1 477 boutons, menus et fenêtres ont été parcourus, jusqu'à six écrans de profondeur.
+
+<img src="../images/audit-causes.png" alt="Causes : droits mal vérifiés 10, limites absentes 4, liens et redirections 2, informations devinables 2, exécution de code 1, actions simultanées 1, bibliothèque dépassée 1" width="100%">
 
 | Gravité | Définition |
 |---|---|
@@ -63,6 +86,8 @@ La colonne « Type » suit le [classement CWE](https://cwe.mitre.org/).
 
 ### 1. Lever la sanction de quelqu'un d'autre
 
+<img src="../images/audit-sanction.png" alt="Avant, Nova ne vérifiait rien et la sanction était levée. Après, Nova vérifie les droits à l'ouverture et à chaque clic" width="100%">
+
 - **Cause :** la permission était déclarée sur une sous-commande. Discord n'applique pas ces permissions sur une sous-commande, donc la déclaration n'avait aucun effet.
 - **Correction :** Nova vérifie elle-même les droits, à l'ouverture du panneau puis à chaque clic. Lever un bannissement demande le droit de bannir.
 - **Prévention :** un test automatique échoue si une sous-commande compte seulement sur Discord pour ses droits.
@@ -78,6 +103,38 @@ La colonne « Type » suit le [classement CWE](https://cwe.mitre.org/).
 - **Cause :** 24 commandes réservées au créateur marchaient sur tous les serveurs. Certaines pouvaient bannir ou supprimer en masse.
 - **Correction :** 14 sont désactivées sur la version en ligne. Les 10 autres ne marchent plus que sur les serveurs de l'équipe Nova.
 
+## D'autres corrections en détail
+
+### Les liens et les images
+
+Nova ouvre des liens donnés par les membres, pour une image de bienvenue par exemple. Un lien pouvait la faire parler à une machine privée de l'hébergeur, et une image géante pouvait remplir sa mémoire. Chaque lien passe maintenant par le même contrôle.
+
+<img src="../images/audit-liens.png" alt="Lien reçu, destination vérifiée, taille vérifiée, puis ouverture" width="100%">
+
+### Les rôles donnés automatiquement
+
+Le règlement et l'arrivée d'un membre peuvent donner un rôle. Nova refuse maintenant de donner seule un rôle qui a des pouvoirs, comme gérer le serveur ou bannir.
+
+### Les panneaux restés ouverts
+
+Un panneau ouvert gardait les droits de la personne au moment de l'ouverture. Nova les vérifie de nouveau au clic : une personne qui perd son rôle perd ses accès aussitôt.
+
+## Le site
+
+Le bot a son propre site : documentation, annuaire, espace client et abonnements. Ses 98 adresses ont reçu 246 attaques, avec un inconnu, un faux jeton, un cookie inventé et des paramètres piégés.
+
+<img src="../images/site-documentation.png" alt="Le site de Nova, page de documentation" width="100%">
+
+| Protection | Rôle |
+| --- | --- |
+| HTTPS obligatoire (HSTS) | Personne ne lit la connexion en route |
+| Affichage dans un cadre refusé | Un autre site ne peut pas cacher Nova sous une fausse page |
+| Jetons CSRF sur les formulaires | Un autre site ne peut pas agir à la place d'une personne connectée |
+| Limites de demandes | Un robot est ralenti avant d'occuper le site |
+| Redirections contrôlées | Après la connexion, on reste toujours sur le site |
+| Connexions stockées hachées | Une copie de la base ne permet pas de se connecter |
+| Cloudflare devant le site | Les robots connus sont filtrés |
+
 ## Ce qui a résisté
 
 | Partie | Essais | Résultat |
@@ -90,6 +147,8 @@ La colonne « Type » suit le [classement CWE](https://cwe.mitre.org/).
 | Base de données | Accès publics et stockage des connexions | Aucun accès public, connexions stockées hachées |
 
 ## Sauvegardes
+
+<img src="../images/audit-sauvegardes.png" alt="Retour en arrière possible : 6 heures avant, 7 jours depuis le 23 décembre" width="100%">
 
 | | Avant | Depuis le 23 décembre |
 |---|---|---|
@@ -116,5 +175,7 @@ La marche à suivre est dans [SECURITY.md](../SECURITY.md). Merci de ne pas ouvr
 [Accueil](../README.md) · [La sécurité, vue de l'intérieur](../coulisses/securite.md)
 
 <sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
+
+<img src="../images/pied.png" alt="Un service EZA Group, créé par Harven" width="100%">
 
 </div>

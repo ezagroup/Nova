@@ -1,6 +1,6 @@
 # Les guides de Nova
 
-Seize guides courts. Commence par [Bien démarrer](demarrer.md), et ouvre les autres quand tu en as besoin.
+Dix-sept guides. Commence par [Bien démarrer](demarrer.md), et ouvre les autres quand tu en as besoin.
 
 ### Commencer
 
@@ -9,6 +9,7 @@ Seize guides courts. Commence par [Bien démarrer](demarrer.md), et ouvre les au
 | [**Bien démarrer**](demarrer.md) | Installer Nova et faire les premiers réglages |
 | [**Permissions**](permissions.md) | Ce dont Nova a besoin, et pourquoi |
 | [**Les commandes**](commandes.md) | Celles à connaître, rangées par sujet |
+| [**Toutes les commandes**](toutes-les-commandes.md) | La liste complète |
 
 ### Écouter et discuter
 

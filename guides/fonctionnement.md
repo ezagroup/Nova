@@ -134,11 +134,14 @@ Les réglages exacts qui déclenchent une protection ne sont pas écrits ici : �
 
 ## Les mises à jour
 
-Nova est mise à jour souvent, presque sans coupure :
+Pas de V1 ni de V2 : Nova est mise à jour **en continu**, parfois plusieurs fois par jour, même pendant que tu écoutes de la musique.
 
 1. La nouvelle version démarre **à côté** de l'ancienne, qui continue de répondre.
 2. Quand elle est prête, elle prend la main.
 3. L'ancienne s'en aperçoit en quelques secondes et arrête de répondre. Jamais deux réponses à la fois.
+4. La musique reprend au même endroit, en général en **moins de 3 secondes**.
+
+Les vraies mesures et le détail : [des mises à jour en continu](../projet/mises-a-jour.md).
 
 Avant chaque mise en ligne, **plus de 800 vérifications automatiques** passent sur Nova. La version en cours est sur [nova.ezagroup.fr/version](https://nova.ezagroup.fr/version).
 
@@ -152,7 +155,7 @@ Avant chaque mise en ligne, **plus de 800 vérifications automatiques** passent 
 
 <div align="center">
 
-[← Reconnaître la vraie équipe](arnaques.md) · [Tous les guides](README.md)
+[← Reconnaître la vraie équipe](arnaques.md) · [Tous les guides](README.md) · [Les coulisses →](../coulisses/README.md)
 
 <sub><a href="https://nova.ezagroup.fr/docs/fonctionnement">La même page sur le site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

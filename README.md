@@ -11,7 +11,7 @@
 
 **Musique, IA, sécurité, tickets et économie. En français, gratuit, et réglé en quelques clics.**
 
-[Documentation](https://nova.ezagroup.fr/docs) · [Commandes](https://nova.ezagroup.fr/docs/commandes) · [Nouveautés](https://nova.ezagroup.fr/nouveautes) · [Offres](https://nova.ezagroup.fr/offres) · [Équipe](https://nova.ezagroup.fr/equipe) · [Idées](https://nova.ezagroup.fr/idees)
+[Documentation](https://nova.ezagroup.fr/docs) · [Commandes](https://nova.ezagroup.fr/docs/commandes) · [Nouveautés](https://nova.ezagroup.fr/nouveautes) · [Offres](https://nova.ezagroup.fr/offres) · [Équipe](https://nova.ezagroup.fr/equipe) · [Idées](https://nova.ezagroup.fr/idees) · [English](README.en.md)
 
 </div>
 
@@ -104,6 +104,7 @@ Le guide complet est ici : [Bien démarrer](guides/demarrer.md).
 | [**Bien démarrer**](guides/demarrer.md) | Installer Nova et faire les premiers réglages |
 | [**Permissions**](guides/permissions.md) | Ce dont Nova a besoin, et pourquoi |
 | [**Les commandes**](guides/commandes.md) | Celles à connaître, rangées par sujet |
+| [**Toutes les commandes**](guides/toutes-les-commandes.md) | La liste complète |
 
 ### Écouter et discuter
 
@@ -168,9 +169,20 @@ Ton serveur Discord utilise Nova, et tu as aussi un **site internet** ou une pag
 
 <br>
 
-## Comment ça marche, à l'intérieur ?
+## Un projet en mouvement
 
-Où joue la musique, ce que fait l'IA avant de répondre, ce qui se passe pendant une panne : tout est expliqué avec des schémas dans [**Comment fonctionne Nova**](guides/fonctionnement.md).
+<a href="projet/en-chiffres.md"><img src="images/chiffres.png" alt="Nova en chiffres" width="100%"></a>
+
+**Il n'y a ni V1, ni V2.** Nova est mise à jour en continu, parfois plusieurs fois par jour, et tous les serveurs en profitent en même temps. Elle peut donc redémarrer pendant que tu écoutes de la musique : elle reprend au même endroit, en général en moins de 3 secondes. [Comment c'est possible](projet/mises-a-jour.md).
+
+| Pour aller plus loin | |
+|---|---|
+| [**L'arborescence**](projet/arborescence.md) | De quoi Nova est faite, partie par partie |
+| [**Les coulisses**](coulisses/README.md) | Comment marchent la musique, l'IA, la sécurité, les tickets, les coins et le site |
+| [**L'histoire**](projet/histoire.md) | Du premier jour à aujourd'hui |
+| [**La feuille de route**](projet/feuille-de-route.md) | Les idées de la communauté |
+| [**La galerie**](projet/galerie.md) | Tous les écrans |
+| [**Toutes les commandes**](guides/toutes-les-commandes.md) | La liste complète |
 
 <br>
 

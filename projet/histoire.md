@@ -1,0 +1,54 @@
+<img src="../images/entete-histoire.png" alt="L'histoire de Nova" width="100%">
+
+# L'histoire de Nova
+
+Du premier enregistrement à aujourd'hui, d'après l'historique du projet et [les nouveautés du site](https://nova.ezagroup.fr/nouveautes).
+
+```mermaid
+timeline
+    8 décembre 2025 : Premier enregistrement
+    Hiver et printemps 2026 : Premières corrections
+    24 octobre 2026 : Le grand redémarrage
+    25 octobre 2026 : Le site ouvre
+    24 novembre 2026 : La pause
+    19 décembre 2026 : Le retour
+    23 décembre 2026 : La très grosse mise à jour
+```
+
+## 2025 · Le début
+
+**8 décembre.** Le premier enregistrement du projet.
+
+## Printemps 2026 · Tenir debout
+
+De février à avril, peu de changements, surtout de la solidité : mieux se connecter à Discord, mieux tenir la musique.
+
+## Octobre 2026 · Le grand redémarrage
+
+En moins d'une semaine, plus de 130 mises à jour.
+
+- **25 octobre** : [le site ouvre](https://nova.ezagroup.fr/nouveautes/x5023rYZ6), avec sa documentation et sa page de statut.
+- **26 octobre** : [`/config`](https://nova.ezagroup.fr/nouveautes/EO4cgdhV3) réunit tous les réglages, [`/securite`](https://nova.ezagroup.fr/nouveautes/svSEInP0T) et [`/logs`](https://nova.ezagroup.fr/nouveautes/jhF9Kjj5m) sont refaits, et l'IA [répond en 1 à 3 secondes](https://nova.ezagroup.fr/nouveautes/edroXD9Q2).
+- **27 octobre** : les radios, les profils, [`/bump`](https://nova.ezagroup.fr/nouveautes/K1IZrpDMz), et [on peut parler à Nova à voix haute](https://nova.ezagroup.fr/nouveautes/MG9ql97Di).
+
+## Novembre 2026 · La pause
+
+- **23 novembre** : [Nova prépare son retour](https://nova.ezagroup.fr/nouveautes/N6LJ7uJZI).
+- **24 novembre** : Nova est [temporairement suspendue](https://nova.ezagroup.fr/nouveautes/YOrx1VPN0). On ne le cache pas : un projet, ça a aussi des moments d'arrêt.
+
+## Décembre 2026 · Le retour
+
+- **19 décembre** : [la grosse mise à jour](https://nova.ezagroup.fr/nouveautes/Maj19Dec6). Musique plus fiable, site refait, musique en direct.
+- **21 décembre** : [Nova Verified](https://nova.ezagroup.fr/nouveautes/Verif26NV), pour reconnaître les membres et les serveurs actifs.
+- **22 décembre** : [deux serveurs de musique](https://nova.ezagroup.fr/nouveautes/Serveurs2) qui se remplacent.
+- **23 décembre** : [la très grosse mise à jour](https://nova.ezagroup.fr/nouveautes/Maj23Dec6). IA, coins, tickets, sécurité, site : presque tout est refait. Et ce dépôt devient public.
+
+---
+
+<div align="center">
+
+[← Des mises à jour en continu](mises-a-jour.md) · [Tout le dossier](README.md) · [La feuille de route →](feuille-de-route.md)
+
+<sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
+
+</div>

@@ -48,6 +48,8 @@ C'est **la comète claire**, choisie par le vote de la communauté le 23 décemb
 |---|---|
 | [SVG rond](logo.svg) | Un site, une page, n'importe quelle taille |
 | [PNG carré](logo.png) | Une photo de profil |
+| [Avec le nom, fond sombre](nova-nom-fond-sombre.svg) · [fond clair](nova-nom-fond-clair.svg) | Un en-tête, une affiche |
+| [Comète blanche](nova-comete-blanche.svg) · [comète noire](nova-comete-noire.svg) | Posée seule sur un fond uni |
 
 - **Oui** : le montrer pour parler de Nova, avec un peu d'espace autour.
 - **Non** : le modifier, changer ses couleurs, ou l'utiliser pour un autre bot.

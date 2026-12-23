@@ -4,10 +4,10 @@
 
 <br><br>
 
-[![Site officiel](https://img.shields.io/badge/Site_officiel-nova.ezagroup.fr-35d7ee?style=for-the-badge&labelColor=0b0c14)](https://nova.ezagroup.fr)
-[![Ajouter Nova](https://img.shields.io/badge/Ajouter_Nova-Discord-9b7bff?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0c14)](https://discord.com/oauth2/authorize?client_id=1536363240936833055&scope=bot+applications.commands&permissions=8)
-[![Support](https://img.shields.io/badge/Support-Serveur_officiel-ea7df5?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0c14)](https://discord.gg/rjuRmGbFrP)
-[![Statut](https://img.shields.io/badge/Statut-En_direct-4ade80?style=for-the-badge&labelColor=0b0c14)](https://nova.ezagroup.fr/status)
+[![Site officiel](https://img.shields.io/badge/Site_officiel-nova.ezagroup.fr-f3f3f1?style=for-the-badge&labelColor=17181c)](https://nova.ezagroup.fr)
+[![Ajouter Nova](https://img.shields.io/badge/Ajouter_Nova-Discord-f3f3f1?style=for-the-badge&logo=discord&logoColor=white&labelColor=17181c)](https://discord.com/oauth2/authorize?client_id=1536363240936833055&scope=bot+applications.commands&permissions=8)
+[![Support](https://img.shields.io/badge/Support-Serveur_officiel-f3f3f1?style=for-the-badge&logo=discord&logoColor=white&labelColor=17181c)](https://discord.gg/rjuRmGbFrP)
+[![Statut](https://img.shields.io/badge/Statut-En_direct-4ade80?style=for-the-badge&labelColor=17181c)](https://nova.ezagroup.fr/status)
 
 **Musique, IA, sécurité, tickets et économie. En français, gratuit, et réglé en quelques clics.**
 

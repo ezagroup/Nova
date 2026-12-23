@@ -8,10 +8,33 @@ Des arnaqueurs se font parfois passer pour l'équipe d'un bot. Avec Nova, tu n'a
 
 ## Vérifier quelqu'un
 
-Tape `/verifier` et choisis la personne. Nova te dit si elle fait **vraiment** partie de l'équipe, et son rôle. Tu peux aussi regarder [la page de l'équipe](https://nova.ezagroup.fr/equipe).
+Tape `/verifier` et choisis la personne. Ou fais un clic droit sur elle → **Applications** → **Vérifier avec Nova**. La réponse n'est visible que par toi.
+
+```mermaid
+flowchart TB
+    A{{"/verifier"}} --> B(["Oui, c'est<br/>l'équipe Nova"])
+    A --> C["Pas dans<br/>l'équipe"]
+    A --> D(["Attention,<br/>faux compte ?"])
+    B --> E["Son grade et<br/>sa page"]
+    D --> F["Ce qui cloche,<br/>et la signaler"]
+    classDef nova fill:#9b7bff,stroke:#35d7ee,color:#ffffff,stroke-width:3px
+    classDef part fill:#15172a,stroke:#35d7ee,color:#ffffff
+    classDef ok fill:#1f6f4a,stroke:#4ade80,color:#ffffff
+    classDef stop fill:#5b2333,stroke:#ea7df5,color:#ffffff
+    class A nova
+    class B ok
+    class D stop
+    class C,E,F part
+```
+
+Ensuite, dis à Nova **ce que la personne te demande** : un code, de l'argent, un accès admin… Elle te donne la bonne réponse.
 
 > [!WARNING]
-> Un pseudo ou un rôle « Staff Nova » ne prouve rien : n'importe qui peut se les donner.
+> Un pseudo ou un rôle « Staff Nova » ne prouve rien : n'importe qui peut se les donner. Nova regarde l'identifiant Discord, qui ne se copie pas.
+
+## Vérifier un lien
+
+Dans la même carte, touche **Vérifier un lien** et colle l'adresse, ou tout le message. Nova la lit **sans l'ouvrir**, et te dit si elle est officielle. Elle vérifie aussi où mène une invitation Discord.
 
 ## Ce que l'équipe ne te demandera jamais
 

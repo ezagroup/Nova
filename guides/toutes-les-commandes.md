@@ -147,7 +147,7 @@ Les **87 commandes** de Nova, au 23 décembre 2026. Tu n'as pas à les retenir :
 | `/dmdev` | Écrit à l'équipe |  |
 | `/avis` | Donne ton avis |  |
 | `/suggestbot` | Propose une idée |  |
-| `/verifier` | Vérifie si quelqu'un est de l'équipe |  |
+| `/verifier` | Vérifie si une personne est vraiment de l'équipe Nova, ou si un lien est officiel |  |
 
 La liste toujours à jour, avec une recherche, est [sur le site](https://nova.ezagroup.fr/docs/commandes).
 

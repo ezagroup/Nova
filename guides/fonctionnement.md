@@ -1,12 +1,12 @@
-<img src="../images/entete-fonctionnement.png" alt="Comment fonctionne Nova" width="100%">
+<img src="../images/entetes/fonctionnement.png" alt="Comment fonctionne Nova" width="100%">
 
 # Comment fonctionne Nova
 
-![Python 3.11](https://img.shields.io/badge/Python_3.11-3776ab?style=flat-square&logo=python&logoColor=white) ![discord.py 2.7](https://img.shields.io/badge/discord.py_2.7-5865f2?style=flat-square&logo=discord&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8e75f0?style=flat-square&logo=googlegemini&logoColor=white) ![Groq en secours](https://img.shields.io/badge/Groq_en_secours-e0533a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDhWNEg4Ii8%2BIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIgeD0iNCIgeT0iOCIgcng9IjIiLz4gPHBhdGggZD0iTTIgMTRoMiIvPiA8cGF0aCBkPSJNMjAgMTRoMiIvPiA8cGF0aCBkPSJNMTUgMTN2MiIvPiA8cGF0aCBkPSJNOSAxM3YyIi8%2BPC9zdmc%2B) ![Lavalink 4](https://img.shields.io/badge/Lavalink_4-ff7139?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkgMThWNWwxMi0ydjEzIi8%2BIDxjaXJjbGUgY3g9IjYiIGN5PSIxOCIgcj0iMyIvPiA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE2IiByPSIzIi8%2BPC9zdmc%2B) ![Stripe](https://img.shields.io/badge/Stripe-635bff?style=flat-square&logo=stripe&logoColor=white) ![Render](https://img.shields.io/badge/Render-3a3d52?style=flat-square&logo=render&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE1IDIydi00YTQuOCA0LjggMCAwIDAtMS0zLjVjMyAwIDYtMiA2LTUuNS4wOC0xLjI1LS4yNy0yLjQ4LTEtMy41LjI4LTEuMTUuMjgtMi4zNSAwLTMuNSAwIDAtMSAwLTMgMS41LTIuNjQtLjUtNS4zNi0uNS04IDBDNiAyIDUgMiA1IDJjLS4zIDEuMTUtLjMgMi4zNSAwIDMuNUE1LjQwMyA1LjQwMyAwIDAgMCA0IDljMCAzLjUgMyA1LjUgNiA1LjUtLjM5LjQ5LS42OCAxLjA1LS44NSAxLjY1LS4xNy42LS4yMiAxLjIzLS4xNSAxLjg1djQiLz48cGF0aCBkPSJNOSAxOGMtNC41MSAyLTUtMi03LTIiLz48L3N2Zz4%3D)
+![Python 3.11](https://img.shields.io/badge/Python_3.11-3776ab?style=flat-square&logo=python&logoColor=white) ![discord.py 2.7](https://img.shields.io/badge/discord.py_2.7-5865f2?style=flat-square&logo=discord&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTYgMTQgMS41LTIuOUEyIDIgMCAwIDEgOS4yNCAxMEgyMGEyIDIgMCAwIDEgMS45NCAyLjVsLTEuNTQgNmEyIDIgMCAwIDEtMS45NSAxLjVINGEyIDIgMCAwIDEtMi0yVjVhMiAyIDAgMCAxIDItMmgzLjlhMiAyIDAgMCAxIDEuNjkuOWwuODEgMS4yYTIgMiAwIDAgMCAxLjY3LjlIMThhMiAyIDAgMCAxIDIgMnYyIi8%2BPC9zdmc%2B) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8e75f0?style=flat-square&logo=googlegemini&logoColor=white) ![Groq en secours](https://img.shields.io/badge/Groq_en_secours-e0533a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDhWNEg4Ii8%2BIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIgeD0iNCIgeT0iOCIgcng9IjIiLz4gPHBhdGggZD0iTTIgMTRoMiIvPiA8cGF0aCBkPSJNMjAgMTRoMiIvPiA8cGF0aCBkPSJNMTUgMTN2MiIvPiA8cGF0aCBkPSJNOSAxM3YyIi8%2BPC9zdmc%2B) ![Lavalink 4](https://img.shields.io/badge/Lavalink_4-ff7139?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkgMThWNWwxMi0ydjEzIi8%2BIDxjaXJjbGUgY3g9IjYiIGN5PSIxOCIgcj0iMyIvPiA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE2IiByPSIzIi8%2BPC9zdmc%2B) ![Stripe](https://img.shields.io/badge/Stripe-635bff?style=flat-square&logo=stripe&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-f38020?style=flat-square&logo=cloudflare&logoColor=white) ![Render](https://img.shields.io/badge/Render-3a3d52?style=flat-square&logo=render&logoColor=white) ![Better Stack](https://img.shields.io/badge/Better_Stack-4f46b8?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTcgMTh2LTZhNSA1IDAgMSAxIDEwIDB2NiIvPiA8cGF0aCBkPSJNNSAyMWExIDEgMCAwIDAgMSAxaDEyYTEgMSAwIDAgMCAxLTF2LTFhMiAyIDAgMCAwLTItMkg3YTIgMiAwIDAgMC0yIDJ6Ii8%2BIDxwYXRoIGQ9Ik0yMSAxMmgxIi8%2BIDxwYXRoIGQ9Ik0xOC41IDQuNSAxOCA1Ii8%2BIDxwYXRoIGQ9Ik0yIDEyaDEiLz4gPHBhdGggZD0iTTEyIDJ2MSIvPiA8cGF0aCBkPSJtNC45MjkgNC45MjkuNzA3LjcwNyIvPiA8cGF0aCBkPSJNMTIgMTJ2NiIvPjwvc3ZnPg%3D%3D) ![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE1IDIydi00YTQuOCA0LjggMCAwIDAtMS0zLjVjMyAwIDYtMiA2LTUuNS4wOC0xLjI1LS4yNy0yLjQ4LTEtMy41LjI4LTEuMTUuMjgtMi4zNSAwLTMuNSAwIDAtMSAwLTMgMS41LTIuNjQtLjUtNS4zNi0uNS04IDBDNiAyIDUgMiA1IDJjLS4zIDEuMTUtLjMgMi4zNSAwIDMuNUE1LjQwMyA1LjQwMyAwIDAgMCA0IDljMCAzLjUgMyA1LjUgNiA1LjUtLjM5LjQ5LS42OCAxLjA1LS44NSAxLjY1LS4xNy42LS4yMiAxLjIzLS4xNSAxLjg1djQiLz48cGF0aCBkPSJNOSAxOGMtNC41MSAyLTUtMi03LTIiLz48L3N2Zz4%3D)
 
 Ce qui se passe quand tu tapes une commande, expliqué simplement. Le code reste privé, mais l'idée générale est ici.
 
-[Vue d'ensemble](#vue-densemble) · [Musique](#la-musique) · [IA](#lia) · [Voix](#lia-en-vocal) · [Sécurité](#la-sécurité) · [Mises à jour](#les-mises-à-jour) · [Données](#les-données)
+[Vue d'ensemble](#vue-densemble) · [Musique](#la-musique) · [IA](#lia) · [Voix](#lia-en-vocal) · [Sécurité](#la-sécurité) · [Mises à jour](#les-mises-à-jour) · [Vérifications](#les-vérifications) · [Données](#les-données)
 
 ## Vue d'ensemble
 
@@ -15,7 +15,7 @@ Le bot et le site sont **un seul programme**. C'est pour ça que le site montre 
 ```mermaid
 flowchart LR
     D([Discord]) <--> N{{"Nova<br/>bot + site"}}
-    V([Le site]) <--> N
+    V([Le site]) <--> C["Protection<br/>Cloudflare"] <--> N
     N <--> M["Musique<br/>serveurs Lavalink"]
     N <--> I["IA<br/>Google Gemini"]
     N <--> B[("Base de données<br/>PostgreSQL")]
@@ -25,7 +25,7 @@ flowchart LR
     classDef ok fill:#1f6f4a,stroke:#4ade80,color:#ffffff
     classDef stop fill:#5b2333,stroke:#ea7df5,color:#ffffff
     class N nova
-    class M,I,B,S part
+    class M,I,B,S,C part
 ```
 
 | Ce qui fait tourner Nova | À quoi ça sert |
@@ -35,6 +35,11 @@ flowchart LR
 | **Google Gemini**, **Groq** en secours | L'IA |
 | **PostgreSQL** | Garder les réglages, les coins, les playlists |
 | **Stripe** | Les paiements |
+| **Cloudflare** | Protéger le site |
+| **Render** | Héberger Nova |
+| **Better Stack** | La surveiller de l'extérieur |
+
+La liste complète, avec les raisons : [les technologies](../projet/technologies.md).
 
 ## La musique
 
@@ -58,7 +63,7 @@ flowchart TB
 ```
 
 - **Un lien Spotify** : Spotify ne laisse pas les bots diffuser sa musique. Nova lit le titre et l'artiste, puis retrouve le même morceau sur une source compatible.
-- **Une panne** : si le serveur de musique tombe, Nova passe la lecture sur un autre et reprend au même endroit. Elle ne revient sur le premier que quand il est de nouveau stable.
+- **Une panne** : si le serveur de musique tombe ou ne répond plus, Nova passe la lecture sur un autre et reprend au même endroit. Elle ne revient sur le premier que quand il est de nouveau stable.
 - **Un redémarrage** : Nova note régulièrement le titre, la position et la file. Quand elle revient, elle essaie de reprendre là où tu en étais.
 - **L'autoplay** : quand la file est vide, Nova part du dernier titre et en cherche de proches. Elle écarte ceux déjà passés, les compilations et les versions modifiées.
 - **Les paroles** : elles arrivent avec l'heure de chaque ligne. Nova les fait avancer avec la chanson, et s'arrête si tu mets en pause.
@@ -88,7 +93,7 @@ flowchart TB
 - **Pour les admins, elle prépare** : une annonce ou une cagnotte s'affiche d'abord dans une carte. Rien ne part sans un clic sur le bouton vert.
 - **Elle ne bannit personne** et n'écrit à personne d'elle-même.
 - **Sa mémoire est limitée** : tes derniers échanges avec elle, effacés au bout de 7 jours, et ce que tu lui demandes de retenir. Tu vois et effaces tout dans `/ia`.
-- **Si l'IA principale est surchargée**, une autre prend le relais. Si tout tombe, ton message ne compte pas dans ta limite du jour.
+- **Si l'IA principale tarde ou est surchargée**, une autre prend le relais au bout de 4 secondes. Si tout tombe, ton message ne compte pas dans ta limite du jour.
 
 ## L'IA en vocal
 
@@ -145,7 +150,11 @@ Pas de V1 ni de V2 : Nova est mise à jour **en continu**, parfois plusieurs foi
 
 Les vraies mesures et le détail : [des mises à jour en continu](../projet/mises-a-jour.md).
 
-Avant chaque mise en ligne, **plus de 800 vérifications automatiques** passent sur Nova. La version en cours est sur [nova.ezagroup.fr/version](https://nova.ezagroup.fr/version).
+Avant chaque mise en ligne, **plus de 900 vérifications automatiques** passent sur Nova. La version en cours est sur [nova.ezagroup.fr/version](https://nova.ezagroup.fr/version).
+
+## Les vérifications
+
+Nova est attaquée et chronométrée sur une copie, et les résultats sont publiés : [les audits](../audits/README.md).
 
 ## Les données
 

@@ -26,14 +26,14 @@ Avant, il fallait cinq bots pour tenir un serveur Discord : un pour la musique, 
 <div align="center">
 <table>
 <tr>
-<td><a href="https://nova.ezagroup.fr/docs/musique"><img src="images/carte-musique.png" alt="Musique et radio" width="270"></a></td>
-<td><a href="https://nova.ezagroup.fr/docs/ia"><img src="images/carte-ia.png" alt="Intelligence artificielle" width="270"></a></td>
-<td><a href="https://nova.ezagroup.fr/docs/securite"><img src="images/carte-securite.png" alt="Sécurité" width="270"></a></td>
+<td><a href="https://nova.ezagroup.fr/docs/musique"><img src="images/cartes/musique.png" alt="Musique et radio" width="270"></a></td>
+<td><a href="https://nova.ezagroup.fr/docs/ia"><img src="images/cartes/ia.png" alt="Intelligence artificielle" width="270"></a></td>
+<td><a href="https://nova.ezagroup.fr/docs/securite"><img src="images/cartes/securite.png" alt="Sécurité" width="270"></a></td>
 </tr>
 <tr>
-<td><a href="https://nova.ezagroup.fr/docs/tickets"><img src="images/carte-tickets.png" alt="Tickets" width="270"></a></td>
-<td><a href="https://nova.ezagroup.fr/docs/economie"><img src="images/carte-economie.png" alt="Économie" width="270"></a></td>
-<td><a href="https://nova.ezagroup.fr/docs/panneau-config"><img src="images/carte-config.png" alt="Un seul réglage : /config" width="270"></a></td>
+<td><a href="https://nova.ezagroup.fr/docs/tickets"><img src="images/cartes/tickets.png" alt="Tickets" width="270"></a></td>
+<td><a href="https://nova.ezagroup.fr/docs/economie"><img src="images/cartes/economie.png" alt="Économie" width="270"></a></td>
+<td><a href="https://nova.ezagroup.fr/docs/panneau-config"><img src="images/cartes/config.png" alt="Un seul réglage : /config" width="270"></a></td>
 </tr>
 </table>
 </div>
@@ -44,7 +44,7 @@ Avant, il fallait cinq bots pour tenir un serveur Discord : un pour la musique, 
 
 <a href="projet/en-chiffres.md"><img src="images/chiffres.png" alt="Nova en chiffres" width="100%"></a>
 
-![Python 3.11](https://img.shields.io/badge/Python_3.11-3776ab?style=flat-square&logo=python&logoColor=white) ![discord.py 2.7](https://img.shields.io/badge/discord.py_2.7-5865f2?style=flat-square&logo=discord&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8e75f0?style=flat-square&logo=googlegemini&logoColor=white) ![Groq en secours](https://img.shields.io/badge/Groq_en_secours-e0533a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDhWNEg4Ii8%2BIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIgeD0iNCIgeT0iOCIgcng9IjIiLz4gPHBhdGggZD0iTTIgMTRoMiIvPiA8cGF0aCBkPSJNMjAgMTRoMiIvPiA8cGF0aCBkPSJNMTUgMTN2MiIvPiA8cGF0aCBkPSJNOSAxM3YyIi8%2BPC9zdmc%2B) ![Lavalink 4](https://img.shields.io/badge/Lavalink_4-ff7139?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkgMThWNWwxMi0ydjEzIi8%2BIDxjaXJjbGUgY3g9IjYiIGN5PSIxOCIgcj0iMyIvPiA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE2IiByPSIzIi8%2BPC9zdmc%2B) ![Stripe](https://img.shields.io/badge/Stripe-635bff?style=flat-square&logo=stripe&logoColor=white) ![Render](https://img.shields.io/badge/Render-3a3d52?style=flat-square&logo=render&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE1IDIydi00YTQuOCA0LjggMCAwIDAtMS0zLjVjMyAwIDYtMiA2LTUuNS4wOC0xLjI1LS4yNy0yLjQ4LTEtMy41LjI4LTEuMTUuMjgtMi4zNSAwLTMuNSAwIDAtMSAwLTMgMS41LTIuNjQtLjUtNS4zNi0uNS04IDBDNiAyIDUgMiA1IDJjLS4zIDEuMTUtLjMgMi4zNSAwIDMuNUE1LjQwMyA1LjQwMyAwIDAgMCA0IDljMCAzLjUgMyA1LjUgNiA1LjUtLjM5LjQ5LS42OCAxLjA1LS44NSAxLjY1LS4xNy42LS4yMiAxLjIzLS4xNSAxLjg1djQiLz48cGF0aCBkPSJNOSAxOGMtNC41MSAyLTUtMi03LTIiLz48L3N2Zz4%3D) ![HTML](https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-b59b00?style=flat-square&logo=javascript&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-0a8a3a?style=flat-square&logo=greensock&logoColor=white)
+![Python 3.11](https://img.shields.io/badge/Python_3.11-3776ab?style=flat-square&logo=python&logoColor=white) ![discord.py 2.7](https://img.shields.io/badge/discord.py_2.7-5865f2?style=flat-square&logo=discord&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white) ![Neon](https://img.shields.io/badge/Neon-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTYgMTQgMS41LTIuOUEyIDIgMCAwIDEgOS4yNCAxMEgyMGEyIDIgMCAwIDEgMS45NCAyLjVsLTEuNTQgNmEyIDIgMCAwIDEtMS45NSAxLjVINGEyIDIgMCAwIDEtMi0yVjVhMiAyIDAgMCAxIDItMmgzLjlhMiAyIDAgMCAxIDEuNjkuOWwuODEgMS4yYTIgMiAwIDAgMCAxLjY3LjlIMThhMiAyIDAgMCAxIDIgMnYyIi8%2BPC9zdmc%2B) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8e75f0?style=flat-square&logo=googlegemini&logoColor=white) ![Groq en secours](https://img.shields.io/badge/Groq_en_secours-e0533a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDhWNEg4Ii8%2BIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIgeD0iNCIgeT0iOCIgcng9IjIiLz4gPHBhdGggZD0iTTIgMTRoMiIvPiA8cGF0aCBkPSJNMjAgMTRoMiIvPiA8cGF0aCBkPSJNMTUgMTN2MiIvPiA8cGF0aCBkPSJNOSAxM3YyIi8%2BPC9zdmc%2B) ![Lavalink 4](https://img.shields.io/badge/Lavalink_4-ff7139?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkgMThWNWwxMi0ydjEzIi8%2BIDxjaXJjbGUgY3g9IjYiIGN5PSIxOCIgcj0iMyIvPiA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE2IiByPSIzIi8%2BPC9zdmc%2B) ![Stripe](https://img.shields.io/badge/Stripe-635bff?style=flat-square&logo=stripe&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-f38020?style=flat-square&logo=cloudflare&logoColor=white) ![Render](https://img.shields.io/badge/Render-3a3d52?style=flat-square&logo=render&logoColor=white) ![Better Stack](https://img.shields.io/badge/Better_Stack-4f46b8?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTcgMTh2LTZhNSA1IDAgMSAxIDEwIDB2NiIvPiA8cGF0aCBkPSJNNSAyMWExIDEgMCAwIDAgMSAxaDEyYTEgMSAwIDAgMCAxLTF2LTFhMiAyIDAgMCAwLTItMkg3YTIgMiAwIDAgMC0yIDJ6Ii8%2BIDxwYXRoIGQ9Ik0yMSAxMmgxIi8%2BIDxwYXRoIGQ9Ik0xOC41IDQuNSAxOCA1Ii8%2BIDxwYXRoIGQ9Ik0yIDEyaDEiLz4gPHBhdGggZD0iTTEyIDJ2MSIvPiA8cGF0aCBkPSJtNC45MjkgNC45MjkuNzA3LjcwNyIvPiA8cGF0aCBkPSJNMTIgMTJ2NiIvPjwvc3ZnPg%3D%3D) ![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE1IDIydi00YTQuOCA0LjggMCAwIDAtMS0zLjVjMyAwIDYtMiA2LTUuNS4wOC0xLjI1LS4yNy0yLjQ4LTEtMy41LjI4LTEuMTUuMjgtMi4zNSAwLTMuNSAwIDAtMSAwLTMgMS41LTIuNjQtLjUtNS4zNi0uNS04IDBDNiAyIDUgMiA1IDJjLS4zIDEuMTUtLjMgMi4zNSAwIDMuNUE1LjQwMyA1LjQwMyAwIDAgMCA0IDljMCAzLjUgMyA1LjUgNiA1LjUtLjM5LjQ5LS42OCAxLjA1LS44NSAxLjY1LS4xNy42LS4yMiAxLjIzLS4xNSAxLjg1djQiLz48cGF0aCBkPSJNOSAxOGMtNC41MSAyLTUtMi03LTIiLz48L3N2Zz4%3D) ![HTML](https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-b59b00?style=flat-square&logo=javascript&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-0a8a3a?style=flat-square&logo=greensock&logoColor=white)
 
 **Il n'y a ni V1, ni V2.** Nova est mise à jour en continu, parfois plusieurs fois par jour, et tous les serveurs en profitent en même temps. Elle peut donc redémarrer pendant que tu écoutes de la musique : elle reprend au même endroit, en 3 secondes environ. [Comment c'est possible](projet/mises-a-jour.md).
 
@@ -52,6 +52,7 @@ Avant, il fallait cinq bots pour tenir un serveur Discord : un pour la musique, 
 |---|---|
 | [**L'arborescence**](projet/arborescence.md) | De quoi Nova est faite, partie par partie |
 | [**Les technologies**](projet/technologies.md) | Ce que chaque système utilise, et pourquoi |
+| [**Les audits**](audits/README.md) | La sécurité et la vitesse, testées et publiées |
 | [**Les coulisses**](coulisses/README.md) | Comment marchent la musique, l'IA, la sécurité, les tickets, les coins et le site |
 | [**L'histoire**](projet/histoire.md) | Du premier jour à aujourd'hui |
 | [**La feuille de route**](projet/feuille-de-route.md) | Les idées de la communauté |
@@ -60,17 +61,34 @@ Avant, il fallait cinq bots pour tenir un serveur Discord : un pour la musique, 
 
 <br>
 
+## Testée, et publiée
+
+Nova a été attaquée et chronométrée sur une copie en décembre 2026. Tout est publié, même ce qui n'allait pas.
+
+<div align="center">
+<table>
+<tr>
+<td width="50%"><a href="audits/securite-2026-12/README.md"><img src="images/cartes/audit-securite.png" alt="Audit de sécurité : 21 failles trouvées, 21 corrigées"></a></td>
+<td width="50%"><a href="audits/vitesse-2026-12/README.md"><img src="images/cartes/audit-vitesse.png" alt="Audit de vitesse : 1 ms avant de répondre, 100 commandes par seconde"></a></td>
+</tr>
+</table>
+</div>
+
+[Tous les audits](audits/README.md) · [PDF sécurité](audits/securite-2026-12/audit-securite-nova-2026-12.pdf) · [PDF vitesse](audits/vitesse-2026-12/audit-vitesse-nova-2026-12.pdf) · [Signaler une faille](SECURITY.md)
+
+<br>
+
 ## Nova en images
 
 <div align="center">
 <table>
 <tr>
-<td align="center" width="50%"><img src="images/musique-accueil.png" alt="Le panneau de musique"><br><b>Le panneau de musique</b><br><sub>Toujours à jour, avec tous les boutons sous la main</sub></td>
-<td align="center" width="50%"><img src="images/ia-agit.png" alt="L'IA qui agit"><br><b>L'IA qui agit</b><br><sub>On lui demande, elle le fait</sub></td>
+<td align="center" width="50%"><img src="images/captures/musique-accueil.png" alt="Le panneau de musique"><br><b>Le panneau de musique</b><br><sub>Toujours à jour, avec tous les boutons sous la main</sub></td>
+<td align="center" width="50%"><img src="images/captures/ia-agit.png" alt="L'IA qui agit"><br><b>L'IA qui agit</b><br><sub>On lui demande, elle le fait</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="images/config.png" alt="La carte /config"><br><b><code>/config</code></b><br><sub>Tout le serveur, dans une seule carte</sub></td>
-<td align="center"><img src="images/boutique.png" alt="La boutique"><br><b><code>/boutique</code></b><br><sub>Dépenser ses coins, participer à une cagnotte</sub></td>
+<td align="center"><img src="images/captures/config.png" alt="La carte /config"><br><b><code>/config</code></b><br><sub>Tout le serveur, dans une seule carte</sub></td>
+<td align="center"><img src="images/captures/boutique.png" alt="La boutique"><br><b><code>/boutique</code></b><br><sub>Dépenser ses coins, participer à une cagnotte</sub></td>
 </tr>
 </table>
 </div>
@@ -81,14 +99,14 @@ Avant, il fallait cinq bots pour tenir un serveur Discord : un pour la musique, 
 
 | | Fonction | Les commandes à connaître |
 |:-:|---|---|
-| <img src="images/icone-musique.png" width="30" alt=""> | **Musique et radio** : YouTube, Spotify, playlists, paroles qui suivent la chanson, lecture 24/7 | `/play` `/playlist` `/lyrics` `/radio` |
-| <img src="images/icone-ia.png" width="30" alt=""> | **IA** : discussion à plusieurs, mémoire, voix, analyse d'images | `@Nova` `/ia` |
-| <img src="images/icone-securite.png" width="30" alt=""> | **Sécurité** : neuf protections, mode raid, cahier de l'attaque, équipe anti-raid | `/securite` `/logs` `/sanctions` |
-| <img src="images/icone-tickets.png" width="30" alt=""> | **Tickets** : assistant IA, prise en charge, avis, transcription en ligne | `/config` |
-| <img src="images/icone-economie.png" width="30" alt=""> | **Économie** : récompense du jour, missions, boutique, cagnottes | `/coins` `/boutique` |
-| <img src="images/icone-accueil.png" width="30" alt=""> | **Accueil** : bienvenue, départs, messages programmés | `/config` |
-| <img src="images/icone-bump.png" width="30" alt=""> | **Faire connaître son serveur** : bump, annuaire, votes | `/bump` `/vote` |
-| <img src="images/icone-aide.png" width="30" alt=""> | **Être aidé** : support, signalement, urgence | `/help` `/support` `/sos` |
+| <img src="images/icones/musique.png" width="30" alt=""> | **Musique et radio** : YouTube, Spotify, playlists, paroles qui suivent la chanson, lecture 24/7 | `/play` `/playlist` `/lyrics` `/radio` |
+| <img src="images/icones/ia.png" width="30" alt=""> | **IA** : discussion à plusieurs, mémoire, voix, analyse d'images | `@Nova` `/ia` |
+| <img src="images/icones/securite.png" width="30" alt=""> | **Sécurité** : neuf protections, mode raid, cahier de l'attaque, équipe anti-raid | `/securite` `/logs` `/sanctions` |
+| <img src="images/icones/tickets.png" width="30" alt=""> | **Tickets** : assistant IA, prise en charge, avis, transcription en ligne | `/config` |
+| <img src="images/icones/economie.png" width="30" alt=""> | **Économie** : récompense du jour, missions, boutique, cagnottes | `/coins` `/boutique` |
+| <img src="images/icones/accueil.png" width="30" alt=""> | **Accueil** : bienvenue, départs, messages programmés | `/config` |
+| <img src="images/icones/bump.png" width="30" alt=""> | **Faire connaître son serveur** : bump, annuaire, votes | `/bump` `/vote` |
+| <img src="images/icones/aide.png" width="30" alt=""> | **Être aidé** : support, signalement, urgence | `/help` `/support` `/sos` |
 
 <br>
 
@@ -199,7 +217,7 @@ Ton serveur Discord utilise Nova, et tu as aussi un **site internet** ou une pag
 
 ![Code privé](https://img.shields.io/badge/Code_priv%C3%A9-c0392b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3Qgd2lkdGg9IjE4IiBoZWlnaHQ9IjExIiB4PSIzIiB5PSIxMSIgcng9IjIiIHJ5PSIyIi8%2BIDxwYXRoIGQ9Ik03IDExVjdhNSA1IDAgMCAxIDEwIDB2NCIvPjwvc3ZnPg%3D%3D) [![Tous droits réservés](https://img.shields.io/badge/Tous_droits_r%C3%A9serv%C3%A9s-c98a12?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTE2IDE2IDMtOCAzIDhjLS44Ny42NS0xLjkyIDEtMyAxcy0yLjEzLS4zNS0zLTFaIi8%2BIDxwYXRoIGQ9Im0yIDE2IDMtOCAzIDhjLS44Ny42NS0xLjkyIDEtMyAxcy0yLjEzLS4zNS0zLTFaIi8%2BIDxwYXRoIGQ9Ik03IDIxaDEwIi8%2BIDxwYXRoIGQ9Ik0xMiAzdjE4Ii8%2BIDxwYXRoIGQ9Ik0zIDdoMmMyIDAgNS0xIDctMiAyIDEgNSAyIDcgMmgyIi8%2BPC9zdmc%2B)](LICENSE.md) ![EZA GROUP](https://img.shields.io/badge/EZA_GROUP-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE2IDIwVjRhMiAyIDAgMCAwLTItMmgtNGEyIDIgMCAwIDAtMiAydjE2Ii8%2BIDxyZWN0IHdpZHRoPSIyMCIgaGVpZ2h0PSIxNCIgeD0iMiIgeT0iNiIgcng9IjIiLz48L3N2Zz4%3D)
 
-Ce dépôt est la **vitrine publique** de Nova : ses guides, ses nouveautés et les signalements. Le code du bot n'est pas public.
+Ce dépôt est la **vitrine publique** de Nova : ses guides, ses audits, ses nouveautés et les signalements. Le code du bot n'est pas public.
 
 Nova, son nom, son logo, ses images et ses textes appartiennent à **EZA GROUP**. Les règles sont simples et écrites ici : [LICENSE.md](LICENSE.md).
 

@@ -1,4 +1,4 @@
-<img src="../images/entete-securite.png" alt="Sécurité" width="100%">
+<img src="../images/entetes/securite.png" alt="Sécurité" width="100%">
 
 # Sécurité
 
@@ -30,11 +30,11 @@ Tape `/securite`, puis **Tout protéger**. Les réglages conseillés s'activent 
 > [!WARNING]
 > Place le rôle de Nova **au-dessus** de ceux de tes membres. Sinon, Discord l'empêche d'agir.
 
-<img src="../images/securite.png" alt="Les réglages de sécurité" width="760">
+<img src="../images/captures/securite.png" alt="Les réglages de sécurité" width="760">
 
 ## Ton serveur est attaqué ?
 
-<img src="../images/raid.png" alt="Une alerte pendant un raid" width="560">
+<img src="../images/captures/raid.png" alt="Une alerte pendant un raid" width="560">
 
 Dans l'alerte, un bouton expulse ceux qui viennent d'arriver. Nova note tout ce qui se passe, et tu peux appeler l'équipe anti-raid.
 

@@ -1,4 +1,4 @@
-<img src="../images/entete-feuille-de-route.png" alt="La feuille de route" width="100%">
+<img src="../images/entetes/feuille-de-route.png" alt="La feuille de route" width="100%">
 
 # La feuille de route
 

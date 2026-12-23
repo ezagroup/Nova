@@ -1,4 +1,4 @@
-<img src="../images/entete-arnaques.png" alt="Reconnaître la vraie équipe" width="100%">
+<img src="../images/entetes/arnaques.png" alt="Reconnaître la vraie équipe" width="100%">
 
 # Reconnaître la vraie équipe
 

@@ -24,7 +24,12 @@ Merci de prendre le temps de nous prévenir. **N'ouvre pas de signalement public
 
 ## Les audits publiés
 
-- [Audit de sécurité, décembre 2026](audits/securite-2026-12.md)
+| Audit | Résultat | PDF |
+|---|---|---|
+| [**Sécurité, décembre 2026**](audits/securite-2026-12/README.md) | 21 failles trouvées, 21 corrigées | [Télécharger](audits/securite-2026-12/audit-securite-nova-2026-12.pdf) |
+| [**Vitesse, décembre 2026**](audits/vitesse-2026-12/README.md) | 100 commandes par seconde sans ralentir | [Télécharger](audits/vitesse-2026-12/audit-vitesse-nova-2026-12.pdf) |
+
+La méthode et les prochains audits : [le dossier des audits](audits/README.md).
 
 ## L'équipe ne te demandera jamais
 

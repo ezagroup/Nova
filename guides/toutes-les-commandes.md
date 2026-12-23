@@ -1,4 +1,4 @@
-<img src="../images/entete-toutes-les-commandes.png" alt="Toutes les commandes" width="100%">
+<img src="../images/entetes/toutes-les-commandes.png" alt="Toutes les commandes" width="100%">
 
 # Toutes les commandes
 

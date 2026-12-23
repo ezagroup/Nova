@@ -1,4 +1,4 @@
-<img src="../images/entete-coulisses-tickets.png" alt="Les tickets, vus de l'intérieur" width="100%">
+<img src="../images/entetes/coulisses-tickets.png" alt="Les tickets, vus de l'intérieur" width="100%">
 
 # Les tickets, vus de l'intérieur
 

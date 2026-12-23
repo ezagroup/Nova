@@ -1,4 +1,4 @@
-<img src="../images/entete-coulisses-economie.png" alt="Les coins, vus de l'intérieur" width="100%">
+<img src="../images/entetes/coulisses-economie.png" alt="Les coins, vus de l'intérieur" width="100%">
 
 # Les coins, vus de l'intérieur
 

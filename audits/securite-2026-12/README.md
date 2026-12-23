@@ -1,4 +1,4 @@
-<img src="../images/entete-audit-securite.png" alt="Audit de sécurité de Nova, décembre 2026" width="100%">
+<img src="images/entete.png" alt="Audit de sécurité de Nova, décembre 2026" width="100%">
 
 # Audit de sécurité, décembre 2026
 
@@ -16,7 +16,7 @@
 | **Environnement** | Copie locale de Nova. Aucun serveur, membre ou paiement réel touché |
 | **Volume** | 3 271 essais sur le bot, 246 sur les adresses du site, 913 tests automatiques |
 
-[Télécharger en PDF](securite-2026-12.pdf)
+[Télécharger en PDF](audit-securite-nova-2026-12.pdf)
 
 Ce n'est pas un audit mené par un cabinet indépendant. La méthode, les résultats et les limites sont publiés pour que chacun puisse juger.
 
@@ -24,7 +24,7 @@ Ce n'est pas un audit mené par un cabinet indépendant. La méthode, les résul
 
 Nova est un bot Discord en français, avec son site. Le bot et le site forment un seul programme, entouré de services spécialisés.
 
-<img src="../images/audit-perimetre.png" alt="Carte de Nova : les membres, le bot et le site, puis les données, la musique, l'IA et les paiements, avec le résultat de chaque contrôle" width="100%">
+<img src="images/perimetre.png" alt="Carte de Nova : les membres, le bot et le site, puis les données, la musique, l'IA et les paiements, avec le résultat de chaque contrôle" width="100%">
 
 | Partie | Contenu | Ce qui a été contrôlé |
 | --- | --- | --- |
@@ -42,19 +42,19 @@ Nova est un bot Discord en français, avec son site. Le bot et le site forment u
 3. **Correction**, puis nouvel essai de la même attaque.
 4. **Tests automatiques** sur les failles principales, pour éviter qu'elles reviennent.
 
-<img src="../images/audit-essais.png" alt="Nombre d'essais : panneaux et boutons 3 105, tests automatiques 913, pages piégées ouvertes 363, coins 264, adresses du site 246, outils de l'IA 143, commandes sans droits 88, tickets et modération 78" width="100%">
+<img src="images/essais.png" alt="Nombre d'essais : panneaux et boutons 3 105, tests automatiques 913, pages piégées ouvertes 363, coins 264, adresses du site 246, outils de l'IA 143, commandes sans droits 88, tickets et modération 78" width="100%">
 
 ### Déroulé
 
-<img src="../images/audit-deroule.png" alt="Déroulé du 23 décembre 2026, de 13h48 à 15h22 : 11 corrections, puis 8, puis 2" width="100%">
+<img src="images/deroule.png" alt="Déroulé du 23 décembre 2026, de 13h48 à 15h22 : 11 corrections, puis 8, puis 2" width="100%">
 
 ## Résultats
 
-<img src="../images/audit-gravite.png" alt="Bot Discord : 3 graves, 5 moyennes, 7 faibles. Site : 2 moyennes, 3 faibles. Dépendances : 1 moyenne" width="100%">
+<img src="images/gravite.png" alt="Bot Discord : 3 graves, 5 moyennes, 7 faibles. Site : 2 moyennes, 3 faibles. Dépendances : 1 moyenne" width="100%">
 
 **Près de la moitié des failles viennent de droits mal vérifiés.** C'est donc la partie la plus testée : 1 477 boutons, menus et fenêtres ont été parcourus, jusqu'à six écrans de profondeur.
 
-<img src="../images/audit-causes.png" alt="Causes : droits mal vérifiés 10, limites absentes 4, liens et redirections 2, informations devinables 2, exécution de code 1, actions simultanées 1, bibliothèque dépassée 1" width="100%">
+<img src="images/causes.png" alt="Causes : droits mal vérifiés 10, limites absentes 4, liens et redirections 2, informations devinables 2, exécution de code 1, actions simultanées 1, bibliothèque dépassée 1" width="100%">
 
 | Gravité | Définition |
 |---|---|
@@ -94,7 +94,7 @@ La colonne « Type » suit le [classement CWE](https://cwe.mitre.org/). Sous cha
 
 ### 1. Lever la sanction de quelqu'un d'autre
 
-<img src="../images/audit-sanction.png" alt="Avant, Nova ne vérifiait rien et la sanction était levée. Après, Nova vérifie les droits à l'ouverture et à chaque clic" width="100%">
+<img src="images/sanction.png" alt="Avant, Nova ne vérifiait rien et la sanction était levée. Après, Nova vérifie les droits à l'ouverture et à chaque clic" width="100%">
 
 - **Cause :** la permission était déclarée sur une sous-commande. Discord n'applique pas ces permissions sur une sous-commande, donc la déclaration n'avait aucun effet.
 - **Correction :** Nova vérifie elle-même les droits, à l'ouverture du panneau puis à chaque clic. Lever un bannissement demande le droit de bannir.
@@ -117,7 +117,7 @@ La colonne « Type » suit le [classement CWE](https://cwe.mitre.org/). Sous cha
 
 Nova ouvre des liens donnés par les membres, pour une image de bienvenue par exemple. Un lien pouvait la faire parler à une machine privée de l'hébergeur, et une image géante pouvait remplir sa mémoire. Chaque lien passe maintenant par le même contrôle.
 
-<img src="../images/audit-liens.png" alt="Lien reçu, destination vérifiée, taille vérifiée, puis ouverture" width="100%">
+<img src="images/liens.png" alt="Lien reçu, destination vérifiée, taille vérifiée, puis ouverture" width="100%">
 
 ### Les rôles donnés automatiquement
 
@@ -131,7 +131,7 @@ Un panneau ouvert gardait les droits de la personne au moment de l'ouverture. No
 
 Le bot a son propre site : documentation, annuaire, espace client et abonnements. Ses 98 adresses ont reçu 246 attaques, avec un inconnu, un faux jeton, un cookie inventé et des paramètres piégés.
 
-<img src="../images/site-nouveaute.png" alt="Le site de Nova, page d'une nouveauté" width="100%">
+<img src="../../images/captures/site-nouveaute.png" alt="Le site de Nova, page d'une nouveauté" width="100%">
 
 | Protection | Rôle |
 | --- | --- |
@@ -156,7 +156,7 @@ Le bot a son propre site : documentation, annuaire, espace client et abonnements
 
 ## Sauvegardes
 
-<img src="../images/audit-sauvegardes.png" alt="Retour en arrière possible : 6 heures avant, 7 jours depuis le 23 décembre" width="100%">
+<img src="images/sauvegardes.png" alt="Retour en arrière possible : 6 heures avant, 7 jours depuis le 23 décembre" width="100%">
 
 | | Avant | Depuis le 23 décembre |
 |---|---|---|
@@ -174,16 +174,16 @@ Le bot a son propre site : documentation, annuaire, espace client et abonnements
 
 ## Signaler une faille
 
-La marche à suivre est dans [SECURITY.md](../SECURITY.md). Merci de ne pas ouvrir de signalement public.
+La marche à suivre est dans [SECURITY.md](../../SECURITY.md). Merci de ne pas ouvrir de signalement public.
 
 ---
 
 <div align="center">
 
-[Accueil](../README.md) · [Audit de vitesse](vitesse-2026-12.md) · [La sécurité, vue de l'intérieur](../coulisses/securite.md)
+[Tous les audits](../README.md) · [Audit de vitesse](../vitesse-2026-12/README.md) · [La sécurité, vue de l'intérieur](../../coulisses/securite.md)
 
 <sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 
-<img src="../images/pied.png" alt="Un service EZA Group, créé par Harven" width="100%">
+<img src="../../images/pied.png" alt="Un service EZA Group, créé par Harven" width="100%">
 
 </div>

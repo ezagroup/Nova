@@ -1,4 +1,4 @@
-<img src="../images/entete-economie.png" alt="Économie" width="100%">
+<img src="../images/entetes/economie.png" alt="Économie" width="100%">
 
 # Économie
 
@@ -21,11 +21,11 @@ Tape `/coins` pour voir ton solde et prendre ta récompense du jour. Il y a auss
 
 Les admins peuvent changer chaque montant.
 
-<img src="../images/coins.png" alt="La carte /coins" width="760">
+<img src="../images/captures/coins.png" alt="La carte /coins" width="760">
 
 ## Les dépenser
 
-<img src="../images/boutique.png" alt="La boutique et les cagnottes" width="640">
+<img src="../images/captures/boutique.png" alt="La boutique et les cagnottes" width="640">
 
 `/boutique` ouvre la boutique du serveur : des rôles, des couleurs de pseudo, ou ce que les admins ont imaginé. Tu peux offrir un achat à quelqu'un, et participer à une cagnotte commune.
 

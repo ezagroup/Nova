@@ -1,4 +1,4 @@
-<img src="../images/entete-ia-vocale.png" alt="Parler à Nova en vocal" width="100%">
+<img src="../images/entetes/ia-vocale.png" alt="Parler à Nova en vocal" width="100%">
 
 # Parler à Nova en vocal
 

@@ -1,4 +1,4 @@
-<img src="../images/entete-galerie.png" alt="La galerie" width="100%">
+<img src="../images/entetes/galerie.png" alt="La galerie" width="100%">
 
 # La galerie
 
@@ -14,25 +14,25 @@ Les vrais écrans de Nova. Les noms et les messages sont des exemples.
 
 Toujours à jour, avec tous les boutons.
 
-<img src="../images/musique-accueil.png" alt="Le panneau de musique" width="520">
+<img src="../images/captures/musique-accueil.png" alt="Le panneau de musique" width="520">
 
 ### Les paroles en direct
 
 Elles avancent avec la chanson.
 
-<img src="../images/paroles.png" alt="Les paroles en direct" width="760">
+<img src="../images/captures/paroles.png" alt="Les paroles en direct" width="760">
 
 ### Les playlists
 
 Écouter, ranger, partager.
 
-<img src="../images/playlists.png" alt="Les playlists" width="760">
+<img src="../images/captures/playlists.png" alt="Les playlists" width="760">
 
 ### Les radios
 
 Les stations choisies, tes favorites, et la recherche.
 
-<img src="../images/radio.png" alt="Les radios" width="860">
+<img src="../images/captures/radio.png" alt="Les radios" width="860">
 
 ## Intelligence artificielle
 
@@ -40,13 +40,13 @@ Les stations choisies, tes favorites, et la recherche.
 
 On lui demande, elle le fait.
 
-<img src="../images/ia-agit.png" alt="L'IA qui agit" width="380">
+<img src="../images/captures/ia-agit.png" alt="L'IA qui agit" width="380">
 
 ### La carte /ia
 
 Ses messages restants, sa mémoire, ses réglages.
 
-<img src="../images/ia-carte.png" alt="La carte /ia" width="380">
+<img src="../images/captures/ia-carte.png" alt="La carte /ia" width="380">
 
 ## Réglages
 
@@ -54,25 +54,25 @@ Ses messages restants, sa mémoire, ses réglages.
 
 Cinq étapes, deux minutes.
 
-<img src="../images/installation.png" alt="L'arrivée sur un serveur" width="860">
+<img src="../images/captures/installation.png" alt="L'arrivée sur un serveur" width="860">
 
 ### La carte /config
 
 Tout le serveur au même endroit.
 
-<img src="../images/config.png" alt="La carte /config" width="520">
+<img src="../images/captures/config.png" alt="La carte /config" width="520">
 
 ### L'aide
 
 Les commandes rangées par envie, avec une recherche.
 
-<img src="../images/aide.png" alt="L'aide" width="860">
+<img src="../images/captures/aide.png" alt="L'aide" width="860">
 
 ### Les messages programmés
 
 Le vrai message en haut, les réglages en dessous.
 
-<img src="../images/messages.png" alt="Les messages programmés" width="760">
+<img src="../images/captures/messages.png" alt="Les messages programmés" width="760">
 
 ## Sécurité
 
@@ -80,13 +80,13 @@ Le vrai message en haut, les réglages en dessous.
 
 Chacune se règle, et se teste sans punir personne.
 
-<img src="../images/securite.png" alt="Les neuf protections" width="760">
+<img src="../images/captures/securite.png" alt="Les neuf protections" width="760">
 
 ### Pendant un raid
 
 Une seule alerte, avec les bons boutons.
 
-<img src="../images/raid.png" alt="Pendant un raid" width="560">
+<img src="../images/captures/raid.png" alt="Pendant un raid" width="560">
 
 ## Tickets
 
@@ -94,7 +94,7 @@ Une seule alerte, avec les bons boutons.
 
 Une carte par demande, qui se met à jour.
 
-<img src="../images/ticket.png" alt="Un ticket" width="760">
+<img src="../images/captures/ticket.png" alt="Un ticket" width="760">
 
 ## Coins et boutique
 
@@ -102,19 +102,19 @@ Une carte par demande, qui se met à jour.
 
 Récompense du jour, missions, solde.
 
-<img src="../images/coins.png" alt="La carte /coins" width="760">
+<img src="../images/captures/coins.png" alt="La carte /coins" width="760">
 
 ### La boutique
 
 Dépenser ses coins, offrir un cadeau.
 
-<img src="../images/boutique.png" alt="La boutique" width="640">
+<img src="../images/captures/boutique.png" alt="La boutique" width="640">
 
 ### Une cagnotte
 
 Un objectif commun. Raté ? Chacun récupère ses coins.
 
-<img src="../images/cagnotte.png" alt="Une cagnotte" width="860">
+<img src="../images/captures/cagnotte.png" alt="Une cagnotte" width="860">
 
 ## Premium
 
@@ -122,7 +122,7 @@ Un objectif commun. Raté ? Chacun récupère ses coins.
 
 Nova explique la différence, et ne propose pas deux fois.
 
-<img src="../images/premium-perso.png" alt="Perso ou Serveur" width="860">
+<img src="../images/captures/premium-perso.png" alt="Perso ou Serveur" width="860">
 
 ## Le site
 
@@ -130,19 +130,19 @@ Nova explique la différence, et ne propose pas deux fois.
 
 Avec des démonstrations à essayer.
 
-<img src="../images/site-nouveaute.png" alt="Une page de nouveauté" width="860">
+<img src="../images/captures/site-nouveaute.png" alt="Une page de nouveauté" width="860">
 
 ### La documentation
 
 Avec des schémas simples.
 
-<img src="../images/site-documentation.png" alt="La documentation" width="860">
+<img src="../images/captures/site-documentation.png" alt="La documentation" width="860">
 
 ### Les offres
 
 Les deux Premium côte à côte.
 
-<img src="../images/site-offres.png" alt="Les offres" width="860">
+<img src="../images/captures/site-offres.png" alt="Les offres" width="860">
 
 
 ---

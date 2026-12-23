@@ -1,4 +1,4 @@
-<img src="../images/entete-audit-vitesse.png" alt="Audit de vitesse de Nova, décembre 2026" width="100%">
+<img src="images/entete.png" alt="Audit de vitesse de Nova, décembre 2026" width="100%">
 
 # Audit de vitesse, décembre 2026
 
@@ -16,13 +16,13 @@
 | **Environnement** | Copie locale de Nova, et mesures relevées en ligne dans les journaux |
 | **Volume** | 263 essais de commandes, 766 clics, 7 943 commandes et 31 867 messages sous la charge, 6 040 pages du site |
 
-[Télécharger en PDF](vitesse-2026-12.pdf)
+[Télécharger en PDF](audit-vitesse-nova-2026-12.pdf)
 
 Ce n'est pas un audit mené par un cabinet indépendant. La méthode, les résultats et les limites sont publiés pour que chacun puisse juger.
 
 ## Résultats en bref
 
-<img src="../images/vitesse-parties.png" alt="Commandes et panneaux : 1 ms avant de répondre. Musique : 0,7 seconde. IA : 2,1 secondes. Base de données lente : Nova ne se bloque plus. Site : 10 ms par page. Charge : 100 commandes par seconde" width="100%">
+<img src="images/parties.png" alt="Commandes et panneaux : 1 ms avant de répondre. Musique : 0,7 seconde. IA : 2,1 secondes. Base de données lente : Nova ne se bloque plus. Site : 10 ms par page. Charge : 100 commandes par seconde" width="100%">
 
 ## Méthode
 
@@ -36,13 +36,13 @@ Deux chiffres reviennent dans ce document. La **valeur du milieu** : la moitié 
 
 ## Commandes et panneaux
 
-<img src="../images/vitesse-trajet.png" alt="Une commande en ligne : 128 ms de Discord à Nova, 1 ms de travail, 448 ms pour l'aller et retour vers Discord" width="100%">
+<img src="images/trajet.png" alt="Une commande en ligne : 128 ms de Discord à Nova, 1 ms de travail, 448 ms pour l'aller et retour vers Discord" width="100%">
 
 **Le travail de Nova est presque invisible.** En ligne, un aller et retour vers Discord prend de 268 à 448 ms, et Nova moins de 1 ms. Accélérer Nova revient donc à faire moins d'échanges.
 
 C'est la correction principale : un panneau demandait deux échanges, il n'en demande plus qu'un.
 
-<img src="../images/vitesse-panneaux.png" alt="En ligne, avant et après : configuration 1 339 puis 886 ms, équipe 930 puis 613, aide 767 puis 486, coins 721 puis 590" width="100%">
+<img src="images/panneaux.png" alt="En ligne, avant et après : configuration 1 339 puis 886 ms, équipe 930 puis 613, aide 767 puis 486, coins 721 puis 590" width="100%">
 
 Sur ces quatre panneaux, l'attente a baissé d'environ 30 %. Les mesures ont été prises en ligne à 12h44, puis à 12h53. C'est une seule mesure par panneau : elle donne une tendance, pas une moyenne.
 
@@ -50,7 +50,7 @@ Sur ces quatre panneaux, l'attente a baissé d'environ 30 %. Les mesures ont ét
 
 Les boutons et menus ont été ouverts un par un depuis chaque commande, jusqu'à six écrans de profondeur. 766 clics ont donné une réponse mesurable.
 
-<img src="../images/vitesse-profondeur.png" alt="Réponse complète autour de 307 ms, du premier au sixième écran" width="100%">
+<img src="images/profondeur.png" alt="Réponse complète autour de 307 ms, du premier au sixième écran" width="100%">
 
 | Mesure | Milieu | 95 % |
 |---|---|---|
@@ -62,24 +62,24 @@ Les boutons et menus ont été ouverts un par un depuis chaque commande, jusqu'�
 
 ## Musique
 
-<img src="../images/vitesse-musique.png" alt="23 lancements réels : 11 en moins de 0,5 seconde, 5 entre 0,5 et 1, 4 entre 1 et 3, 2 à 8,7 secondes, 1 à 32 secondes" width="100%">
+<img src="images/musique.png" alt="23 lancements réels : 11 en moins de 0,5 seconde, 5 entre 0,5 et 1, 4 entre 1 et 3, 2 à 8,7 secondes, 1 à 32 secondes" width="100%">
 
 Le temps va de la réception de la commande au début de la lecture. **La valeur du milieu est de 0,7 seconde.** Trois lancements ont été très lents, pour deux raisons :
 
 - **Un lien Spotify refusé.** Les deux serveurs de musique le refusaient, et Nova en connectait un troisième, ce qui prenait 8 secondes. Elle cherche maintenant le titre par son nom.
 - **Un salon vocal muet.** Un serveur ne rejoignait pas le salon, et Nova attendait 30 secondes. Elle attend maintenant 8 secondes, puis passe par l'autre serveur.
 
-<img src="../images/vitesse-musique-panne.png" alt="Lien Spotify refusé : 7,8 secondes puis 1,3. Salon vocal muet : 52 secondes et un échec, puis 10,1 secondes et la musique démarre" width="100%">
+<img src="images/musique-panne.png" alt="Lien Spotify refusé : 7,8 secondes puis 1,3. Salon vocal muet : 52 secondes et un échec, puis 10,1 secondes et la musique démarre" width="100%">
 
 Ces deux pannes ont été rejouées sur la copie, avec les temps relevés en ligne. En temps normal, rien ne change : 0,63 seconde pour un lien et 0,75 pour une recherche, avant comme après.
 
 ## Intelligence artificielle
 
-<img src="../images/vitesse-ia.png" alt="99 réponses : 20 en moins de 1 seconde, 29 entre 1 et 2, 16 entre 2 et 3, 16 entre 3 et 5, 11 entre 5 et 8, 7 au-delà de 8 secondes" width="100%">
+<img src="images/ia.png" alt="99 réponses : 20 en moins de 1 seconde, 29 entre 1 et 2, 16 entre 2 et 3, 16 entre 3 et 5, 11 entre 5 et 8, 7 au-delà de 8 secondes" width="100%">
 
 **La moitié des réponses arrive en 2,1 secondes ou moins.** Les plus longues ont deux causes : l'IA consulte plusieurs informations avant de répondre, ou le modèle de Google traîne.
 
-<img src="../images/vitesse-ia-relais.png" alt="Avant, le premier modèle était attendu 15 secondes. Après, un second modèle est interrogé au bout de 4 secondes et le premier prêt répond" width="100%">
+<img src="images/ia-relais.png" alt="Avant, le premier modèle était attendu 15 secondes. Après, un second modèle est interrogé au bout de 4 secondes et le premier prêt répond" width="100%">
 
 | Situation rejouée | Avant | Après |
 |---|---|---|
@@ -94,7 +94,7 @@ Dans la « journée normale », le premier modèle reste bloqué une fois sur se
 
 Chaque requête a été ralentie à 300 ms, contre 2 ms en ligne. Une base lente ne doit ralentir que la personne qui attend, pas tous les serveurs en même temps.
 
-<img src="../images/vitesse-base.png" alt="Nova se bloquait dans 124 essais sur 185, puis dans aucun" width="100%">
+<img src="images/base.png" alt="Nova se bloquait dans 124 essais sur 185, puis dans aucun" width="100%">
 
 Environ 300 lectures et écritures ont été sorties de la boucle principale du bot.
 
@@ -102,7 +102,7 @@ Environ 300 lectures et écritures ont été sorties de la boucle principale du 
 
 La copie a reçu en même temps des commandes, des messages et des questions à l'IA, de plus en plus vite, par paliers de 15 secondes.
 
-<img src="../images/vitesse-charge.png" alt="95 % des commandes : 44 ms à 5 par seconde, 52 ms à 100 par seconde, 3,6 secondes à 150 et 13,6 secondes à 200" width="100%">
+<img src="images/charge.png" alt="95 % des commandes : 44 ms à 5 par seconde, 52 ms à 100 par seconde, 3,6 secondes à 150 et 13,6 secondes à 200" width="100%">
 
 | Charge | Processeur | Mémoire | Commandes sans réponse |
 |---|---|---|---|
@@ -147,10 +147,10 @@ Une mise à jour redémarre Nova. Ses 25 serveurs sont chargés en 0,1 seconde, 
 
 <div align="center">
 
-[Accueil](../README.md) · [Audit de sécurité](securite-2026-12.md) · [Les technologies](../coulisses/README.md)
+[Tous les audits](../README.md) · [Audit de sécurité](../securite-2026-12/README.md) · [Les technologies](../../coulisses/README.md)
 
 <sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 
-<img src="../images/pied.png" alt="Un service EZA Group, créé par Harven" width="100%">
+<img src="../../images/pied.png" alt="Un service EZA Group, créé par Harven" width="100%">
 
 </div>

@@ -1,4 +1,4 @@
-<img src="../images/entete-logs.png" alt="Logs" width="100%">
+<img src="../images/entetes/logs.png" alt="Logs" width="100%">
 
 # Logs
 

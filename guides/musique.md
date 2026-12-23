@@ -1,4 +1,4 @@
-<img src="../images/entete-musique.png" alt="Musique et radio" width="100%">
+<img src="../images/entetes/musique.png" alt="Musique et radio" width="100%">
 
 # Musique et radio
 
@@ -15,13 +15,13 @@ Rejoins un salon vocal et tape `/play`, suivi d'un titre, d'un artiste ou d'un l
 
 `/setup` crée un salon avec un lecteur toujours à jour : le titre, la suite et tous les boutons. Personne n'a de commande à retenir.
 
-<img src="../images/musique-accueil.png" alt="Le panneau de musique" width="520">
+<img src="../images/captures/musique-accueil.png" alt="Le panneau de musique" width="520">
 
 ## Les paroles et les playlists
 
-<img src="../images/paroles.png" alt="Les paroles en direct" width="760">
+<img src="../images/captures/paroles.png" alt="Les paroles en direct" width="760">
 
-<img src="../images/playlists.png" alt="Les playlists" width="760">
+<img src="../images/captures/playlists.png" alt="Les playlists" width="760">
 
 ## La radio
 

@@ -1,4 +1,4 @@
-<img src="../images/entete-accueil.png" alt="Accueil et messages" width="100%">
+<img src="../images/entetes/accueil.png" alt="Accueil et messages" width="100%">
 
 # Accueil et messages
 
@@ -30,7 +30,7 @@ Tu peux aussi envoyer un message privé, donner un rôle à l'arrivée, et annon
 
 ## Programmer des messages
 
-<img src="../images/messages.png" alt="Les messages programmés" width="760">
+<img src="../images/captures/messages.png" alt="Les messages programmés" width="760">
 
 1. **Pars d'un modèle**, ou écris le tien. Le vrai message s'affiche en haut et change à chaque réglage.
 2. **Choisis quand** : tous les jours, certains jours, chaque mois, une seule fois…

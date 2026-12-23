@@ -1,4 +1,4 @@
-<img src="../images/entete-communaute.png" alt="Communauté" width="100%">
+<img src="../images/entetes/communaute.png" alt="Communauté" width="100%">
 
 # Communauté
 

@@ -1,4 +1,4 @@
-<img src="../images/entete-premium.png" alt="Premium" width="100%">
+<img src="../images/entetes/premium.png" alt="Premium" width="100%">
 
 # Premium
 

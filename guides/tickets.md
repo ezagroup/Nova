@@ -1,4 +1,4 @@
-<img src="../images/entete-tickets.png" alt="Tickets" width="100%">
+<img src="../images/entetes/tickets.png" alt="Tickets" width="100%">
 
 # Tickets
 
@@ -15,7 +15,7 @@ Un ticket, c'est un salon privé entre un membre et ton équipe. Rien ne se perd
 
 ## Dans un ticket
 
-<img src="../images/ticket.png" alt="Un ticket" width="760">
+<img src="../images/captures/ticket.png" alt="Un ticket" width="760">
 
 | Bouton | Ce qu'il fait |
 |---|---|

@@ -1,4 +1,4 @@
-<img src="../images/entete-arborescence.png" alt="L'arborescence" width="100%">
+<img src="../images/entetes/arborescence.png" alt="L'arborescence" width="100%">
 
 # L'arborescence
 
@@ -12,6 +12,7 @@ Nova
 │   ├── Démarrage et commandes
 │   ├── Une seule Nova active à la fois
 │   ├── Reprise après un redémarrage
+│   ├── Chronomètre de chaque commande
 │   └── Règles d'accès : qui a le droit de faire quoi
 │
 ├── Musique
@@ -59,7 +60,8 @@ Nova
 │   ├── Annuaire des serveurs
 │   ├── Mon compte, abonnement et reçus
 │   ├── Idées et avis
-│   └── Pages légales
+│   ├── Pages légales
+│   └── Protections, derrière Cloudflare
 │
 ├── Paiements
 │   ├── Premium et Premium Perso
@@ -83,8 +85,15 @@ ezagroup/Nova (ce dépôt)
 ├── CHANGELOG.md      Les grandes mises à jour
 ├── guides/           Apprendre à utiliser Nova
 ├── coulisses/        Comprendre comment elle marche
+├── audits/           Ce qui a été testé, trouvé et corrigé
+│   ├── securite-2026-12/   Le rapport, ses images et son PDF
+│   └── vitesse-2026-12/    Le rapport, ses images et son PDF
 ├── projet/           Sa taille, son histoire, la suite
-├── images/           Les captures et les en-têtes
+├── images/
+│   ├── captures/     Les écrans de Nova
+│   ├── cartes/       Les vignettes de l'accueil
+│   ├── entetes/      Le haut de chaque page
+│   └── icones/       Les icônes des fonctions
 └── marque/           Le logo et les badges
 ```
 

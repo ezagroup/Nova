@@ -1,4 +1,4 @@
-<img src="../images/entete-coulisses-securite.png" alt="La sécurité, vue de l'intérieur" width="100%">
+<img src="../images/entetes/coulisses-securite.png" alt="La sécurité, vue de l'intérieur" width="100%">
 
 # La sécurité, vue de l'intérieur
 
@@ -34,9 +34,16 @@ flowchart TB
 - **Une mise à jour ne laisse rien de bloqué.** Un mode raid ou un salon ralenti commencé avant un redémarrage se termine normalement après.
 - **Ce que tu testes est ce qui arrivera.** « Essayer un message » passe par la vraie vérification.
 
+## Qui a le droit de faire quoi
+
+- **Les droits sont vérifiés par Nova**, à l'ouverture d'un panneau puis à chaque clic. Quelqu'un qui perd son rôle perd ses accès aussitôt.
+- **La hiérarchie est respectée** : un modérateur ne peut pas avertir quelqu'un de plus haut placé que lui.
+- **Un rôle avec des pouvoirs n'est jamais donné automatiquement.**
+- **Un lien donné par un membre est contrôlé** avant d'être ouvert.
+
 ## Ce qui a été vérifié
 
-Les failles trouvées et corrigées sont publiées dans l'[audit de sécurité de décembre 2026](../audits/securite-2026-12.md).
+En décembre 2026, 3 271 essais sur le bot et 246 sur le site. **21 failles trouvées, 21 corrigées.** Tout est publié : [l'audit de sécurité](../audits/securite-2026-12/README.md).
 
 ## Ce que voit l'équipe Nova
 

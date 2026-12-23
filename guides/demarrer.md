@@ -1,4 +1,4 @@
-<img src="../images/entete-demarrer.png" alt="Bien démarrer" width="100%">
+<img src="../images/entetes/demarrer.png" alt="Bien démarrer" width="100%">
 
 # Bien démarrer
 
@@ -16,7 +16,7 @@ Nova s'installe en une minute. Tout se fait avec des boutons, et chaque réglage
 > [!TIP]
 > Ton serveur n'apparaît pas dans la liste ? Tu n'as pas la permission « Gérer le serveur ». Demande à son propriétaire.
 
-<img src="../images/installation.png" alt="L'installation de Nova" width="760">
+<img src="../images/captures/installation.png" alt="L'installation de Nova" width="760">
 
 ## Les commandes à retenir
 

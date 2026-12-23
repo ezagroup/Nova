@@ -1,4 +1,4 @@
-<img src="../images/entete-permissions.png" alt="Permissions" width="100%">
+<img src="../images/entetes/permissions.png" alt="Permissions" width="100%">
 
 # Permissions
 

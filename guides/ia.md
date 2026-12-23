@@ -1,4 +1,4 @@
-<img src="../images/entete-ia.png" alt="Intelligence artificielle" width="100%">
+<img src="../images/entetes/ia.png" alt="Intelligence artificielle" width="100%">
 
 # Intelligence artificielle
 
@@ -10,7 +10,7 @@
 
 ## La laisser agir
 
-<img src="../images/ia-agit.png" alt="L'IA qui agit" width="380">
+<img src="../images/captures/ia-agit.png" alt="L'IA qui agit" width="380">
 
 | Tu lui dis | Ce qui se passe |
 |---|---|
@@ -28,7 +28,7 @@ Elle ne bannit personne, ne supprime rien et n'achète jamais à ta place.
 
 Tu vois tout, et tu effaces tout, dans `/ia`.
 
-<img src="../images/ia-carte.png" alt="La carte /ia" width="380">
+<img src="../images/captures/ia-carte.png" alt="La carte /ia" width="380">
 
 Envie de lui parler à voix haute ? [C'est par ici](ia-vocale.md).
 

@@ -1,4 +1,4 @@
-<img src="../images/entete-faq.png" alt="Questions fréquentes" width="100%">
+<img src="../images/entetes/faq.png" alt="Questions fréquentes" width="100%">
 
 # Questions fréquentes
 

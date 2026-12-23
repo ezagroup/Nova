@@ -1,4 +1,6 @@
-# <img src="../images/icone-tickets.png" width="36" alt=""> Tickets
+<img src="../images/entete-tickets.png" alt="Tickets" width="100%">
+
+# Tickets
 
 Un ticket, c'est un salon privé entre un membre et ton équipe. Rien ne se perd dans les messages privés.
 
@@ -10,6 +12,8 @@ Un ticket, c'est un salon privé entre un membre et ton équipe. Rien ne se perd
 4. Choisis **le salon** où publier le panneau.
 
 ## Dans un ticket
+
+<img src="../images/ticket.png" alt="Un ticket" width="760">
 
 | Bouton | Ce qu'il fait |
 |---|---|
@@ -27,4 +31,10 @@ Il répond en premier, avec les informations que tu lui donnes, puis passe la ma
 
 ---
 
-[Tous les guides](../README.md#les-guides) · [Documentation complète](https://nova.ezagroup.fr/docs/tickets) · [Serveur support](https://discord.gg/rjuRmGbFrP)
+<div align="center">
+
+[← Logs](logs.md) · [Tous les guides](README.md) · [Accueil et messages →](accueil.md)
+
+<sub><a href="https://nova.ezagroup.fr/docs/tickets">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
+
+</div>

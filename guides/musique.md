@@ -1,4 +1,6 @@
-# <img src="../images/icone-musique.png" width="36" alt=""> Musique et radio
+<img src="../images/entete-musique.png" alt="Musique et radio" width="100%">
+
+# Musique et radio
 
 ## Lancer un titre
 
@@ -12,6 +14,16 @@ Rejoins un salon vocal et tape `/play`, suivi d'un titre, d'un artiste ou d'un l
 `/setup` crée un salon avec un lecteur toujours à jour : le titre, la suite et tous les boutons. Personne n'a de commande à retenir.
 
 <img src="../images/musique-accueil.png" alt="Le panneau de musique" width="520">
+
+## Les paroles et les playlists
+
+<img src="../images/paroles.png" alt="Les paroles en direct" width="760">
+
+<img src="../images/playlists.png" alt="Les playlists" width="760">
+
+## La radio
+
+`/radio` ouvre le panneau des radios : les stations choisies par Nova, tes favoris, et une recherche dans plus de 50 000 radios du monde entier.
 
 ## Les commandes utiles
 
@@ -28,4 +40,10 @@ Rejoins un salon vocal et tape `/play`, suivi d'un titre, d'un artiste ou d'un l
 
 ---
 
-[Tous les guides](../README.md#les-guides) · [Documentation complète](https://nova.ezagroup.fr/docs/musique) · [Serveur support](https://discord.gg/rjuRmGbFrP)
+<div align="center">
+
+[← Les commandes](commandes.md) · [Tous les guides](README.md) · [Intelligence artificielle →](ia.md)
+
+<sub><a href="https://nova.ezagroup.fr/docs/musique">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
+
+</div>

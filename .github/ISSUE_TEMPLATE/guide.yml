@@ -1,0 +1,23 @@
+name: Corriger un guide
+description: Une erreur, une phrase pas claire, ou quelque chose qui manque
+title: "[Guide] "
+labels: ["documentation"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Quel guide ?
+      placeholder: "Musique et radio"
+    validations:
+      required: true
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Qu'est-ce qui ne va pas ?
+      placeholder: "Le bouton n'a plus le même nom"
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Tu écrirais quoi à la place ? (facultatif)

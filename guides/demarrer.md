@@ -1,4 +1,6 @@
-# <img src="../images/icone-accueil.png" width="36" alt=""> Bien démarrer
+<img src="../images/entete-demarrer.png" alt="Bien démarrer" width="100%">
+
+# Bien démarrer
 
 Nova s'installe en une minute. Tout se fait avec des boutons, et chaque réglage peut être changé plus tard.
 
@@ -11,6 +13,8 @@ Nova s'installe en une minute. Tout se fait avec des boutons, et chaque réglage
 
 > [!TIP]
 > Ton serveur n'apparaît pas dans la liste ? Tu n'as pas la permission « Gérer le serveur ». Demande à son propriétaire.
+
+<img src="../images/installation.png" alt="L'installation de Nova" width="760">
 
 ## Les commandes à retenir
 
@@ -27,4 +31,10 @@ Nova s'installe en une minute. Tout se fait avec des boutons, et chaque réglage
 
 ---
 
-[Tous les guides](../README.md#les-guides) · [Documentation complète](https://nova.ezagroup.fr/docs/demarrer) · [Serveur support](https://discord.gg/rjuRmGbFrP)
+<div align="center">
+
+[Tous les guides](README.md) · [Permissions →](permissions.md)
+
+<sub><a href="https://nova.ezagroup.fr/docs/demarrer">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
+
+</div>

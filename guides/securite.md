@@ -1,4 +1,6 @@
-# <img src="../images/icone-securite.png" width="36" alt=""> Sécurité
+<img src="../images/entete-securite.png" alt="Sécurité" width="100%">
+
+# Sécurité
 
 ## Activer la sécurité
 
@@ -26,10 +28,20 @@ Tape `/securite`, puis **Tout protéger**. Les réglages conseillés s'activent 
 > [!WARNING]
 > Place le rôle de Nova **au-dessus** de ceux de tes membres. Sinon, Discord l'empêche d'agir.
 
+<img src="../images/securite.png" alt="Les réglages de sécurité" width="760">
+
 ## Ton serveur est attaqué ?
+
+<img src="../images/raid.png" alt="Une alerte pendant un raid" width="560">
 
 Dans l'alerte, un bouton expulse ceux qui viennent d'arriver. Nova note tout ce qui se passe, et tu peux appeler l'équipe anti-raid.
 
 ---
 
-[Tous les guides](../README.md#les-guides) · [Documentation complète](https://nova.ezagroup.fr/docs/securite) · [Serveur support](https://discord.gg/rjuRmGbFrP)
+<div align="center">
+
+[← Parler à Nova en vocal](ia-vocale.md) · [Tous les guides](README.md) · [Logs →](logs.md)
+
+<sub><a href="https://nova.ezagroup.fr/docs/securite">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
+
+</div>

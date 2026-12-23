@@ -1,4 +1,6 @@
-# <img src="../images/icone-ia.png" width="36" alt=""> Intelligence artificielle
+<img src="../images/entete-ia.png" alt="Intelligence artificielle" width="100%">
+
+# Intelligence artificielle
 
 ## Lui parler
 
@@ -24,9 +26,19 @@ Elle ne bannit personne, ne supprime rien et n'achète jamais à ta place.
 
 Tu vois tout, et tu effaces tout, dans `/ia`.
 
+<img src="../images/ia-carte.png" alt="La carte /ia" width="380">
+
+Envie de lui parler à voix haute ? [C'est par ici](ia-vocale.md).
+
 > [!IMPORTANT]
 > N'envoie jamais de mot de passe ni de document personnel à une IA. Tes messages passent par un fournisseur extérieur : tout est expliqué dans la [politique de confidentialité](https://nova.ezagroup.fr/confidentialite).
 
 ---
 
-[Tous les guides](../README.md#les-guides) · [Documentation complète](https://nova.ezagroup.fr/docs/ia) · [Serveur support](https://discord.gg/rjuRmGbFrP)
+<div align="center">
+
+[← Musique et radio](musique.md) · [Tous les guides](README.md) · [Parler à Nova en vocal →](ia-vocale.md)
+
+<sub><a href="https://nova.ezagroup.fr/docs/ia">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
+
+</div>

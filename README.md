@@ -97,14 +97,45 @@ Le guide complet est ici : [Bien démarrer](guides/demarrer.md).
 
 ## Les guides
 
-| | Guide | Ce que tu vas apprendre |
-|:-:|---|---|
-| <img src="images/icone-accueil.png" width="30" alt=""> | [Bien démarrer](guides/demarrer.md) | Installer Nova et faire les premiers réglages |
-| <img src="images/icone-musique.png" width="30" alt=""> | [Musique et radio](guides/musique.md) | Lancer un titre, le panneau, les playlists, le 24/7 |
-| <img src="images/icone-ia.png" width="30" alt=""> | [Intelligence artificielle](guides/ia.md) | Lui parler, la laisser agir, gérer sa mémoire |
-| <img src="images/icone-securite.png" width="30" alt=""> | [Sécurité](guides/securite.md) | Activer les neuf protections et les tester |
-| <img src="images/icone-tickets.png" width="30" alt=""> | [Tickets](guides/tickets.md) | Installer un support propre pour ton équipe |
-| <img src="images/icone-economie.png" width="30" alt=""> | [Économie](guides/economie.md) | Les coins, les missions, la boutique et les cagnottes |
+### Commencer
+
+| Guide | Ce que tu vas apprendre |
+|---|---|
+| [**Bien démarrer**](guides/demarrer.md) | Installer Nova et faire les premiers réglages |
+| [**Permissions**](guides/permissions.md) | Ce dont Nova a besoin, et pourquoi |
+| [**Les commandes**](guides/commandes.md) | Celles à connaître, rangées par sujet |
+
+### Écouter et discuter
+
+| Guide | Ce que tu vas apprendre |
+|---|---|
+| [**Musique et radio**](guides/musique.md) | Lancer un titre, le panneau, les playlists, les radios |
+| [**Intelligence artificielle**](guides/ia.md) | Lui parler, la laisser agir, gérer sa mémoire |
+| [**Parler à Nova en vocal**](guides/ia-vocale.md) | Lui parler à voix haute dans un salon vocal |
+
+### Protéger et organiser
+
+| Guide | Ce que tu vas apprendre |
+|---|---|
+| [**Sécurité**](guides/securite.md) | Activer les neuf protections et les tester |
+| [**Logs**](guides/logs.md) | Garder une trace de ce qui se passe |
+| [**Tickets**](guides/tickets.md) | Installer un support propre pour ton équipe |
+
+### Animer
+
+| Guide | Ce que tu vas apprendre |
+|---|---|
+| [**Accueil et messages**](guides/accueil.md) | Bienvenue, départs et messages programmés |
+| [**Économie**](guides/economie.md) | Les coins, les missions, la boutique et les cagnottes |
+| [**Communauté**](guides/communaute.md) | Le bump, les votes, les profils et les badges |
+
+### Pratique
+
+| Guide | Ce que tu vas apprendre |
+|---|---|
+| [**Premium**](guides/premium.md) | Comparer le gratuit et le Premium |
+| [**Questions fréquentes**](guides/faq.md) | Les solutions aux problèmes courants |
+| [**Reconnaître la vraie équipe**](guides/arnaques.md) | Vérifier quelqu'un et éviter les arnaques |
 
 Ces guides vont à l'essentiel. La référence, toujours à jour, c'est la [documentation du site](https://nova.ezagroup.fr/docs).
 
@@ -119,7 +150,18 @@ Ces guides vont à l'essentiel. La référence, toujours à jour, c'est la [docu
 | **Signaler un bug** | [Le formulaire de bug](../../issues/new/choose) |
 | **Proposer une idée** | [La page des idées](https://nova.ezagroup.fr/idees), où tout le monde vote |
 | **Signaler une faille** | [Lis d'abord la page sécurité](SECURITY.md), jamais en public |
+| **Vérifier un membre de l'équipe** | [Reconnaître la vraie équipe](guides/arnaques.md) |
 | **Parler d'un paiement** | Un ticket sur le serveur support, jamais ici |
+
+<br>
+
+## Tu utilises Nova ? Montre-le
+
+<div align="center">
+<img src="marque/badge-couleur.png" height="44" alt="Propulsé par Nova"> <img src="marque/badge-sombre.png" height="44" alt="Propulsé par Nova"> <img src="marque/badge-clair.png" height="44" alt="Propulsé par Nova">
+</div>
+
+Ces badges sont pour ton site ou ton serveur. Tu les trouves, avec le logo, dans [le dossier marque](marque/README.md).
 
 <br>
 
@@ -129,7 +171,7 @@ Ce dépôt est la **vitrine publique** de Nova : ses guides, ses nouveautés et 
 
 Nova, son nom, son logo, ses images et ses textes appartiennent à **EZA GROUP**. Les règles sont simples et écrites ici : [LICENSE.md](LICENSE.md).
 
-[Nouveautés](CHANGELOG.md) · [Conditions](https://nova.ezagroup.fr/conditions) · [Confidentialité](https://nova.ezagroup.fr/confidentialite) · [Mentions légales](https://nova.ezagroup.fr/mentions-legales)
+[Nouveautés](CHANGELOG.md) · [Être aidé](SUPPORT.md) · [Règles de vie](CODE_OF_CONDUCT.md) · [Conditions](https://nova.ezagroup.fr/conditions) · [Confidentialité](https://nova.ezagroup.fr/confidentialite) · [Mentions légales](https://nova.ezagroup.fr/mentions-legales)
 
 <br>
 

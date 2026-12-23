@@ -51,10 +51,17 @@ Le logo officiel des serveurs de musique de Nova et d'EZA GROUP.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="nova-lavalink-blanc.svg"><img src="nova-lavalink-noir.svg" height="64" alt="Le logo Nova Lavalink"></picture>
 
+La version encadrée :
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="nova-lavalink-cadre-blanc.svg"><img src="nova-lavalink-cadre-noir.svg" height="64" alt="Le logo Nova Lavalink, version encadrée"></picture>
+
 | Fichier | Pour |
 |---|---|
 | [SVG blanc](nova-lavalink-blanc.svg) · [PNG blanc](nova-lavalink-blanc.png) | Un fond sombre |
 | [SVG noir](nova-lavalink-noir.svg) · [PNG noir](nova-lavalink-noir.png) | Un fond clair |
+| [SVG encadré blanc](nova-lavalink-cadre-blanc.svg) · [PNG](nova-lavalink-cadre-blanc.png) | Un fond sombre, version encadrée |
+| [SVG encadré noir](nova-lavalink-cadre-noir.svg) · [PNG](nova-lavalink-cadre-noir.png) | Un fond clair, version encadrée |
+| [SVG encadré plein](nova-lavalink-cadre-plein.svg) · [PNG](nova-lavalink-cadre-plein.png) | N'importe quel fond |
 | [SVG icône](nova-lavalink-icone.svg) · [PNG icône](nova-lavalink-icone.png) | Une petite place : onglet, photo de profil |
 
 - **Oui** : le carré plein aux coins arrondis, à gauche du nom, en une seule couleur.

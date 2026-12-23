@@ -84,7 +84,7 @@ Ton problème n'est pas là ? [Trouve le bon endroit pour demander](../SUPPORT.m
 
 <div align="center">
 
-[← Premium](premium.md) · [Tous les guides](README.md) · [Reconnaître la vraie équipe →](arnaques.md)
+[← Achats et remboursements](achats.md) · [Tous les guides](README.md) · [Signaler, et faire appel →](signaler.md)
 
 <sub><a href="https://nova.ezagroup.fr/docs/faq">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

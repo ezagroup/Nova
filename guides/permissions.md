@@ -29,7 +29,7 @@ Pour ajouter Nova et ouvrir `/config`, il faut la permission **Gérer le serveur
 
 <div align="center">
 
-[← Bien démarrer](demarrer.md) · [Tous les guides](README.md) · [Les commandes →](commandes.md)
+[← Le panneau /config](config.md) · [Tous les guides](README.md) · [Les commandes →](commandes.md)
 
 <sub><a href="https://nova.ezagroup.fr/docs/configuration">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

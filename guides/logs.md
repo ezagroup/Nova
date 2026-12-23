@@ -31,7 +31,7 @@ Une sorte est trop bavarde ? Coupe-la, les autres continuent.
 
 <div align="center">
 
-[← Sécurité](securite.md) · [Tous les guides](README.md) · [Tickets →](tickets.md)
+[← Rôles](roles.md) · [Tous les guides](README.md) · [Tickets →](tickets.md)
 
 <sub><a href="https://nova.ezagroup.fr/docs/logs">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

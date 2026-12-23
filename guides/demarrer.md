@@ -35,7 +35,7 @@ Nova s'installe en une minute. Tout se fait avec des boutons, et chaque réglage
 
 <div align="center">
 
-[Tous les guides](README.md) · [Permissions →](permissions.md)
+[Tous les guides](README.md) · [Le panneau /config →](config.md)
 
 <sub><a href="https://nova.ezagroup.fr/docs/demarrer">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

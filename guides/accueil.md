@@ -45,7 +45,7 @@ Un serveur peut avoir 25 messages. Si l'un ne part pas, Nova prévient en privé
 
 <div align="center">
 
-[← Tickets](tickets.md) · [Tous les guides](README.md) · [Économie →](economie.md)
+[← Support vocal](support-vocal.md) · [Tous les guides](README.md) · [Économie →](economie.md)
 
 <sub><a href="https://nova.ezagroup.fr/docs/bienvenue">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

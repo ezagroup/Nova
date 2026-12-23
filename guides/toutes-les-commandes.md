@@ -44,7 +44,6 @@ Les **87 commandes** de Nova, au 23 décembre 2026. Tu n'as pas à les retenir :
 | Commande | Ce qu'elle fait | |
 |---|---|:-:|
 | `/ia` | Ton quota, sa mémoire, la voix et les crédits |  |
-| `/aiserver` | Crée un serveur complet à partir d'une phrase |  |
 
 ## Coins et boutique
 

@@ -134,7 +134,7 @@ Avec des démonstrations à essayer.
 
 ### La documentation
 
-Avec des schémas simples.
+Une recherche, des étapes à cocher et des choix guidés.
 
 <img src="../images/captures/site-documentation.png" alt="La documentation" width="860">
 

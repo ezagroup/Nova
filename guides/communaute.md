@@ -39,7 +39,7 @@ La candidature se fait dans [Mon compte](https://nova.ezagroup.fr/compte/verific
 
 <div align="center">
 
-[← Économie](economie.md) · [Tous les guides](README.md) · [Premium →](premium.md)
+[← Économie](economie.md) · [Tous les guides](README.md) · [Profils et badges →](profils.md)
 
 <sub><a href="https://nova.ezagroup.fr/docs/bump">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

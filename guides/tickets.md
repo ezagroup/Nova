@@ -35,7 +35,7 @@ Il répond en premier, avec les informations que tu lui donnes, puis passe la ma
 
 <div align="center">
 
-[← Logs](logs.md) · [Tous les guides](README.md) · [Accueil et messages →](accueil.md)
+[← Logs](logs.md) · [Tous les guides](README.md) · [Support vocal →](support-vocal.md)
 
 <sub><a href="https://nova.ezagroup.fr/docs/tickets">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

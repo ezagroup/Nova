@@ -60,6 +60,21 @@ flowchart TB
 
 Le numéro de ta carte va **directement chez Stripe**. Nova reçoit seulement la confirmation.
 
+## La documentation
+
+Ses textes sont dans Nova : une page et le bot se mettent donc à jour ensemble. Depuis le 23 décembre 2026, on peut aussi s'en servir, pas seulement la lire :
+
+| À essayer | Ce que ça fait |
+|---|---|
+| [La recherche](https://nova.ezagroup.fr/docs) | Trouve une page, une partie ou une commande. La touche `/` l'ouvre |
+| [Les permissions](https://nova.ezagroup.fr/docs/configuration) | Tu coches ce que tu veux faire, la liste des permissions suit |
+| [Le lecteur de musique](https://nova.ezagroup.fr/docs/musique) | Chaque bouton explique son effet |
+| [Vrai ou faux message](https://nova.ezagroup.fr/docs/verifier-equipe) | Un petit jeu pour repérer une arnaque |
+
+L'avancement (étapes cochées, pages lues) reste **dans ton navigateur**. Il n'est jamais envoyé à Nova.
+
+<img src="../images/captures/site-documentation.png" alt="La documentation du site, avec la recherche, les étapes et le sommaire" width="100%">
+
 ## Ce qui est public et en direct
 
 | Page | Ce qu'elle montre |

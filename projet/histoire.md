@@ -44,7 +44,7 @@ En moins d'une semaine, plus de 130 mises à jour.
 - **21 décembre** : [Nova Verified](https://nova.ezagroup.fr/nouveautes/Verif26NV), pour reconnaître les membres et les serveurs actifs.
 - **22 décembre** : [deux serveurs de musique](https://nova.ezagroup.fr/nouveautes/Serveurs2) qui se remplacent.
 - **23 décembre** : [la très grosse mise à jour](https://nova.ezagroup.fr/nouveautes/Maj23Dec6). IA, coins, tickets, sécurité, site : presque tout est refait. Et ce dépôt devient public.
-- **23 décembre, l'après-midi** : Nova passe deux [audits](../audits/README.md). 21 failles corrigées, la musique et l'IA qui attendent moins, et le site placé derrière Cloudflare.
+- **23 décembre, l'après-midi** : Nova passe deux [audits](../audits/README.md). 21 failles corrigées, la musique et l'IA qui attendent moins, le site placé derrière Cloudflare, et une [documentation](https://nova.ezagroup.fr/docs) refaite, qu'on peut essayer autant que lire.
 
 ---
 

@@ -42,7 +42,7 @@ Dans l'alerte, un bouton expulse ceux qui viennent d'arriver. Nova note tout ce 
 
 <div align="center">
 
-[← Parler à Nova en vocal](ia-vocale.md) · [Tous les guides](README.md) · [Logs →](logs.md)
+[← Parler à Nova en vocal](ia-vocale.md) · [Tous les guides](README.md) · [Modération →](moderation.md)
 
 <sub><a href="https://nova.ezagroup.fr/docs/securite">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

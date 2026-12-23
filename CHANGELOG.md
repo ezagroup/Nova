@@ -30,6 +30,8 @@ Les grandes mises à jour de Nova. Le détail, avec les images et les démonstra
 - Une base de données lente ne bloque plus Nova
 - L'IA interroge un second modèle si le premier tarde
 - Le site est protégé par Cloudflare
+- La documentation du site : une recherche, des étapes à cocher et des choix guidés, [à essayer ici](https://nova.ezagroup.fr/docs)
+- Neuf nouveaux guides dans ce dépôt : [la liste](guides/README.md)
 
 ![Corrigé](https://img.shields.io/badge/Corrig%C3%A9-c98a12?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE0LjcgNi4zYTEgMSAwIDAgMCAwIDEuNGwxLjYgMS42YTEgMSAwIDAgMCAxLjQgMGwzLjc3LTMuNzdhNiA2IDAgMCAxLTcuOTQgNy45NGwtNi45MSA2LjkxYTIuMTIgMi4xMiAwIDAgMS0zLTNsNi45MS02LjkxYTYgNiAwIDAgMSA3Ljk0LTcuOTRsLTMuNzYgMy43NnoiLz48L3N2Zz4%3D)
 - 21 failles de sécurité : [l'audit](audits/securite-2026-12/README.md)

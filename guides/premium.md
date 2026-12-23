@@ -41,7 +41,7 @@ Les prix à jour et les conditions sont sur [la page des offres](https://nova.ez
 
 <div align="center">
 
-[← Communauté](communaute.md) · [Tous les guides](README.md) · [Questions fréquentes →](faq.md)
+[← Fun et pratique](utilitaires.md) · [Tous les guides](README.md) · [Mon compte →](compte.md)
 
 <sub><a href="https://nova.ezagroup.fr/docs/premium">Documentation complète</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

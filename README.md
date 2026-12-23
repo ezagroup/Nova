@@ -63,7 +63,7 @@ Avant, il fallait cinq bots pour tenir un serveur Discord : un pour la musique, 
 
 ## Testée, et publiée
 
-Nova a été attaquée et chronométrée sur une copie en décembre 2026. Tout est publié, même ce qui n'allait pas.
+Nova a été attaquée et chronométrée sur une copie en décembre 2026. Les deux rapports sont publics, avec ce qui n'allait pas et ce qui a changé.
 
 <div align="center">
 <table>

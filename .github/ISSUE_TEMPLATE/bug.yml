@@ -1,0 +1,43 @@
+name: Signaler un bug
+description: Quelque chose ne marche pas dans Nova
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Ce signalement sera **public** : n'écris ni mot de passe, ni information personnelle, ni détail de paiement.
+        Une panne générale ? Regarde d'abord la [page de statut](https://nova.ezagroup.fr/status).
+  - type: dropdown
+    id: partie
+    attributes:
+      label: Quelle partie de Nova ?
+      options: [Musique et radio, IA, Sécurité, Tickets, Économie, Site, Réglages, Autre]
+    validations:
+      required: true
+  - type: textarea
+    id: action
+    attributes:
+      label: Qu'est-ce que tu as fait ?
+      placeholder: "J'ai tapé /play avec un lien Spotify"
+    validations:
+      required: true
+  - type: textarea
+    id: resultat
+    attributes:
+      label: Qu'est-ce qui s'est passé ?
+      description: Copie le message de Nova, ou ajoute une capture sans information personnelle.
+    validations:
+      required: true
+  - type: input
+    id: moment
+    attributes:
+      label: C'était quand ?
+      placeholder: "Aujourd'hui vers 18 h"
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Avant d'envoyer
+      options:
+        - label: Ce n'est pas une faille de sécurité, et je n'ai rien écrit de privé.
+          required: true

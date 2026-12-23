@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Proposer une idée
+    url: https://nova.ezagroup.fr/idees
+    about: Tout le monde peut voter, et tu suis l'avancement.
+  - name: Être aidé par l'équipe
+    url: https://discord.gg/rjuRmGbFrP
+    about: Ouvre un ticket sur le serveur support. C'est aussi ici pour les paiements.
+  - name: Signaler une faille de sécurité
+    url: https://github.com/ezagroup/Nova/blob/main/SECURITY.md
+    about: Jamais en public. Lis cette page d'abord.
+  - name: État de Nova en direct
+    url: https://nova.ezagroup.fr/status
+    about: Pour savoir si une panne est déjà connue.

@@ -12,6 +12,8 @@
 | **Environnement** | Copie locale de Nova. Aucun serveur, membre ou paiement réel touché |
 | **Volume** | 3 271 essais sur le bot, 246 sur les adresses du site, 913 tests automatiques |
 
+[Télécharger en PDF](securite-2026-12.pdf)
+
 Ce n'est pas un audit mené par un cabinet indépendant. La méthode, les résultats et les limites sont publiés pour que chacun puisse juger.
 
 ## Nova en bref
@@ -123,7 +125,7 @@ Un panneau ouvert gardait les droits de la personne au moment de l'ouverture. No
 
 Le bot a son propre site : documentation, annuaire, espace client et abonnements. Ses 98 adresses ont reçu 246 attaques, avec un inconnu, un faux jeton, un cookie inventé et des paramètres piégés.
 
-<img src="../images/site-documentation.png" alt="Le site de Nova, page de documentation" width="100%">
+<img src="../images/site-nouveaute.png" alt="Le site de Nova, page d'une nouveauté" width="100%">
 
 | Protection | Rôle |
 | --- | --- |

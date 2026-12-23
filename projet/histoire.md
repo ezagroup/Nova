@@ -2,6 +2,8 @@
 
 # L'histoire de Nova
 
+![Début : 8 décembre 2025](https://img.shields.io/badge/D%C3%A9but-8_d%C3%A9cembre_2025-c24fd0?style=flat-square&labelColor=15172a&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTggMnY0Ii8%2BIDxwYXRoIGQ9Ik0xNiAydjQiLz4gPHJlY3Qgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiB4PSIzIiB5PSI0IiByeD0iMiIvPiA8cGF0aCBkPSJNMyAxMGgxOCIvPjwvc3ZnPg%3D%3D) [![Toutes les nouveautés](https://img.shields.io/badge/Toutes_les_nouveaut%C3%A9s-3f7fe0?style=flat-square&labelColor=15172a&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTMgMTEgMTgtNXYxMkwzIDE0di0zeiIvPiA8cGF0aCBkPSJNMTEuNiAxNi44YTMgMyAwIDEgMS01LjgtMS42Ii8%2BPC9zdmc%2B)](https://nova.ezagroup.fr/nouveautes)
+
 Du premier enregistrement à aujourd'hui, d'après l'historique du projet et [les nouveautés du site](https://nova.ezagroup.fr/nouveautes).
 
 ```mermaid

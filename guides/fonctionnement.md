@@ -2,6 +2,8 @@
 
 # Comment fonctionne Nova
 
+![Python 3.11](https://img.shields.io/badge/Python_3.11-3776ab?style=flat-square&labelColor=15172a&logo=python&logoColor=white) ![discord.py 2.7](https://img.shields.io/badge/discord.py_2.7-5865f2?style=flat-square&labelColor=15172a&logo=discord&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&labelColor=15172a&logo=postgresql&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8e75f0?style=flat-square&labelColor=15172a&logo=googlegemini&logoColor=white) ![Groq en secours](https://img.shields.io/badge/Groq_en_secours-e0533a?style=flat-square&labelColor=15172a&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDhWNEg4Ii8%2BIDxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxMiIgeD0iNCIgeT0iOCIgcng9IjIiLz4gPHBhdGggZD0iTTIgMTRoMiIvPiA8cGF0aCBkPSJNMjAgMTRoMiIvPiA8cGF0aCBkPSJNMTUgMTN2MiIvPiA8cGF0aCBkPSJNOSAxM3YyIi8%2BPC9zdmc%2B) ![Lavalink 4](https://img.shields.io/badge/Lavalink_4-ff7139?style=flat-square&labelColor=15172a&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkgMThWNWwxMi0ydjEzIi8%2BIDxjaXJjbGUgY3g9IjYiIGN5PSIxOCIgcj0iMyIvPiA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE2IiByPSIzIi8%2BPC9zdmc%2B) ![Stripe](https://img.shields.io/badge/Stripe-635bff?style=flat-square&labelColor=15172a&logo=stripe&logoColor=white) ![Render](https://img.shields.io/badge/Render-3a3d52?style=flat-square&labelColor=15172a&logo=render&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&labelColor=15172a&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE1IDIydi00YTQuOCA0LjggMCAwIDAtMS0zLjVjMyAwIDYtMiA2LTUuNS4wOC0xLjI1LS4yNy0yLjQ4LTEtMy41LjI4LTEuMTUuMjgtMi4zNSAwLTMuNSAwIDAtMSAwLTMgMS41LTIuNjQtLjUtNS4zNi0uNS04IDBDNiAyIDUgMiA1IDJjLS4zIDEuMTUtLjMgMi4zNSAwIDMuNUE1LjQwMyA1LjQwMyAwIDAgMCA0IDljMCAzLjUgMyA1LjUgNiA1LjUtLjM5LjQ5LS42OCAxLjA1LS44NSAxLjY1LS4xNy42LS4yMiAxLjIzLS4xNSAxLjg1djQiLz48cGF0aCBkPSJNOSAxOGMtNC41MSAyLTUtMi03LTIiLz48L3N2Zz4%3D)
+
 Ce qui se passe quand tu tapes une commande, expliqué simplement. Le code reste privé, mais l'idée générale est ici.
 
 [Vue d'ensemble](#vue-densemble) · [Musique](#la-musique) · [IA](#lia) · [Voix](#lia-en-vocal) · [Sécurité](#la-sécurité) · [Mises à jour](#les-mises-à-jour) · [Données](#les-données)
@@ -139,7 +141,7 @@ Pas de V1 ni de V2 : Nova est mise à jour **en continu**, parfois plusieurs foi
 1. La nouvelle version démarre **à côté** de l'ancienne, qui continue de répondre.
 2. Quand elle est prête, elle prend la main.
 3. L'ancienne s'en aperçoit en quelques secondes et arrête de répondre. Jamais deux réponses à la fois.
-4. La musique reprend au même endroit, en général en **moins de 3 secondes**.
+4. La musique reprend au même endroit, en **3 secondes environ**.
 
 Les vraies mesures et le détail : [des mises à jour en continu](../projet/mises-a-jour.md).
 

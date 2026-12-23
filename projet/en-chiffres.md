@@ -2,6 +2,8 @@
 
 # Nova en chiffres
 
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&labelColor=15172a&logo=python&logoColor=white) ![Plus de 116 000 lignes](https://img.shields.io/badge/Plus_de_116_000_lignes-22a9bd?style=flat-square&labelColor=15172a&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgM3YxNmEyIDIgMCAwIDAgMiAyaDE2Ii8%2BIDxwYXRoIGQ9Ik0xOCAxN1Y5Ii8%2BIDxwYXRoIGQ9Ik0xMyAxN1Y1Ii8%2BIDxwYXRoIGQ9Ik04IDE3di0zIi8%2BPC9zdmc%2B) ![Compté automatiquement](https://img.shields.io/badge/Compt%C3%A9_automatiquement-2f9e5b?style=flat-square&labelColor=15172a&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTIwIDYgOSAxN2wtNS01Ii8%2BPC9zdmc%2B)
+
 <img src="../images/chiffres.png" alt="Nova en chiffres : 116 000 lignes de Python, 302 fichiers, 452 mises à jour, 847 vérifications automatiques, 87 commandes" width="100%">
 
 Compté le **23 décembre 2026**, directement dans le projet.

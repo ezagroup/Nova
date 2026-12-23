@@ -9,7 +9,7 @@
 ## Avant d'arriver sur Nova
 
 ```mermaid
-flowchart LR
+flowchart TB
     A(["Toi"]) --> B{{"Cloudflare"}}
     B -->|normal| C["Nova affiche<br/>la page"]
     B -->|robot connu| D["Arrêté"]

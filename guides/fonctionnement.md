@@ -39,7 +39,7 @@ flowchart LR
 Nova ne lit pas la musique elle-même. Elle la confie à des **serveurs spécialisés**, faits seulement pour ça. Le son reste donc fluide, même quand Nova est très demandée.
 
 ```mermaid
-flowchart LR
+flowchart TB
     P(["/play"]) --> R["Nova cherche<br/>le titre"]
     R --> F["File d'attente<br/>du serveur"]
     F --> L{{"Serveur<br/>de musique"}}
@@ -65,7 +65,7 @@ flowchart LR
 ## L'IA
 
 ```mermaid
-flowchart LR
+flowchart TB
     Q(["@Nova"]) --> C["Droit de répondre<br/>et messages restants"]
     C --> A{{"L'IA écrit"}}
     C --> M["Modération<br/>en même temps"]
@@ -111,7 +111,7 @@ Aucun son n'est enregistré par Nova. En mode normal, elle ne répond qu'aux phr
 Discord tient un journal de tout ce que font les admins et les bots. Nova le reçoit **en direct**, donc elle sait qui a fait quoi au moment où ça arrive.
 
 ```mermaid
-flowchart LR
+flowchart TB
     E(["Une action<br/>sur le serveur"]) --> R{{"Normal ?"}}
     R -->|oui| O["Rien à faire"]
     R -->|non| A["La protection<br/>que tu as choisie"]

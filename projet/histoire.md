@@ -46,6 +46,7 @@ En moins d'une semaine, plus de 130 mises à jour.
 - **23 décembre** : [la très grosse mise à jour](https://nova.ezagroup.fr/nouveautes/Maj23Dec6). IA, coins, tickets, sécurité, site : presque tout est refait. Et ce dépôt devient public.
 - **23 décembre, l'après-midi** : Nova passe deux [audits](../audits/README.md). 21 failles corrigées, la musique et l'IA qui attendent moins, le site placé derrière Cloudflare, et une [documentation](https://nova.ezagroup.fr/docs) refaite, qu'on peut essayer autant que lire.
 - **23 décembre, le soir** : un [troisième serveur de musique](../coulisses/serveurs-lavalink.md), et l'emplacement de chacun affiché en direct.
+- **23 décembre, le soir** : nos serveurs de musique ont leur [logo officiel](../marque/README.md#nova-lavalink).
 
 ---
 

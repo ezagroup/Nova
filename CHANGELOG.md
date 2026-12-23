@@ -45,6 +45,7 @@ Les grandes mises à jour de Nova. Le détail, avec les images et les démonstra
 - L'emplacement de chaque serveur, sur [Musique en direct](https://nova.ezagroup.fr/musique) et sur [le statut des serveurs](https://status-lavalink.ezagroup.org)
 - Deux pages pour tout comprendre : [la musique](coulisses/musique.md) et [les serveurs Lavalink](coulisses/serveurs-lavalink.md)
 - Un dossier complet sur [les pages de statut](statut/README.md), et 16 autres pages dans ce dépôt : [guides](guides/README.md), [coulisses](coulisses/README.md) et [projet](projet/README.md)
+- Nos serveurs de musique ont leur logo officiel, Nova Lavalink : [le voir](marque/README.md#nova-lavalink)
 
 ![Amélioré](https://img.shields.io/badge/Am%C3%A9lior%C3%A9-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNy03IDcgNyIvPiA8cGF0aCBkPSJNMTIgMTlWNSIvPjwvc3ZnPg%3D%3D)
 - Un serveur qui marche mal s'affiche en orange, au lieu d'être déclaré en panne

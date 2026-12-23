@@ -45,6 +45,25 @@ Pour une page GitHub :
 - **Oui** : le montrer pour parler de Nova, avec un peu d'espace autour.
 - **Non** : le modifier, changer ses couleurs, ou l'utiliser pour un autre bot.
 
+## Nova Lavalink
+
+Le logo officiel des serveurs de musique de Nova et d'EZA GROUP.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="nova-lavalink-blanc.svg"><img src="nova-lavalink-noir.svg" height="64" alt="Le logo Nova Lavalink"></picture>
+
+| Fichier | Pour |
+|---|---|
+| [SVG blanc](nova-lavalink-blanc.svg) · [PNG blanc](nova-lavalink-blanc.png) | Un fond sombre |
+| [SVG noir](nova-lavalink-noir.svg) · [PNG noir](nova-lavalink-noir.png) | Un fond clair |
+| [SVG icône](nova-lavalink-icone.svg) · [PNG icône](nova-lavalink-icone.png) | Une petite place : onglet, photo de profil |
+
+- **Oui** : le carré plein aux coins arrondis, à gauche du nom, en une seule couleur.
+- **Non** : l'incliner, le colorer, ou l'utiliser pour d'autres serveurs que les nôtres.
+
+[Lavalink](https://lavalink.dev), le programme libre qui tourne dessus, est un projet indépendant avec son propre logo. Celui-ci ne désigne que nos serveurs.
+
+## Les badges officiels
+
 Les badges « vérifié » et « officiel » ne sont pas à réutiliser : ils servent à reconnaître les vrais comptes.
 
 Les règles complètes sont dans [LICENSE.md](../LICENSE.md).

@@ -2,15 +2,17 @@
 
 # Les serveurs Lavalink
 
+<a href="https://status-lavalink.ezagroup.org"><picture><source media="(prefers-color-scheme: dark)" srcset="../marque/nova-lavalink-blanc.svg"><img src="../marque/nova-lavalink-noir.svg" height="46" alt="Nova Lavalink"></picture></a>
+
 ![Lavalink](https://img.shields.io/badge/Lavalink-ff7139?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkgMThWNWwxMi0ydjEzIi8%2BIDxjaXJjbGUgY3g9IjYiIGN5PSIxOCIgcj0iMyIvPiA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE2IiByPSIzIi8%2BPC9zdmc%2B) ![Trois serveurs](https://img.shields.io/badge/Trois_serveurs-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjgiIHg9IjIiIHk9IjIiIHJ4PSIyIiByeT0iMiIvPjxyZWN0IHdpZHRoPSIyMCIgaGVpZ2h0PSI4IiB4PSIyIiB5PSIxNCIgcng9IjIiIHJ5PSIyIi8%2BPGxpbmUgeDE9IjYiIHgyPSI2LjAxIiB5MT0iNiIgeTI9IjYiLz48bGluZSB4MT0iNiIgeDI9IjYuMDEiIHkxPSIxOCIgeTI9IjE4Ii8%2BPC9zdmc%2B) [![Statut en direct](https://img.shields.io/badge/Statut_en_direct-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgM3YxNmEyIDIgMCAwIDAgMiAyaDE2Ii8%2BIDxwYXRoIGQ9Ik0xOCAxN1Y5Ii8%2BIDxwYXRoIGQ9Ik0xMyAxN1Y1Ii8%2BIDxwYXRoIGQ9Ik04IDE3di0zIi8%2BPC9zdmc%2B)](https://status-lavalink.ezagroup.org)
 
 [Lavalink](https://lavalink.dev) est un programme libre qui prépare le son et l'envoie dans les salons vocaux. Nova en a **trois à elle**, tous au même rang : aucun n'est là « juste au cas où ».
 
 | Serveur | Où il est | Son état en direct |
 |---|---|---|
-| **Nova Lavalink 1** | Oregon, États-Unis | [lavalink-1.ezagroup.org](https://lavalink-1.ezagroup.org) |
-| **Nova Lavalink 2** | Virginie, États-Unis | [lavalink-2.ezagroup.org](https://lavalink-2.ezagroup.org) |
-| **Nova Lavalink 3** | Ohio, États-Unis | [lavalink-3.ezagroup.org](https://lavalink-3.ezagroup.org) |
+| <a href="https://lavalink-1.ezagroup.org"><picture><source media="(prefers-color-scheme: dark)" srcset="../marque/nova-lavalink-1-blanc.svg"><img src="../marque/nova-lavalink-1-noir.svg" height="30" alt="Nova Lavalink 1"></picture></a> | Oregon, États-Unis | [lavalink-1.ezagroup.org](https://lavalink-1.ezagroup.org) |
+| <a href="https://lavalink-2.ezagroup.org"><picture><source media="(prefers-color-scheme: dark)" srcset="../marque/nova-lavalink-2-blanc.svg"><img src="../marque/nova-lavalink-2-noir.svg" height="30" alt="Nova Lavalink 2"></picture></a> | Virginie, États-Unis | [lavalink-2.ezagroup.org](https://lavalink-2.ezagroup.org) |
+| <a href="https://lavalink-3.ezagroup.org"><picture><source media="(prefers-color-scheme: dark)" srcset="../marque/nova-lavalink-3-blanc.svg"><img src="../marque/nova-lavalink-3-noir.svg" height="30" alt="Nova Lavalink 3"></picture></a> | Ohio, États-Unis | [lavalink-3.ezagroup.org](https://lavalink-3.ezagroup.org) |
 
 Les trois ensemble : [status-lavalink.ezagroup.org](https://status-lavalink.ezagroup.org). [Comment lire ces pages](../statut/serveurs-de-musique.md)
 

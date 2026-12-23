@@ -43,7 +43,7 @@ flowchart TB
 
 ## Ce qui a été vérifié
 
-En décembre 2026, 3 271 essais sur le bot et 246 sur le site. **21 failles trouvées, 21 corrigées.** Tout est publié : [l'audit de sécurité](../audits/securite-2026-12/README.md).
+En décembre 2026, 3 271 essais sur le bot et 246 sur le site. **21 failles corrigées.** Le rapport est public : [l'audit de sécurité](../audits/securite-2026-12/README.md).
 
 ## Ce que voit l'équipe Nova
 

@@ -2,7 +2,7 @@
 
 # Audit de sécurité, décembre 2026
 
-**21 failles trouvées, 21 corrigées et en ligne.** Trois étaient graves. L'audit couvre le bot, le site, les paiements, l'IA, la base de données et les sauvegardes.
+**21 failles corrigées et en ligne.** Trois étaient graves. L'audit couvre le bot, le site, les paiements, l'IA, la base de données et les sauvegardes.
 
 - **Le point faible :** des droits mal vérifiés, dans près de la moitié des cas.
 - **Le point fort :** les paiements, les coins et la base de données ont résisté à toutes les attaques.

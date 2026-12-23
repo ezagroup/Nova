@@ -7,7 +7,7 @@ Nova est attaquée et chronométrée sur une copie, puis corrigée. Chaque audit
 <div align="center">
 <table>
 <tr>
-<td width="50%"><a href="securite-2026-12/README.md"><img src="../images/cartes/audit-securite.png" alt="Audit de sécurité, décembre 2026 : 21 failles trouvées, 21 corrigées, 3 271 essais sur le bot"></a></td>
+<td width="50%"><a href="securite-2026-12/README.md"><img src="../images/cartes/audit-securite.png" alt="Audit de sécurité, décembre 2026 : 21 failles corrigées, 3 271 essais sur le bot"></a></td>
 <td width="50%"><a href="vitesse-2026-12/README.md"><img src="../images/cartes/audit-vitesse.png" alt="Audit de vitesse, décembre 2026 : 1 ms avant de répondre, 100 commandes par seconde, 0 commande perdue"></a></td>
 </tr>
 </table>
@@ -15,7 +15,7 @@ Nova est attaquée et chronométrée sur une copie, puis corrigée. Chaque audit
 
 | Audit | Date | Ce qui a été testé | Résultat | |
 |---|---|---|---|---|
-| [**Sécurité**](securite-2026-12/README.md) | 23 décembre 2026 | Bot, site, paiements, IA, données, sauvegardes | 21 failles trouvées, 21 corrigées | [PDF](securite-2026-12/audit-securite-nova-2026-12.pdf) |
+| [**Sécurité**](securite-2026-12/README.md) | 23 décembre 2026 | Bot, site, paiements, IA, données, sauvegardes | 21 failles corrigées | [PDF](securite-2026-12/audit-securite-nova-2026-12.pdf) |
 | [**Vitesse**](vitesse-2026-12/README.md) | 23 décembre 2026 | Commandes, panneaux, musique, IA, site, forte charge | 8 lenteurs corrigées, 100 commandes par seconde | [PDF](vitesse-2026-12/audit-vitesse-nova-2026-12.pdf) |
 
 ## Aller droit au but

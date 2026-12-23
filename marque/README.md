@@ -33,14 +33,21 @@ Pour une page GitHub :
 
 | Couleur | Code |
 |---|---|
-| Cyan | `#35D7EE` |
-| Violet | `#9B7BFF` |
-| Rose | `#EA7DF5` |
-| Nuit | `#0B0C14` |
+| Blanc | `#F3F3F1` |
+| Nuit | `#17181C` |
+| Graphite | `#24262B` |
+| Vert du badge officiel | `#4DBC64` |
 
 ## Le logo
 
-<img src="logo.png" width="140" alt="Le logo de Nova">
+<img src="logo.svg" width="140" alt="Le logo de Nova : une comète sombre avec deux yeux, sur un rond clair">
+
+C'est **la comète claire**, choisie par le vote de la communauté le 23 décembre 2026.
+
+| Fichier | Pour |
+|---|---|
+| [SVG rond](logo.svg) | Un site, une page, n'importe quelle taille |
+| [PNG carré](logo.png) | Une photo de profil |
 
 - **Oui** : le montrer pour parler de Nova, avec un peu d'espace autour.
 - **Non** : le modifier, changer ses couleurs, ou l'utiliser pour un autre bot.

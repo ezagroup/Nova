@@ -89,7 +89,7 @@ Pour avancer vite sans rien casser.
 ## Comment on choisit
 
 1. **Il fait une seule chose, et bien.** La musique, c'est Lavalink. L'argent, c'est Stripe.
-2. **Il a un remplaçant** quand c'est important : deux serveurs de musique, une IA de secours, une voix de secours. Si le premier traîne, Nova passe au suivant sans attendre qu'il tombe : [les mesures](../audits/vitesse-2026-12/README.md).
+2. **Il a un remplaçant** quand c'est important : [trois serveurs de musique](../coulisses/serveurs-lavalink.md), une IA de secours, une voix de secours. Si le premier traîne, Nova passe au suivant sans attendre qu'il tombe : [les mesures](../audits/vitesse-2026-12/README.md).
 3. **Il reçoit le moins de données possible.** Ce que chaque service reçoit est écrit dans la [politique de confidentialité](https://nova.ezagroup.fr/confidentialite).
 
 > [!NOTE]

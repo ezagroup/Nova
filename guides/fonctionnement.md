@@ -43,7 +43,7 @@ La liste complète, avec les raisons : [les technologies](../projet/technologies
 
 ## La musique
 
-Nova ne lit pas la musique elle-même. Elle la confie à des **serveurs spécialisés**, faits seulement pour ça. Le son reste donc fluide, même quand Nova est très demandée.
+Nova ne lit pas la musique elle-même. Elle la confie à **trois serveurs spécialisés**, faits seulement pour ça. Le son reste donc fluide, même quand Nova est très demandée.
 
 ```mermaid
 flowchart TB
@@ -51,7 +51,7 @@ flowchart TB
     R --> F["File d'attente<br/>du serveur"]
     F --> L{{"Serveur<br/>de musique"}}
     L --> S(["Ton salon vocal"])
-    L -.->|en panne| L2["Serveur<br/>de secours"]
+    L -.->|en panne| L2["Un des deux<br/>autres serveurs"]
     L2 -.-> S
     classDef nova fill:#9b7bff,stroke:#35d7ee,color:#ffffff,stroke-width:3px
     classDef part fill:#15172a,stroke:#35d7ee,color:#ffffff
@@ -68,6 +68,8 @@ flowchart TB
 - **L'autoplay** : quand la file est vide, Nova part du dernier titre et en cherche de proches. Elle écarte ceux déjà passés, les compilations et les versions modifiées.
 - **Les paroles** : elles arrivent avec l'heure de chaque ligne. Nova les fait avancer avec la chanson, et s'arrête si tu mets en pause.
 - **Personne dans le salon** : la musique s'arrête après quelques minutes, pour ne pas jouer dans le vide.
+
+Tout le détail : [la musique](../coulisses/musique.md) et [les serveurs Lavalink](../coulisses/serveurs-lavalink.md).
 
 ## L'IA
 

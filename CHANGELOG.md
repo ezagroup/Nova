@@ -38,6 +38,20 @@ Les grandes mises à jour de Nova. Le détail, avec les images et les démonstra
 - 21 failles de sécurité : [l'audit](audits/securite-2026-12/README.md)
 - Un lien Spotify refusé ou un salon vocal muet ne fait plus attendre la musique : [les mesures](audits/vitesse-2026-12/README.md)
 
+### Le soir : un troisième serveur de musique
+
+![Nouveau](https://img.shields.io/badge/Nouveau-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuOTM3IDE1LjVBMiAyIDAgMCAwIDguNSAxNC4wNjNsLTYuMTM1LTEuNTgyYS41LjUgMCAwIDEgMC0uOTYyTDguNSA5LjkzNkEyIDIgMCAwIDAgOS45MzcgOC41bDEuNTgyLTYuMTM1YS41LjUgMCAwIDEgLjk2MyAwTDE0LjA2MyA4LjVBMiAyIDAgMCAwIDE1LjUgOS45MzdsNi4xMzUgMS41ODFhLjUuNSAwIDAgMSAwIC45NjRMMTUuNSAxNC4wNjNhMiAyIDAgMCAwLTEuNDM3IDEuNDM3bC0xLjU4MiA2LjEzNWEuNS41IDAgMCAxLS45NjMgMHoiLz4gPHBhdGggZD0iTTIwIDN2NCIvPiA8cGF0aCBkPSJNMjIgNWgtNCIvPiA8cGF0aCBkPSJNNCAxN3YyIi8%2BIDxwYXRoIGQ9Ik01IDE4SDMiLz48L3N2Zz4%3D)
+- Un troisième serveur de musique, dans l'Ohio : les écoutes se partagent entre les trois
+- L'emplacement de chaque serveur, sur [Musique en direct](https://nova.ezagroup.fr/musique) et sur [le statut des serveurs](https://status-lavalink.ezagroup.org)
+- Deux pages pour tout comprendre : [la musique](coulisses/musique.md) et [les serveurs Lavalink](coulisses/serveurs-lavalink.md)
+
+![Amélioré](https://img.shields.io/badge/Am%C3%A9lior%C3%A9-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNy03IDcgNyIvPiA8cGF0aCBkPSJNMTIgMTlWNSIvPjwvc3ZnPg%3D%3D)
+- Un serveur qui marche mal s'affiche en orange, au lieu d'être déclaré en panne
+
+![Corrigé](https://img.shields.io/badge/Corrig%C3%A9-c98a12?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE0LjcgNi4zYTEgMSAwIDAgMCAwIDEuNGwxLjYgMS42YTEgMSAwIDAgMCAxLjQgMGwzLjc3LTMuNzdhNiA2IDAgMCAxLTcuOTQgNy45NGwtNi45MSA2LjkxYTIuMTIgMi4xMiAwIDAgMS0zLTNsNi45MS02LjkxYTYgNiAwIDAgMSA3Ljk0LTcuOTRsLTMuNzYgMy43NnoiLz48L3N2Zz4%3D)
+- Un serveur dont la recherche marche une fois sur trois ne repasse plus devant les autres trop tôt
+- Un serveur à qui YouTube refuse la lecture est mis de côté plus longtemps
+
 [Voir la page](https://nova.ezagroup.fr/nouveautes/Maj23Dec6)
 
 ## 22 décembre 2026 · Deux serveurs de musique

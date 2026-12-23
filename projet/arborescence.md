@@ -18,7 +18,7 @@ Nova
 ├── Musique
 │   ├── Recherche et suggestions
 │   ├── File d'attente et lecteur
-│   ├── Serveurs de musique, avec relais en cas de panne
+│   ├── Trois serveurs de musique, avec relais en cas de panne
 │   ├── Autoplay
 │   ├── Playlists et favoris
 │   ├── Paroles qui suivent la chanson

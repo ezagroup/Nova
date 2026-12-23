@@ -91,7 +91,7 @@ Ce qui est gardé, combien de temps et chez qui : [politique de confidentialité
 
 <div align="center">
 
-[← Les coins](economie.md) · [Tout le dossier](README.md)
+[← Les coins](economie.md) · [Tout le dossier](README.md) · [La musique →](musique.md)
 
 <sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

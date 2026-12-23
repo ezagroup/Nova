@@ -12,8 +12,8 @@ Compté le **23 décembre 2026**, directement dans le projet.
 |---|--:|---|
 | **Lignes de Python** | 113 603 | Bot, site et tests, avec les commentaires et les lignes vides |
 | **Fichiers Python** | 299 | Sans les copies ni les fichiers de travail |
-| **Mises à jour enregistrées** | 477 | Depuis le 8 décembre 2025, dont plus de 280 en décembre 2026 |
-| **Vérifications automatiques** | 923 | Lancées avant chaque mise en ligne |
+| **Mises à jour enregistrées** | 482 | Depuis le 8 décembre 2025, dont plus de 280 en décembre 2026 |
+| **Vérifications automatiques** | 931 | Lancées avant chaque mise en ligne |
 | **Commandes** | 86 | Celles ouvertes à tous et aux admins |
 | **Pages de documentation** | 36 | [Sur le site](https://nova.ezagroup.fr/docs) |
 

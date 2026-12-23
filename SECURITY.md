@@ -22,6 +22,10 @@ Merci de prendre le temps de nous prévenir. **N'ouvre pas de signalement public
 - Ne ralentis pas Nova et ne la fais pas tomber.
 - Laisse-nous le temps de corriger avant d'en parler.
 
+## Les audits publiés
+
+- [Audit de sécurité, décembre 2026](audits/securite-2026-12.md)
+
 ## L'équipe ne te demandera jamais
 
 Ton mot de passe, ton code de connexion, ton numéro de carte. En cas de doute, `/verifier` te dit si une personne fait vraiment partie de l'équipe Nova.

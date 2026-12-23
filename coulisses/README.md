@@ -12,6 +12,7 @@ Comment chaque partie de Nova marche, avec des schémas. Le code reste privé, l
 | [**Les mises à jour**](../projet/mises-a-jour.md) | Pourquoi Nova redémarre, et comment la musique revient |
 | [**Les technologies**](../projet/technologies.md) | Avec quoi chaque système est fait, et pourquoi ? |
 | [**La sécurité**](securite.md) | Que fait Nova pendant une attaque ? |
+| [**L'audit de sécurité**](../audits/securite-2026-12.md) | Quelles failles ont été trouvées, et corrigées ? |
 | [**Les tickets**](tickets.md) | Qui répond, et quand ? |
 | [**Les coins**](economie.md) | Comment éviter la triche et les erreurs ? |
 | [**Le site et les paiements**](site.md) | Où passent mes données et ma carte ? |

@@ -1,0 +1,120 @@
+<img src="../images/entete-audit-securite.png" alt="Audit de sécurité de Nova, décembre 2026" width="100%">
+
+# Audit de sécurité, décembre 2026
+
+**21 failles trouvées, 21 corrigées et en ligne.** Trois étaient graves. L'audit couvre le bot, le site, les paiements, l'IA, la base de données et les sauvegardes.
+
+| | |
+|---|---|
+| **Date** | 23 décembre 2026 |
+| **Type** | Audit interne, avec accès complet au code |
+| **Mené par** | EZA Group, avec l'aide de Claude, une IA d'Anthropic |
+| **Environnement** | Copie locale de Nova. Aucun serveur, membre ou paiement réel touché |
+| **Volume** | 3 271 essais sur le bot, 246 sur les adresses du site, 913 tests automatiques |
+
+Ce n'est pas un audit mené par un cabinet indépendant. La méthode, les résultats et les limites sont publiés pour que chacun puisse juger.
+
+## Méthode
+
+1. **Lecture du code :** droits, liens sortants, paiements, clés, dépendances et historique des versions.
+2. **Attaque d'une copie complète**, avec plusieurs profils : personne sans compte, simple membre, modérateur, administrateur d'un autre serveur, et personne qui vient de perdre ses droits.
+3. **Correction**, puis nouvel essai de la même attaque.
+4. **Tests automatiques** sur les failles principales, pour éviter qu'elles reviennent.
+
+<img src="../images/audit-essais.png" alt="Nombre d'essais : panneaux et boutons 3 105, tests automatiques 913, pages piégées ouvertes 363, coins 264, adresses du site 246, outils de l'IA 143, commandes sans droits 88, tickets et modération 78" width="100%">
+
+## Résultats
+
+<img src="../images/audit-gravite.png" alt="Bot Discord : 3 graves, 5 moyennes, 7 faibles. Site : 2 moyennes, 3 faibles. Dépendances : 1 moyenne" width="100%">
+
+| Gravité | Définition |
+|---|---|
+| Grave | Donne des droits importants, ou peut toucher beaucoup de serveurs |
+| Moyenne | Demande des conditions particulières, ou a un effet limité |
+| Faible | Abus mineur, ou risque surtout théorique |
+
+La colonne « Type » suit le [classement CWE](https://cwe.mitre.org/).
+
+| N° | Gravité | Partie | Faille | Type |
+|---|---|---|---|---|
+| 1 | **Grave** | Bot | Un membre pouvait lever la sanction de quelqu'un d'autre | CWE-862 |
+| 2 | **Grave** | Bot | Des commandes internes exécutaient du code, protégées par un seul contrôle | CWE-749 |
+| 3 | **Grave** | Bot | Des commandes internes agissaient sur tous les serveurs, sans l'accord du propriétaire | CWE-250 |
+| 4 | Moyenne | Bot | Les avertissements groupés ne vérifiaient pas les droits | CWE-862 |
+| 5 | Moyenne | Bot | Une image géante pouvait remplir la mémoire | CWE-770 |
+| 6 | Moyenne | Bot | Des liens étaient ouverts sans vérifier leur destination | CWE-918 |
+| 7 | Moyenne | Bot | Les demandes de support vocal pouvaient être traitées par n'importe quel membre | CWE-862 |
+| 8 | Moyenne | Bot | Les rôles automatiques pouvaient donner un rôle avec des pouvoirs | CWE-269 |
+| 9 | Moyenne | Site | La connexion pouvait renvoyer vers un autre site | CWE-601 |
+| 10 | Moyenne | Site | Il manquait des limites de demandes et des protections du navigateur | CWE-770, CWE-1021 |
+| 11 | Moyenne | Dépendances | La bibliothèque d'images avait des failles connues | CWE-1395 |
+| 12 | Faible | Bot | La couleur de Nova pouvait être changée sans droits, sur un serveur Premium | CWE-862 |
+| 13 | Faible | Bot | Des panneaux restés ouverts marchaient encore après une perte de droits | CWE-863 |
+| 14 | Faible | Bot | Deux messages simultanés contournaient le délai de l'IA | CWE-362 |
+| 15 | Faible | Bot | Les signalements de publicité n'avaient pas de limite | CWE-770 |
+| 16 | Faible | Bot | Un membre de l'équipe sans ce droit pouvait masquer un avis | CWE-863 |
+| 17 | Faible | Bot | Gérer un seul salon suffisait pour en verrouiller un autre | CWE-863 |
+| 18 | Faible | Bot | Un modérateur pouvait avertir quelqu'un de plus haut placé | CWE-863 |
+| 19 | Faible | Site | Les signalements n'avaient pas de limite | CWE-770 |
+| 20 | Faible | Site | La durée de comparaison du secret des votes donnait des indices | CWE-208 |
+| 21 | Faible | Site | La page des écoutes permettait de retrouver un serveur | CWE-200 |
+
+## Les trois failles graves
+
+### 1. Lever la sanction de quelqu'un d'autre
+
+- **Cause :** la permission était déclarée sur une sous-commande. Discord n'applique pas ces permissions sur une sous-commande, donc la déclaration n'avait aucun effet.
+- **Correction :** Nova vérifie elle-même les droits, à l'ouverture du panneau puis à chaque clic. Lever un bannissement demande le droit de bannir.
+- **Prévention :** un test automatique échoue si une sous-commande compte seulement sur Discord pour ses droits.
+- **Exploitation :** les journaux, disponibles depuis fin octobre, montrent une seule utilisation de la commande, le 23 novembre. Rien ne permet de dire si elle était légitime.
+
+### 2. Exécution de code par des commandes internes
+
+- **Cause :** des outils de développement étaient restés actifs. Le compte Discord du créateur était leur seule protection.
+- **Correction :** ils sont désactivés sur la version en ligne. Un compte Discord volé ne suffit plus.
+
+### 3. Commandes internes trop puissantes
+
+- **Cause :** 24 commandes réservées au créateur marchaient sur tous les serveurs. Certaines pouvaient bannir ou supprimer en masse.
+- **Correction :** 14 sont désactivées sur la version en ligne. Les 10 autres ne marchent plus que sur les serveurs de l'équipe Nova.
+
+## Ce qui a résisté
+
+| Partie | Essais | Résultat |
+|---|---|---|
+| Paiements | Reçus d'autres clients, prix modifiés, fausses confirmations | Tout refusé |
+| Coins | 11 actions, 24 clics simultanés chacune | Aucun coin en trop |
+| Outils de l'IA | 143 appels, comme si l'IA était totalement manipulée | Aucun droit en plus pour un membre |
+| Tickets | Lecture, fermeture et suppression par un inconnu ou un autre serveur | Tout refusé |
+| Site | Code malveillant dans les noms, avis et profils, sur 121 pages | Aucun code exécuté |
+| Base de données | Accès publics et stockage des connexions | Aucun accès public, connexions stockées hachées |
+
+## Sauvegardes
+
+| | Avant | Depuis le 23 décembre |
+|---|---|---|
+| Retour en arrière | 6 heures | 7 jours, complet le 30 décembre |
+| Copie complète | Aucune automatique | Chaque nuit, gardée 14 jours |
+| Restauration | Jamais testée | Testée sur une copie, 178 tables retrouvées |
+
+## Limites
+
+- **Audit interne :** un regard extérieur pourrait trouver autre chose.
+- **IA :** ses outils ont été vérifiés, pas ses réponses. Elle peut toujours se tromper.
+- **Dépendances :** certaines ont des failles connues qui ne peuvent pas encore être corrigées. Elles sont suivies.
+- **Hors périmètre :** Discord, l'hébergeur, le fournisseur de la base de données et Stripe.
+- **Durée :** ce document décrit Nova au 23 décembre 2026. Un audit réduit les risques, il ne garantit pas l'absence de faille.
+
+## Signaler une faille
+
+La marche à suivre est dans [SECURITY.md](../SECURITY.md). Merci de ne pas ouvrir de signalement public.
+
+---
+
+<div align="center">
+
+[Accueil](../README.md) · [La sécurité, vue de l'intérieur](../coulisses/securite.md)
+
+<sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
+
+</div>

@@ -34,6 +34,10 @@ flowchart TB
 - **Une mise à jour ne laisse rien de bloqué.** Un mode raid ou un salon ralenti commencé avant un redémarrage se termine normalement après.
 - **Ce que tu testes est ce qui arrivera.** « Essayer un message » passe par la vraie vérification.
 
+## Ce qui a été vérifié
+
+Les failles trouvées et corrigées sont publiées dans l'[audit de sécurité de décembre 2026](../audits/securite-2026-12.md).
+
 ## Ce que voit l'équipe Nova
 
 L'équipe anti-raid voit **des nombres, jamais la liste de tes membres**. Elle ne peut agir sur ton serveur qu'avec l'accord du propriétaire, donné d'avance ou pour ce raid seulement. Tout ce qu'elle fait est annoncé dans ton salon d'alertes.

@@ -29,6 +29,12 @@ Pour une page GitHub :
 [![Propulsé par Nova](https://raw.githubusercontent.com/ezagroup/Nova/main/marque/badge-couleur.png)](https://nova.ezagroup.fr)
 ```
 
+## Le badge « Propulsé par Nova Lavalink »
+
+<img src="badge-lavalink-couleur.png" height="44" alt="Propulsé par Nova Lavalink">
+
+Pour les bots créés par EZA GROUP qui utilisent nos serveurs de musique. [Les fichiers, le code à copier et les règles](nova-lavalink.md#propulsé-par-nova-lavalink)
+
 ## Les couleurs
 
 | Couleur | Code |

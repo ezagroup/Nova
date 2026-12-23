@@ -39,7 +39,42 @@ Les trois ensemble : [status-lavalink.ezagroup.org](https://status-lavalink.ezag
 Le logo tout seul ne prouve rien : une image se copie. L'adresse, non.
 
 > [!WARNING]
-> Ces serveurs sont **privés** : seule Nova s'en sert. Personne ne les vend, ne les loue et ne donne de mot de passe pour s'y connecter. Si on te le propose, c'est une arnaque : [préviens-nous](https://discord.gg/rjuRmGbFrP).
+> Ces serveurs sont **privés**. Seuls Nova et les bots créés par EZA GROUP peuvent s'en servir. Personne ne vend ni ne donne d'accès en message privé. Si on te le propose, c'est une arnaque : [préviens-nous](https://discord.gg/rjuRmGbFrP).
+
+## Propulsé par Nova Lavalink
+
+Quand EZA GROUP crée un bot avec de la musique pour quelqu'un, elle peut lui prêter ses serveurs. Ce bot peut alors afficher ce badge.
+
+| Aperçu | Fichier | Pour |
+|:-:|---|---|
+| <img src="badge-lavalink-couleur.png" height="44" alt="Propulsé par Nova Lavalink"> | [badge-lavalink-couleur.png](badge-lavalink-couleur.png) | Tous les fonds |
+| <img src="badge-lavalink-sombre.png" height="44" alt=""> | [badge-lavalink-sombre.png](badge-lavalink-sombre.png) | Un fond sombre |
+| <img src="badge-lavalink-clair.png" height="44" alt=""> | [badge-lavalink-clair.png](badge-lavalink-clair.png) | Un fond clair |
+
+**Sur un site :**
+
+```html
+<a href="https://github.com/ezagroup/Nova/blob/main/marque/nova-lavalink.md">
+  <img src="https://raw.githubusercontent.com/ezagroup/Nova/main/marque/badge-lavalink-couleur.png" alt="Propulsé par Nova Lavalink" height="44">
+</a>
+```
+
+**Sur une page GitHub :**
+
+```markdown
+[![Propulsé par Nova Lavalink](https://raw.githubusercontent.com/ezagroup/Nova/main/marque/badge-lavalink-couleur.png)](https://github.com/ezagroup/Nova/blob/main/marque/nova-lavalink.md)
+```
+
+**Dans Discord**, en bas des messages du bot ou dans sa bio :
+
+```text
+Musique propulsée par Nova Lavalink
+```
+
+**Les règles**
+- Le badge est réservé aux bots qui utilisent vraiment nos serveurs, avec l'accord d'EZA GROUP.
+- Si le bot arrête de les utiliser, le badge s'enlève.
+- Il dit d'où vient la musique. Il ne veut pas dire que le bot est Nova, ni qu'il est géré par l'équipe de Nova.
 
 ## Le nom et le logo
 
@@ -47,7 +82,7 @@ Le logo, c'est **un carré plein aux coins arrondis, puis le nom « Nova Lavalin
 
 | Tu peux | Tu ne peux pas |
 |---|---|
-| Le montrer pour parler de nos serveurs : article, vidéo, capture | L'utiliser pour ton serveur, ton bot ou ton service |
+| Le montrer pour parler de nos serveurs : article, vidéo, capture | L'utiliser pour ton serveur, ton bot ou ton service, sauf [le badge](#propulsé-par-nova-lavalink) avec notre accord |
 | Mettre un lien vers cette page ou vers nos pages de statut | Faire croire que ton service vient de Nova ou d'EZA GROUP |
 | Utiliser [les fichiers d'origine](README.md#nova-lavalink) | Le modifier, l'incliner ou le colorer |
 

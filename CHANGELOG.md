@@ -6,34 +6,120 @@ Nova n'a **pas de numéro de version** : elle est mise à jour en continu, et ch
 
 Les grandes mises à jour de Nova. Le détail, avec les images et les démonstrations, est sur [la page des nouveautés](https://nova.ezagroup.fr/nouveautes).
 
+![Nouveau](https://img.shields.io/badge/Nouveau-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuOTM3IDE1LjVBMiAyIDAgMCAwIDguNSAxNC4wNjNsLTYuMTM1LTEuNTgyYS41LjUgMCAwIDEgMC0uOTYyTDguNSA5LjkzNkEyIDIgMCAwIDAgOS45MzcgOC41bDEuNTgyLTYuMTM1YS41LjUgMCAwIDEgLjk2MyAwTDE0LjA2MyA4LjVBMiAyIDAgMCAwIDE1LjUgOS45MzdsNi4xMzUgMS41ODFhLjUuNSAwIDAgMSAwIC45NjRMMTUuNSAxNC4wNjNhMiAyIDAgMCAwLTEuNDM3IDEuNDM3bC0xLjU4MiA2LjEzNWEuNS41IDAgMCAxLS45NjMgMHoiLz4gPHBhdGggZD0iTTIwIDN2NCIvPiA8cGF0aCBkPSJNMjIgNWgtNCIvPiA8cGF0aCBkPSJNNCAxN3YyIi8%2BIDxwYXRoIGQ9Ik01IDE4SDMiLz48L3N2Zz4%3D) ![Amélioré](https://img.shields.io/badge/Am%C3%A9lior%C3%A9-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNy03IDcgNyIvPiA8cGF0aCBkPSJNMTIgMTlWNSIvPjwvc3ZnPg%3D%3D) ![Corrigé](https://img.shields.io/badge/Corrig%C3%A9-c98a12?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE0LjcgNi4zYTEgMSAwIDAgMCAwIDEuNGwxLjYgMS42YTEgMSAwIDAgMCAxLjQgMGwzLjc3LTMuNzdhNiA2IDAgMCAxLTcuOTQgNy45NGwtNi45MSA2LjkxYTIuMTIgMi4xMiAwIDAgMS0zLTNsNi45MS02LjkxYTYgNiAwIDAgMSA3Ljk0LTcuOTRsLTMuNzYgMy43NnoiLz48L3N2Zz4%3D)
+
 ## 23 décembre 2026 · La très grosse mise à jour
 
-[Voir la page, avec le lecteur et les démonstrations à essayer](https://nova.ezagroup.fr/nouveautes/Maj23Dec6)
+![Nouveau](https://img.shields.io/badge/Nouveau-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuOTM3IDE1LjVBMiAyIDAgMCAwIDguNSAxNC4wNjNsLTYuMTM1LTEuNTgyYS41LjUgMCAwIDEgMC0uOTYyTDguNSA5LjkzNkEyIDIgMCAwIDAgOS45MzcgOC41bDEuNTgyLTYuMTM1YS41LjUgMCAwIDEgLjk2MyAwTDE0LjA2MyA4LjVBMiAyIDAgMCAwIDE1LjUgOS45MzdsNi4xMzUgMS41ODFhLjUuNSAwIDAgMSAwIC45NjRMMTUuNSAxNC4wNjNhMiAyIDAgMCAwLTEuNDM3IDEuNDM3bC0xLjU4MiA2LjEzNWEuNS41IDAgMCAxLS45NjMgMHoiLz4gPHBhdGggZD0iTTIwIDN2NCIvPiA8cGF0aCBkPSJNMjIgNWgtNCIvPiA8cGF0aCBkPSJNNCAxN3YyIi8%2BIDxwYXRoIGQ9Ik01IDE4SDMiLz48L3N2Zz4%3D)
+- Une cagnotte par serveur, des missions chaque jour et une vraie boutique
+- Les paroles qui suivent la chanson
+- Une équipe anti-raid à appeler, et un cahier de l'attaque
+- Les transcriptions de tickets à relire en ligne
+- Un espace client, des reçus en PDF et Premium Perso
 
-- **Musique** : nouveau lecteur, paroles qui suivent la chanson, playlists dans une seule carte, et deux serveurs de musique qui se remplacent.
-- **IA** : elle agit quand on lui demande, suit les discussions à plusieurs et répond de façon plus claire.
-- **Coins** : ils se gagnent en participant et ne s'achètent plus. Missions, boutique et cagnotte.
-- **Tickets** : formulaires, suivi de chaque demande et transcription à relire en ligne.
-- **Sécurité** : neuf protections revues, un cahier de l'attaque et une équipe anti-raid à appeler.
-- **Site** : un espace client complet, des reçus en PDF et Premium Perso.
-- **Réglages** : `/config` et `/help` tiennent dans une seule carte.
+![Amélioré](https://img.shields.io/badge/Am%C3%A9lior%C3%A9-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNy03IDcgNyIvPiA8cGF0aCBkPSJNMTIgMTlWNSIvPjwvc3ZnPg%3D%3D)
+- Le lecteur et les playlists, dans une seule carte
+- L'IA agit quand on lui demande, et suit les discussions à plusieurs
+- Les coins se gagnent en participant, ils ne s'achètent plus
+- Les neuf protections, `/config` et `/help`
+
+[Voir la page](https://nova.ezagroup.fr/nouveautes/Maj23Dec6)
 
 ## 22 décembre 2026 · Deux serveurs de musique
 
+![Nouveau](https://img.shields.io/badge/Nouveau-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuOTM3IDE1LjVBMiAyIDAgMCAwIDguNSAxNC4wNjNsLTYuMTM1LTEuNTgyYS41LjUgMCAwIDEgMC0uOTYyTDguNSA5LjkzNkEyIDIgMCAwIDAgOS45MzcgOC41bDEuNTgyLTYuMTM1YS41LjUgMCAwIDEgLjk2MyAwTDE0LjA2MyA4LjVBMiAyIDAgMCAwIDE1LjUgOS45MzdsNi4xMzUgMS41ODFhLjUuNSAwIDAgMSAwIC45NjRMMTUuNSAxNC4wNjNhMiAyIDAgMCAwLTEuNDM3IDEuNDM3bC0xLjU4MiA2LjEzNWEuNS41IDAgMCAxLS45NjMgMHoiLz4gPHBhdGggZD0iTTIwIDN2NCIvPiA8cGF0aCBkPSJNMjIgNWgtNCIvPiA8cGF0aCBkPSJNNCAxN3YyIi8%2BIDxwYXRoIGQ9Ik01IDE4SDMiLz48L3N2Zz4%3D)
+- Deux serveurs de musique privés, qui se partagent les écoutes et se remplacent
+- Un serveur public en dernier recours, si les deux tombent
+- Le serveur utilisé est affiché sur le panneau et sur la page Musique
+
+![Amélioré](https://img.shields.io/badge/Am%C3%A9lior%C3%A9-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNy03IDcgNyIvPiA8cGF0aCBkPSJNMTIgMTlWNSIvPjwvc3ZnPg%3D%3D)
+- Pendant une panne, la musique repart toute seule, sans rien faire
+
 [Voir la page](https://nova.ezagroup.fr/nouveautes/Serveurs2)
 
-- Si un serveur de musique tombe, l'autre prend le relais et la chanson continue.
+## 21 décembre 2026 · La musique survit aux redémarrages
 
-## 21 décembre 2026 · Nova Verified
+![Nouveau](https://img.shields.io/badge/Nouveau-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuOTM3IDE1LjVBMiAyIDAgMCAwIDguNSAxNC4wNjNsLTYuMTM1LTEuNTgyYS41LjUgMCAwIDEgMC0uOTYyTDguNSA5LjkzNkEyIDIgMCAwIDAgOS45MzcgOC41bDEuNTgyLTYuMTM1YS41LjUgMCAwIDEgLjk2MyAwTDE0LjA2MyA4LjVBMiAyIDAgMCAwIDE1LjUgOS45MzdsNi4xMzUgMS41ODFhLjUuNSAwIDAgMSAwIC45NjRMMTUuNSAxNC4wNjNhMiAyIDAgMCAwLTEuNDM3IDEuNDM3bC0xLjU4MiA2LjEzNWEuNS41IDAgMCAxLS45NjMgMHoiLz4gPHBhdGggZD0iTTIwIDN2NCIvPiA8cGF0aCBkPSJNMjIgNWgtNCIvPiA8cGF0aCBkPSJNNCAxN3YyIi8%2BIDxwYXRoIGQ9Ik01IDE4SDMiLz48L3N2Zz4%3D)
+- La musique reprend après un redémarrage : même titre, même endroit, même file
+- Nova Verified, pour reconnaître les membres actifs ([la page](https://nova.ezagroup.fr/nouveautes/Verif26NV))
+- Les messages programmés, pour les admins
+- La feuille de route des idées
+- Des profils publics, seulement si tu le veux
 
-[Voir la page](https://nova.ezagroup.fr/nouveautes/Verif26NV)
+![Amélioré](https://img.shields.io/badge/Am%C3%A9lior%C3%A9-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNy03IDcgNyIvPiA8cGF0aCBkPSJNMTIgMTlWNSIvPjwvc3ZnPg%3D%3D)
+- La page Musique en direct
+- L'annuaire et les fiches des serveurs
+- La navigation du site, surtout sur téléphone
 
-- Un badge pour reconnaître les membres et les serveurs actifs, après une candidature gratuite.
+[Voir la page](https://nova.ezagroup.fr/nouveautes/Maj21Dec6)
 
 ## 19 décembre 2026 · Le retour
 
+![Nouveau](https://img.shields.io/badge/Nouveau-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuOTM3IDE1LjVBMiAyIDAgMCAwIDguNSAxNC4wNjNsLTYuMTM1LTEuNTgyYS41LjUgMCAwIDEgMC0uOTYyTDguNSA5LjkzNkEyIDIgMCAwIDAgOS45MzcgOC41bDEuNTgyLTYuMTM1YS41LjUgMCAwIDEgLjk2MyAwTDE0LjA2MyA4LjVBMiAyIDAgMCAwIDE1LjUgOS45MzdsNi4xMzUgMS41ODFhLjUuNSAwIDAgMSAwIC45NjRMMTUuNSAxNC4wNjNhMiAyIDAgMCAwLTEuNDM3IDEuNDM3bC0xLjU4MiA2LjEzNWEuNS41IDAgMCAxLS45NjMgMHoiLz4gPHBhdGggZD0iTTIwIDN2NCIvPiA8cGF0aCBkPSJNMjIgNWgtNCIvPiA8cGF0aCBkPSJNNCAxN3YyIi8%2BIDxwYXRoIGQ9Ik01IDE4SDMiLz48L3N2Zz4%3D)
+- Un serveur de musique réservé à Nova, avec des secours
+- L'autoplay, qui enchaîne sur des titres du même style
+- La page Musique en direct
+- Une surveillance du site jour et nuit
+
+![Amélioré](https://img.shields.io/badge/Am%C3%A9lior%C3%A9-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNy03IDcgNyIvPiA8cGF0aCBkPSJNMTIgMTlWNSIvPjwvc3ZnPg%3D%3D)
+- Une musique plus rapide et plus stable
+- Le site, en clair ou en sombre
+- La page Statut
+
+![Corrigé](https://img.shields.io/badge/Corrig%C3%A9-c98a12?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE0LjcgNi4zYTEgMSAwIDAgMCAwIDEuNGwxLjYgMS42YTEgMSAwIDAgMCAxLjQgMGwzLjc3LTMuNzdhNiA2IDAgMCAxLTcuOTQgNy45NGwtNi45MSA2LjkxYTIuMTIgMi4xMiAwIDAgMS0zLTNsNi45MS02LjkxYTYgNiAwIDAgMSA3Ljk0LTcuOTRsLTMuNzYgMy43NnoiLz48L3N2Zz4%3D)
+- La radio et l'IA vocale marchent à nouveau
+- Plus de musique qui « joue » sans son après une coupure
+- Nova ne se reconnecte plus en double au vocal
+
 [Voir la page](https://nova.ezagroup.fr/nouveautes/Maj19Dec6)
 
-- Musique plus fiable, site refait et musique en direct.
+## 27 octobre 2026 · Parler à Nova à voix haute
+
+![Nouveau](https://img.shields.io/badge/Nouveau-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuOTM3IDE1LjVBMiAyIDAgMCAwIDguNSAxNC4wNjNsLTYuMTM1LTEuNTgyYS41LjUgMCAwIDEgMC0uOTYyTDguNSA5LjkzNkEyIDIgMCAwIDAgOS45MzcgOC41bDEuNTgyLTYuMTM1YS41LjUgMCAwIDEgLjk2MyAwTDE0LjA2MyA4LjVBMiAyIDAgMCAwIDE1LjUgOS45MzdsNi4xMzUgMS41ODFhLjUuNSAwIDAgMSAwIC45NjRMMTUuNSAxNC4wNjNhMiAyIDAgMCAwLTEuNDM3IDEuNDM3bC0xLjU4MiA2LjEzNWEuNS41IDAgMCAxLS45NjMgMHoiLz4gPHBhdGggZD0iTTIwIDN2NCIvPiA8cGF0aCBkPSJNMjIgNWgtNCIvPiA8cGF0aCBkPSJNNCAxN3YyIi8%2BIDxwYXRoIGQ9Ik01IDE4SDMiLz48L3N2Zz4%3D)
+- Parler à Nova dans un salon vocal, avec `/ia`
+- `/bump`, pour faire remonter son serveur
+- Les votes et les avis sur les fiches des serveurs
+
+![Amélioré](https://img.shields.io/badge/Am%C3%A9lior%C3%A9-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNy03IDcgNyIvPiA8cGF0aCBkPSJNMTIgMTlWNSIvPjwvc3ZnPg%3D%3D)
+- La radio, entièrement refaite dans `/radio`
+- `/profil` et les profils sur le site
+- `/premium`, plus clair
+
+![Corrigé](https://img.shields.io/badge/Corrig%C3%A9-c98a12?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE0LjcgNi4zYTEgMSAwIDAgMCAwIDEuNGwxLjYgMS42YTEgMSAwIDAgMCAxLjQgMGwzLjc3LTMuNzdhNiA2IDAgMCAxLTcuOTQgNy45NGwtNi45MSA2LjkxYTIuMTIgMi4xMiAwIDAgMS0zLTNsNi45MS02LjkxYTYgNiAwIDAgMSA3Ljk0LTcuOTRsLTMuNzYgMy43NnoiLz48L3N2Zz4%3D)
+- Des fenêtres qui ne s'ouvraient plus
+
+[Voir la page](https://nova.ezagroup.fr/nouveautes/MG9ql97Di)
+
+## 26 octobre 2026 · Tout se règle au même endroit
+
+![Nouveau](https://img.shields.io/badge/Nouveau-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuOTM3IDE1LjVBMiAyIDAgMCAwIDguNSAxNC4wNjNsLTYuMTM1LTEuNTgyYS41LjUgMCAwIDEgMC0uOTYyTDguNSA5LjkzNkEyIDIgMCAwIDAgOS45MzcgOC41bDEuNTgyLTYuMTM1YS41LjUgMCAwIDEgLjk2MyAwTDE0LjA2MyA4LjVBMiAyIDAgMCAwIDE1LjUgOS45MzdsNi4xMzUgMS41ODFhLjUuNSAwIDAgMSAwIC45NjRMMTUuNSAxNC4wNjNhMiAyIDAgMCAwLTEuNDM3IDEuNDM3bC0xLjU4MiA2LjEzNWEuNS41IDAgMCAxLS45NjMgMHoiLz4gPHBhdGggZD0iTTIwIDN2NCIvPiA8cGF0aCBkPSJNMjIgNWgtNCIvPiA8cGF0aCBkPSJNNCAxN3YyIi8%2BIDxwYXRoIGQ9Ik01IDE4SDMiLz48L3N2Zz4%3D)
+- `/config` : tout Nova dans une seule commande
+- L'accueil et les départs
+- Une protection contre les gros mots
+- Mon compte sur le site
+- Les codes promo
+
+![Amélioré](https://img.shields.io/badge/Am%C3%A9lior%C3%A9-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNy03IDcgNyIvPiA8cGF0aCBkPSJNMTIgMTlWNSIvPjwvc3ZnPg%3D%3D)
+- `/securite`, `/logs`, `/report` et `/sos`, refaits
+- `/sanctions` garde toutes les sanctions du serveur
+- L'IA répond en 1 à 3 secondes
+
+[Voir la page](https://nova.ezagroup.fr/nouveautes/EO4cgdhV3)
+
+## 25 octobre 2026 · Le site ouvre
+
+![Nouveau](https://img.shields.io/badge/Nouveau-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuOTM3IDE1LjVBMiAyIDAgMCAwIDguNSAxNC4wNjNsLTYuMTM1LTEuNTgyYS41LjUgMCAwIDEgMC0uOTYyTDguNSA5LjkzNkEyIDIgMCAwIDAgOS45MzcgOC41bDEuNTgyLTYuMTM1YS41LjUgMCAwIDEgLjk2MyAwTDE0LjA2MyA4LjVBMiAyIDAgMCAwIDE1LjUgOS45MzdsNi4xMzUgMS41ODFhLjUuNSAwIDAgMSAwIC45NjRMMTUuNSAxNC4wNjNhMiAyIDAgMCAwLTEuNDM3IDEuNDM3bC0xLjU4MiA2LjEzNWEuNS41IDAgMCAxLS45NjMgMHoiLz4gPHBhdGggZD0iTTIwIDN2NCIvPiA8cGF0aCBkPSJNMjIgNWgtNCIvPiA8cGF0aCBkPSJNNCAxN3YyIi8%2BIDxwYXRoIGQ9Ik01IDE4SDMiLz48L3N2Zz4%3D)
+- nova.ezagroup.fr, le site de Nova
+- Une page de documentation par fonction
+- La page Statut, avec les incidents
+- Toutes les commandes, avec une recherche
+
+![Amélioré](https://img.shields.io/badge/Am%C3%A9lior%C3%A9-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTUgMTIgNy03IDcgNyIvPiA8cGF0aCBkPSJNMTIgMTlWNSIvPjwvc3ZnPg%3D%3D)
+- La modération de l'IA, plus juste
+- `/don`, refait
+
+[Voir la page](https://nova.ezagroup.fr/nouveautes/x5023rYZ6)
+
+Ce journal garde ce qui se voit. Les petites corrections partent en continu, et [la page Version](https://nova.ezagroup.fr/version) montre les dernières.
 
 Avant ça : [l'histoire complète](projet/histoire.md).

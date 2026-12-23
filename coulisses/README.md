@@ -10,6 +10,7 @@ Comment chaque partie de Nova marche, avec des schémas. Le code reste privé, l
 |---|---|
 | [**Vue d'ensemble, musique et IA**](../guides/fonctionnement.md) | Que se passe-t-il quand je tape une commande ? |
 | [**Les mises à jour**](../projet/mises-a-jour.md) | Pourquoi Nova redémarre, et comment la musique revient |
+| [**Les technologies**](../projet/technologies.md) | Avec quoi chaque système est fait, et pourquoi ? |
 | [**La sécurité**](securite.md) | Que fait Nova pendant une attaque ? |
 | [**Les tickets**](tickets.md) | Qui répond, et quand ? |
 | [**Les coins**](economie.md) | Comment éviter la triche et les erreurs ? |

@@ -92,7 +92,7 @@ ezagroup/Nova (ce dépôt)
 
 <div align="center">
 
-[← Nova en chiffres](en-chiffres.md) · [Tout le dossier](README.md) · [Des mises à jour en continu →](mises-a-jour.md)
+[← Nova en chiffres](en-chiffres.md) · [Tout le dossier](README.md) · [Les technologies →](technologies.md)
 
 <sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

@@ -10,6 +10,7 @@ Nova vue de près : sa taille, son histoire, sa façon d'avancer. On essaie d'ê
 |---|---|
 | [**Nova en chiffres**](en-chiffres.md) | La taille réelle du projet, et comment on compte |
 | [**L'arborescence**](arborescence.md) | De quoi Nova est faite, partie par partie |
+| [**Les technologies**](technologies.md) | Ce que chaque système utilise, et pourquoi |
 | [**Des mises à jour en continu**](mises-a-jour.md) | Pourquoi il n'y a ni V1 ni V2 |
 | [**L'histoire de Nova**](histoire.md) | Du premier jour à aujourd'hui |
 | [**La feuille de route**](feuille-de-route.md) | Les idées de la communauté, et où elles en sont |

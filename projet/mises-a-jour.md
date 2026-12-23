@@ -65,7 +65,7 @@ Les sept reprises mesurées le matin du 23 décembre 2026, entre le moment où l
 
 <div align="center">
 
-[← L'arborescence](arborescence.md) · [Tout le dossier](README.md) · [L'histoire de Nova →](histoire.md)
+[← Les technologies](technologies.md) · [Tout le dossier](README.md) · [L'histoire de Nova →](histoire.md)
 
 <sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

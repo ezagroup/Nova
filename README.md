@@ -51,6 +51,7 @@ Avant, il fallait cinq bots pour tenir un serveur Discord : un pour la musique, 
 | Pour aller plus loin | |
 |---|---|
 | [**L'arborescence**](projet/arborescence.md) | De quoi Nova est faite, partie par partie |
+| [**Les technologies**](projet/technologies.md) | Ce que chaque système utilise, et pourquoi |
 | [**Les coulisses**](coulisses/README.md) | Comment marchent la musique, l'IA, la sécurité, les tickets, les coins et le site |
 | [**L'histoire**](projet/histoire.md) | Du premier jour à aujourd'hui |
 | [**La feuille de route**](projet/feuille-de-route.md) | Les idées de la communauté |

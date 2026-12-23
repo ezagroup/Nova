@@ -4,6 +4,10 @@
 
 **21 failles trouvées, 21 corrigées et en ligne.** Trois étaient graves. L'audit couvre le bot, le site, les paiements, l'IA, la base de données et les sauvegardes.
 
+- **Le point faible :** des droits mal vérifiés, dans près de la moitié des cas.
+- **Le point fort :** les paiements, les coins et la base de données ont résisté à toutes les attaques.
+- **Ce qui a changé :** les droits sont vérifiés à l'ouverture d'un panneau, puis à chaque clic, et des tests automatiques surveillent les failles principales.
+
 | | |
 |---|---|
 | **Date** | 23 décembre 2026 |
@@ -58,31 +62,33 @@ Nova est un bot Discord en français, avec son site. Le bot et le site forment u
 | Moyenne | Demande des conditions particulières, ou a un effet limité |
 | Faible | Abus mineur, ou risque surtout théorique |
 
-La colonne « Type » suit le [classement CWE](https://cwe.mitre.org/).
+### Les 21 failles et leur correction
+
+La colonne « Type » suit le [classement CWE](https://cwe.mitre.org/). Sous chaque faille, ce qui a été corrigé.
 
 | N° | Gravité | Partie | Faille | Type |
 |---|---|---|---|---|
-| 1 | **Grave** | Bot | Un membre pouvait lever la sanction de quelqu'un d'autre | CWE-862 |
-| 2 | **Grave** | Bot | Des commandes internes exécutaient du code, protégées par un seul contrôle | CWE-749 |
-| 3 | **Grave** | Bot | Des commandes internes agissaient sur tous les serveurs, sans l'accord du propriétaire | CWE-250 |
-| 4 | Moyenne | Bot | Les avertissements groupés ne vérifiaient pas les droits | CWE-862 |
-| 5 | Moyenne | Bot | Une image géante pouvait remplir la mémoire | CWE-770 |
-| 6 | Moyenne | Bot | Des liens étaient ouverts sans vérifier leur destination | CWE-918 |
-| 7 | Moyenne | Bot | Les demandes de support vocal pouvaient être traitées par n'importe quel membre | CWE-862 |
-| 8 | Moyenne | Bot | Les rôles automatiques pouvaient donner un rôle avec des pouvoirs | CWE-269 |
-| 9 | Moyenne | Site | La connexion pouvait renvoyer vers un autre site | CWE-601 |
-| 10 | Moyenne | Site | Il manquait des limites de demandes et des protections du navigateur | CWE-770, CWE-1021 |
-| 11 | Moyenne | Dépendances | La bibliothèque d'images avait des failles connues | CWE-1395 |
-| 12 | Faible | Bot | La couleur de Nova pouvait être changée sans droits, sur un serveur Premium | CWE-862 |
-| 13 | Faible | Bot | Des panneaux restés ouverts marchaient encore après une perte de droits | CWE-863 |
-| 14 | Faible | Bot | Deux messages simultanés contournaient le délai de l'IA | CWE-362 |
-| 15 | Faible | Bot | Les signalements de publicité n'avaient pas de limite | CWE-770 |
-| 16 | Faible | Bot | Un membre de l'équipe sans ce droit pouvait masquer un avis | CWE-863 |
-| 17 | Faible | Bot | Gérer un seul salon suffisait pour en verrouiller un autre | CWE-863 |
-| 18 | Faible | Bot | Un modérateur pouvait avertir quelqu'un de plus haut placé | CWE-863 |
-| 19 | Faible | Site | Les signalements n'avaient pas de limite | CWE-770 |
-| 20 | Faible | Site | La durée de comparaison du secret des votes donnait des indices | CWE-208 |
-| 21 | Faible | Site | La page des écoutes permettait de retrouver un serveur | CWE-200 |
+| 1 | **Grave** | Bot | Un membre pouvait lever la sanction de quelqu'un d'autre<br><sub>Droits vérifiés à l'ouverture et à chaque clic</sub> | CWE-862 |
+| 2 | **Grave** | Bot | Des commandes internes exécutaient du code, protégées par un seul contrôle<br><sub>Outils désactivés sur la version en ligne</sub> | CWE-749 |
+| 3 | **Grave** | Bot | Des commandes internes agissaient sur tous les serveurs, sans l'accord du propriétaire<br><sub>14 commandes désactivées, 10 limitées aux serveurs de l'équipe</sub> | CWE-250 |
+| 4 | Moyenne | Bot | Les avertissements groupés ne vérifiaient pas les droits<br><sub>Les droits sont vérifiés avant d'avertir</sub> | CWE-862 |
+| 5 | Moyenne | Bot | Une image géante pouvait remplir la mémoire<br><sub>La taille est lue avant l'ouverture, une image trop grande est refusée</sub> | CWE-770 |
+| 6 | Moyenne | Bot | Des liens étaient ouverts sans vérifier leur destination<br><sub>La destination est vérifiée, une machine privée est refusée</sub> | CWE-918 |
+| 7 | Moyenne | Bot | Les demandes de support vocal pouvaient être traitées par n'importe quel membre<br><sub>Réservé au rôle support choisi par les administrateurs, ou à la permission Discord</sub> | CWE-862 |
+| 8 | Moyenne | Bot | Les rôles automatiques pouvaient donner un rôle avec des pouvoirs<br><sub>Un rôle avec des pouvoirs n'est plus jamais donné seul</sub> | CWE-269 |
+| 9 | Moyenne | Site | La connexion pouvait renvoyer vers un autre site<br><sub>Le retour reste toujours sur le site de Nova</sub> | CWE-601 |
+| 10 | Moyenne | Site | Il manquait des limites de demandes et des protections du navigateur<br><sub>Limites par visiteur, et protections ajoutées sur toutes les pages</sub> | CWE-770, CWE-1021 |
+| 11 | Moyenne | Dépendances | La bibliothèque d'images avait des failles connues<br><sub>Bibliothèque mise à jour</sub> | CWE-1395 |
+| 12 | Faible | Bot | La couleur de Nova pouvait être changée sans droits, sur un serveur Premium<br><sub>Demande la permission de gérer le serveur</sub> | CWE-862 |
+| 13 | Faible | Bot | Des panneaux restés ouverts marchaient encore après une perte de droits<br><sub>Les droits sont vérifiés de nouveau au clic</sub> | CWE-863 |
+| 14 | Faible | Bot | Deux messages simultanés contournaient le délai de l'IA<br><sub>Un seul message passe à la fois, le suivant attend</sub> | CWE-362 |
+| 15 | Faible | Bot | Les signalements de publicité n'avaient pas de limite<br><sub>Un signalement par jour et par serveur, pour chaque membre</sub> | CWE-770 |
+| 16 | Faible | Bot | Un membre de l'équipe sans ce droit pouvait masquer un avis<br><sub>Le droit précis est demandé avant de masquer</sub> | CWE-863 |
+| 17 | Faible | Bot | Gérer un seul salon suffisait pour en verrouiller un autre<br><sub>Les droits sont vérifiés dans le salon visé</sub> | CWE-863 |
+| 18 | Faible | Bot | Un modérateur pouvait avertir quelqu'un de plus haut placé<br><sub>La hiérarchie des rôles est respectée</sub> | CWE-863 |
+| 19 | Faible | Site | Les signalements n'avaient pas de limite<br><sub>Limite par personne</sub> | CWE-770 |
+| 20 | Faible | Site | La durée de comparaison du secret des votes donnait des indices<br><sub>Comparaison en temps constant</sub> | CWE-208 |
+| 21 | Faible | Site | La page des écoutes permettait de retrouver un serveur<br><sub>Les identifiants changent à chaque démarrage et ne mènent plus à un serveur</sub> | CWE-200 |
 
 ## Les trois failles graves
 
@@ -174,7 +180,7 @@ La marche à suivre est dans [SECURITY.md](../SECURITY.md). Merci de ne pas ouvr
 
 <div align="center">
 
-[Accueil](../README.md) · [La sécurité, vue de l'intérieur](../coulisses/securite.md)
+[Accueil](../README.md) · [Audit de vitesse](vitesse-2026-12.md) · [La sécurité, vue de l'intérieur](../coulisses/securite.md)
 
 <sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

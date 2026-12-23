@@ -11,10 +11,14 @@ Nova vue de près : sa taille, son histoire, sa façon d'avancer. On essaie d'ê
 | [**Nova en chiffres**](en-chiffres.md) | La taille réelle du projet, et comment on compte |
 | [**L'arborescence**](arborescence.md) | De quoi Nova est faite, partie par partie |
 | [**Les technologies**](technologies.md) | Ce que chaque système utilise, et pourquoi |
+| [**Et si un service tombe ?**](services.md) | De qui Nova dépend, et ce qui prend la suite |
+| [**Une journée de Nova**](journee.md) | Ce qu'elle fait pendant que tu dors |
 | [**Des mises à jour en continu**](mises-a-jour.md) | Pourquoi il n'y a ni V1 ni V2 |
 | [**L'histoire de Nova**](histoire.md) | Du premier jour à aujourd'hui |
 | [**La feuille de route**](feuille-de-route.md) | Les idées de la communauté, et où elles en sont |
 | [**Les audits**](../audits/README.md) | La sécurité et la vitesse, testées et publiées |
+| [**Les pages de statut**](../statut/README.md) | Comment Nova est surveillée |
+| [**Aider Nova**](contribuer.md) | Sans écrire une ligne de code |
 | [**La galerie**](galerie.md) | Les écrans de Nova, dans Discord et sur le site |
 
 Pour savoir **comment ça marche** à l'intérieur : [les coulisses](../coulisses/README.md).

@@ -53,7 +53,10 @@ Avant, il fallait cinq bots pour tenir un serveur Discord : un pour la musique, 
 | [**L'arborescence**](projet/arborescence.md) | De quoi Nova est faite, partie par partie |
 | [**Les technologies**](projet/technologies.md) | Ce que chaque système utilise, et pourquoi |
 | [**Les audits**](audits/README.md) | La sécurité et la vitesse, testées et publiées |
-| [**Les coulisses**](coulisses/README.md) | Comment marchent la musique, l'IA, la sécurité, les tickets, les coins et le site |
+| [**Les coulisses**](coulisses/README.md) | Comment marchent la musique, l'IA, la voix, la sécurité, les tickets, les coins et le site |
+| [**Les pages de statut**](statut/README.md) | Savoir si Nova va bien, et comment elle est surveillée |
+| [**Et si un service tombe ?**](projet/services.md) | De qui Nova dépend, et ce qui prend la suite |
+| [**Aider Nova**](projet/contribuer.md) | Sans écrire une ligne de code |
 | [**L'histoire**](projet/histoire.md) | Du premier jour à aujourd'hui |
 | [**La feuille de route**](projet/feuille-de-route.md) | Les idées de la communauté |
 | [**La galerie**](projet/galerie.md) | Tous les écrans |

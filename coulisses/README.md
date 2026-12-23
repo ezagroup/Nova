@@ -11,6 +11,11 @@ Comment chaque partie de Nova marche, avec des schémas. Le code reste privé, l
 | [**Vue d'ensemble et IA**](../guides/fonctionnement.md) | Que se passe-t-il quand je tape une commande ? |
 | [**La musique**](musique.md) | Que se passe-t-il entre `/play` et le son ? |
 | [**Les serveurs Lavalink**](serveurs-lavalink.md) | Où sont les trois serveurs, et comment ils se remplacent ? |
+| [**Les pages de statut**](../statut/README.md) | Comment sait-on que Nova va bien ? |
+| [**L'IA**](ia.md) | Que se passe-t-il entre ta question et sa réponse ? |
+| [**La voix**](voix.md) | Comment Nova écoute, et comment elle parle ? |
+| [**Les données et les sauvegardes**](donnees.md) | Qu'est-ce qui est gardé, et combien de temps ? |
+| [**Les cartes et les boutons**](panneaux.md) | Que se passe-t-il quand je clique ? |
 | [**Les mises à jour**](../projet/mises-a-jour.md) | Pourquoi Nova redémarre, et comment la musique revient |
 | [**Les technologies**](../projet/technologies.md) | Avec quoi chaque système est fait, et pourquoi ? |
 | [**La sécurité**](securite.md) | Que fait Nova pendant une attaque ? |

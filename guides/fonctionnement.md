@@ -97,6 +97,8 @@ flowchart TB
 - **Sa mémoire est limitée** : tes derniers échanges avec elle, effacés au bout de 7 jours, et ce que tu lui demandes de retenir. Tu vois et effaces tout dans `/ia`.
 - **Si l'IA principale tarde ou est surchargée**, une autre prend le relais au bout de 4 secondes. Si tout tombe, ton message ne compte pas dans ta limite du jour.
 
+Tout le détail : [l'IA, de l'intérieur](../coulisses/ia.md).
+
 ## L'IA en vocal
 
 ```mermaid
@@ -113,7 +115,7 @@ flowchart LR
     class O ok
 ```
 
-Aucun son n'est enregistré par Nova. En mode normal, elle ne répond qu'aux phrases qui commencent par son nom.
+Tout le détail : [la voix, de l'intérieur](../coulisses/voix.md). Aucun son n'est enregistré par Nova. En mode normal, elle ne répond qu'aux phrases qui commencent par son nom.
 
 ## La sécurité
 
@@ -159,6 +161,8 @@ Avant chaque mise en ligne, **plus de 900 vérifications automatiques** passent 
 Nova est attaquée et chronométrée sur une copie, et les résultats sont publiés : [les audits](../audits/README.md).
 
 ## Les données
+
+Tout le détail : [les données et les sauvegardes](../coulisses/donnees.md).
 
 - **Tes cartes bancaires** : Nova ne les voit jamais. Le paiement se fait chez Stripe.
 - **Ton mot de passe Discord** : jamais demandé. La connexion au site passe par la page officielle de Discord.

@@ -34,7 +34,7 @@ Il lui faut les permissions « Se connecter » et « Parler ». Toi aussi, tu do
 <summary><b>La musique coupe ou ne se lance pas</b></summary>
 <br>
 
-Un seul titre pose problème ? Il est sûrement bloqué ou supprimé, essaie une autre version. Plus rien ne marche ? C'est plutôt un incident : regarde la page de statut.
+Un seul titre pose problème ? Il est sûrement bloqué ou supprimé, essaie une autre version. Plus rien ne marche ? C'est plutôt un incident : regarde la page de statut, ou suis [le dépannage](depannage-musique.md).
 
 </details>
 

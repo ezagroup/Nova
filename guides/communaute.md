@@ -15,6 +15,8 @@
 > [!NOTE]
 > C'est donnant-donnant : ta carte part chez les autres seulement si tu reçois aussi les leurs.
 
+Le détail, et des conseils pour ta fiche : [faire grandir son serveur](bump.md).
+
 ## Voter pour Nova
 
 `/vote` aide Nova à être connue. Tu gagnes des coins sur les serveurs que tu partages avec elle, et le double le week-end sur top.gg.

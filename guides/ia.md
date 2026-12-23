@@ -30,6 +30,8 @@ Tu vois tout, et tu effaces tout, dans `/ia`.
 
 <img src="../images/captures/ia-carte.png" alt="La carte /ia" width="380">
 
+Pour de meilleures réponses : [bien parler à l'IA](bien-parler-a-l-ia.md).
+
 Envie de lui parler à voix haute ? [C'est par ici](ia-vocale.md).
 
 > [!IMPORTANT]

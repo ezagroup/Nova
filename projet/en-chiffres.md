@@ -16,6 +16,7 @@ Compté le **23 décembre 2026**, directement dans le projet.
 | **Vérifications automatiques** | 982 | Lancées avant chaque mise en ligne |
 | **Commandes** | 86 | Celles ouvertes à tous et aux admins |
 | **Pages de documentation** | 39 | [Sur le site](https://nova.ezagroup.fr/docs) |
+| **Pages dans ce dépôt** | 75 | Guides, coulisses, statut, projet et audits |
 
 Le nombre de lignes a baissé d'environ 3 500 pendant le grand rangement du 23 décembre : du vieux code a été retiré.
 

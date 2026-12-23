@@ -12,7 +12,7 @@
 | **Nova Lavalink 2** | Virginie, États-Unis | [lavalink-2.ezagroup.org](https://lavalink-2.ezagroup.org) |
 | **Nova Lavalink 3** | Ohio, États-Unis | [lavalink-3.ezagroup.org](https://lavalink-3.ezagroup.org) |
 
-Les trois ensemble : [status-lavalink.ezagroup.org](https://status-lavalink.ezagroup.org).
+Les trois ensemble : [status-lavalink.ezagroup.org](https://status-lavalink.ezagroup.org). [Comment lire ces pages](../statut/serveurs-de-musique.md)
 
 ## Pourquoi trois, et à trois endroits ?
 
@@ -98,7 +98,7 @@ Ils reçoivent le titre à jouer et le salon vocal où l'envoyer. Ils ne reçoiv
 
 <div align="center">
 
-[← La musique](musique.md) · [Tout le dossier](README.md) · [Accueil →](../README.md)
+[← La musique](musique.md) · [Tout le dossier](README.md) · [L'IA, de l'intérieur →](ia.md)
 
 <sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

@@ -4,7 +4,8 @@
 
 | Ta situation | Où aller |
 |---|---|
-| **Nova ne répond plus du tout** | [La page de statut](https://nova.ezagroup.fr/status) |
+| **Nova ne répond plus du tout** | [Les pages de statut](statut/README.md) |
+| **La musique ne marche pas** | [Le dépannage](guides/depannage-musique.md) |
 | **Un problème courant** | [Les questions fréquentes](guides/faq.md) |
 | **Une question, un réglage** | `/support`, ou un ticket sur le [serveur support](https://discord.gg/rjuRmGbFrP) |
 | **Un bug** | `/report` dans Discord, ou [le formulaire](../../issues/new/choose) |

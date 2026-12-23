@@ -45,7 +45,7 @@ Nova is updated continuously, sometimes several times a day. Every change goes t
 
 The bot and the website are one Python program. Music runs on [three dedicated Lavalink servers](coulisses/serveurs-lavalink.md) that share the load and take over from each other, AI answers come from Google Gemini with Groq as a backup, data is stored in PostgreSQL, and payments are handled by Stripe. The website sits behind Cloudflare, and Better Stack watches everything from the outside.
 
-Diagrams (in French): [behind the scenes](coulisses/README.md) · [the project](projet/README.md) · [screenshots](projet/galerie.md)
+Diagrams (in French): [behind the scenes](coulisses/README.md) · [status pages](statut/README.md) · [the project](projet/README.md) · [screenshots](projet/galerie.md)
 
 ## Audited, in public
 

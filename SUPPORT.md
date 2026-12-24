@@ -11,6 +11,7 @@
 | **Un bug** | `/report` dans Discord, ou [le formulaire](../../issues/new/choose) |
 | **Un achat, un remboursement** | `/billing`, ou un ticket. **Jamais ici, c'est public** |
 | **Une urgence ou une faille** | `/sos`. Lis aussi [la page sécurité](SECURITY.md) |
+| **Envie de tester les nouveautés** | [Le programme bêta](beta/README.md) |
 | **Une idée** | `/suggestbot`, ou [la page des idées](https://nova.ezagroup.fr/idees) |
 | **Un membre de ton serveur te pose problème** | `/report` : ça part chez les modérateurs de **ton** serveur |
 

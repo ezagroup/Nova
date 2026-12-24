@@ -49,7 +49,7 @@ Diagrams (in French): [behind the scenes](coulisses/README.md) · [status pages]
 
 ## Audited, in public
 
-[How Nova is secured, topic by topic](securite/README.md) (in French). Every audit is published with its method, results and limits (in French): [21 security flaws found and fixed](audits/securite-2026-12/README.md) · [speed, measured under heavy load](audits/vitesse-2026-12/README.md) · [all audits](audits/README.md)
+[How Nova is secured, topic by topic](securite/README.md) (in French). Want to try new features first? [The beta program](beta/README.md) (in French) is open to everyone. Every audit is published with its method, results and limits (in French): [21 security flaws found and fixed](audits/securite-2026-12/README.md) · [speed, measured under heavy load](audits/vitesse-2026-12/README.md) · [all audits](audits/README.md)
 
 ## Is it open source?
 

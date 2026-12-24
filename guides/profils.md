@@ -29,6 +29,7 @@ Sur le site, un profil n'apparaît que si tu le publies toi-même, à partir de 
 | **Partenaire officiel** | Un serveur partenaire de Nova |
 | **Direction de Nova** | Un membre de la direction |
 | **Serveur de la semaine** | Mis en avant pendant sept jours |
+| **Bêta-testeur** | A testé au moins trois nouveautés avant leur sortie ([le programme](../beta/README.md)) |
 | **Donateur** | A fait un don à Nova |
 
 ## Demander Nova Verified

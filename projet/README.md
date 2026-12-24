@@ -18,6 +18,7 @@ Nova vue de près : sa taille, son histoire, sa façon d'avancer. On essaie d'ê
 | [**La feuille de route**](feuille-de-route.md) | Les idées de la communauté, et où elles en sont |
 | [**Les audits**](../audits/README.md) | La sécurité et la vitesse, testées et publiées |
 | [**Les pages de statut**](../statut/README.md) | Comment Nova est surveillée |
+| [**Le programme bêta**](../beta/README.md) | Essayer les nouveautés avant tout le monde |
 | [**Aider Nova**](contribuer.md) | Sans écrire une ligne de code |
 | [**La galerie**](galerie.md) | Les écrans de Nova, dans Discord et sur le site |
 

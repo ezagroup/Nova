@@ -86,6 +86,7 @@ ezagroup/Nova (ce dépôt)
 ├── guides/           Apprendre à utiliser Nova
 ├── coulisses/        Comprendre comment elle marche
 ├── securite/         Comment Nova est protégée, sujet par sujet
+├── beta/             Essayer les nouveautés avant tout le monde
 ├── audits/           Ce qui a été testé, trouvé et corrigé
 │   ├── securite-2026-12/   Le rapport, ses images et son PDF
 │   └── vitesse-2026-12/    Le rapport, ses images et son PDF

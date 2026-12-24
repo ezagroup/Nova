@@ -60,6 +60,7 @@ La musique sort de nos propres serveurs, à trois endroits :
 | [**Les coulisses**](coulisses/README.md) | Comment marchent la musique, l'IA, la voix, la sécurité, les tickets, les coins et le site |
 | [**Les pages de statut**](statut/README.md) | Savoir si Nova va bien, et comment elle est surveillée |
 | [**Et si un service tombe ?**](projet/services.md) | De qui Nova dépend, et ce qui prend la suite |
+| [**Le programme bêta**](beta/README.md) | Essayer les nouveautés avant tout le monde |
 | [**Aider Nova**](projet/contribuer.md) | Sans écrire une ligne de code |
 | [**L'histoire**](projet/histoire.md) | Du premier jour à aujourd'hui |
 | [**La feuille de route**](projet/feuille-de-route.md) | Les idées de la communauté |
@@ -202,6 +203,7 @@ Ces guides vont à l'essentiel. La référence, toujours à jour, c'est la [docu
 | **Poser une question** | Un ticket sur le [serveur support](https://discord.gg/rjuRmGbFrP) |
 | **Signaler un bug** | [Le formulaire de bug](../../issues/new/choose) |
 | **Proposer une idée** | [La page des idées](https://nova.ezagroup.fr/idees), où tout le monde vote |
+| **Essayer les nouveautés en premier** | [Le programme bêta](beta/README.md), ouvert à tous |
 | **Signaler une faille** | [Lis d'abord la page sécurité](SECURITY.md), jamais en public |
 | **Vérifier un membre de l'équipe** | [Reconnaître la vraie équipe](guides/arnaques.md) |
 | **Parler d'un paiement** | Un ticket sur le serveur support, jamais ici |

@@ -29,6 +29,12 @@ Pour une page GitHub :
 [![Propulsé par Nova](https://raw.githubusercontent.com/ezagroup/Nova/main/marque/badge-couleur.png)](https://nova.ezagroup.fr)
 ```
 
+## Le badge « Partenaire de Nova »
+
+<img src="badge-partenaire-couleur.png" height="44" alt="Partenaire de Nova">
+
+Pour les serveurs et les bots partenaires qui ont un site. [Le code à copier, et quoi dire à ton IA](partenaire.md)
+
 ## Le badge « Propulsé par Nova Lavalink »
 
 <img src="badge-lavalink-couleur.png" height="44" alt="Propulsé par Nova Lavalink">

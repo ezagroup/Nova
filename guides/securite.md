@@ -32,6 +32,9 @@ Tape `/securite`, puis **Tout protéger**. Les réglages conseillés s'activent 
 
 <img src="../images/captures/securite.png" alt="Les réglages de sécurité" width="760">
 
+> [!TIP]
+> Une liste à cocher pour ne rien oublier : [Protéger ton serveur](../securite/ton-serveur.md).
+
 ## Ton serveur est attaqué ?
 
 <img src="../images/captures/raid.png" alt="Une alerte pendant un raid" width="560">

@@ -22,6 +22,10 @@ Merci de prendre le temps de nous prévenir. **N'ouvre pas de signalement public
 - Ne ralentis pas Nova et ne la fais pas tomber.
 - Laisse-nous le temps de corriger avant d'en parler.
 
+## Comment Nova est protégée
+
+[Le dossier de sécurité](securite/README.md) explique chaque protection en 20 pages courtes, et dit aussi ce qu'elle ne peut pas faire.
+
 ## Les audits publiés
 
 | Audit | Résultat | PDF |

@@ -85,6 +85,7 @@ ezagroup/Nova (ce dépôt)
 ├── CHANGELOG.md      Les grandes mises à jour
 ├── guides/           Apprendre à utiliser Nova
 ├── coulisses/        Comprendre comment elle marche
+├── securite/         Comment Nova est protégée, sujet par sujet
 ├── audits/           Ce qui a été testé, trouvé et corrigé
 │   ├── securite-2026-12/   Le rapport, ses images et son PDF
 │   └── vitesse-2026-12/    Le rapport, ses images et son PDF

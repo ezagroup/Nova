@@ -44,7 +44,7 @@ flowchart LR
 | [**Devenir bêta-testeur**](devenir-testeur.md) | Trois questions, et une réponse en message privé |
 | [**Un test, du début à la fin**](un-test.md) | Ce que tu reçois, ce que tu fais, ce que tu réponds |
 | [**Écrire un bon retour**](bon-retour.md) | La différence entre deviner et corriger |
-| [**Ce qui est testé en premier**](en-test.md) | /playrecent : rejouer ses dernières musiques |
+| [**Ce qui est testé en premier**](en-test.md) | Trois nouveautés, une à la fois |
 | [**Après le test**](apres-le-test.md) | Le bilan, et une décision prise par des personnes |
 | [**Le badge et ta place**](badge-et-place.md) | Aider compte plus que s'inscrire |
 | [**Tes données de testeur**](donnees.md) | Ce qui est gardé, combien de temps, et qui le voit |

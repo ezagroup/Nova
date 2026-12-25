@@ -36,7 +36,7 @@ Elle le dit, avec la raison : un rôle trop haut, une permission manquante. Une 
 
 <div align="center">
 
-[← Quand un admin est piraté](compte-pirate.md) · [Tout le dossier](README.md) · [Les liens et les images →](liens-et-images.md)
+[← Quand un bot est piraté](bots.md) · [Tout le dossier](README.md) · [Les liens et les images →](liens-et-images.md)
 
 <sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

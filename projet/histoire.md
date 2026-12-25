@@ -48,6 +48,8 @@ En moins d'une semaine, plus de 130 mises à jour.
 - **23 décembre, le soir** : un [troisième serveur de musique](../coulisses/serveurs-lavalink.md), et l'emplacement de chacun affiché en direct.
 - **23 décembre, le soir** : nos serveurs de musique ont leur [logo et leur page officielle](../marque/nova-lavalink.md).
 - **24 décembre** : [un nouveau visage](https://nova.ezagroup.fr/nouveautes/Comete26D) pour Nova, choisi par un vote ouvert sur tous les serveurs. Le site est refait page par page, et [le programme bêta](../beta/README.md) ouvre ses 20 places.
+- **24 décembre, le soir** : [les 7 cadeaux de Nova](https://nova.ezagroup.fr/cadeaux), un tirage au sort par jour jusqu'au 31 décembre.
+- **25 décembre** : Nova [prévient quand un bot bannit en masse](https://nova.ezagroup.fr/nouveautes/Bots25Dec).
 
 ---
 

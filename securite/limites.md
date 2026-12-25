@@ -27,7 +27,7 @@ Garder le code privé **n'est pas une protection** : l'audit a été fait avec u
 
 ## Ce que ces pages valent
 
-Elles décrivent Nova au 24 décembre 2026. Elles expliquent le fonctionnement, elles ne garantissent pas l'absence de faille. Tu as vu une erreur ? [Dis-le-nous](faille.md).
+Elles décrivent Nova au 25 décembre 2026. Elles expliquent le fonctionnement, elles ne garantissent pas l'absence de faille. Tu as vu une erreur ? [Dis-le-nous](faille.md).
 
 ---
 

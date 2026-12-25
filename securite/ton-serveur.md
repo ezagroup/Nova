@@ -24,9 +24,11 @@ Nova fait sa part. Voici la tienne, du plus important au moins urgent.
 - [ ] Active `/logs`, pour savoir qui a fait quoi.
 - [ ] Donne à Nova la permission **Voir les logs du serveur**. Sans elle, elle ne sait pas qui a agi.
 
-## Les personnes de confiance
+## Les personnes et les bots de confiance
 
-Elles ne sont pas surveillées par l'anti-destruction. Mets-en le moins possible, et seulement des gens dont le compte a la double authentification.
+Les personnes de confiance ne sont pas surveillées par l'anti-destruction. Mets-en le moins possible, et seulement des gens dont le compte a la double authentification.
+
+Pour un bot, attends d'en avoir besoin : quand il va refaire tes salons, par exemple. Ajoute-le juste avant, puis retire-le. S'il bannit en masse, tu es prévenu quand même : [Quand un bot est piraté](bots.md).
 
 ## Avec ton équipe
 

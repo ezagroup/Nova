@@ -46,7 +46,7 @@ Un compte volé commence souvent par couper les protections. Alors :
 
 <div align="center">
 
-[← Pendant un raid](raids.md) · [Tout le dossier](README.md) · [Les messages dangereux →](messages.md)
+[← Pendant un raid](raids.md) · [Tout le dossier](README.md) · [Quand un bot est piraté →](bots.md)
 
 <sub><a href="https://nova.ezagroup.fr">Site</a> · <a href="https://nova.ezagroup.fr/status">Statut en direct</a> · <a href="https://discord.gg/rjuRmGbFrP">Serveur support</a></sub>
 

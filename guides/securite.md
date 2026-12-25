@@ -13,7 +13,7 @@ Tape `/securite`, puis **Tout protéger**. Les réglages conseillés s'activent 
 | Protection | Ce qu'elle surveille |
 |---|---|
 | **Anti-raid** | Trop d'arrivées d'un coup |
-| **Anti-destruction** | Salons, rôles ou membres supprimés en masse |
+| **Anti-destruction** | Salons, rôles ou membres supprimés en masse, et les bots qui bannissent trop de monde |
 | **Anti-bot** | Un bot ajouté par quelqu'un qui n'a pas à le faire |
 | **Comptes récents** | Un compte Discord créé il y a peu |
 | **Allers-retours** | Quelqu'un qui arrive et repart en boucle |
@@ -34,6 +34,12 @@ Tape `/securite`, puis **Tout protéger**. Les réglages conseillés s'activent 
 
 > [!TIP]
 > Une liste à cocher pour ne rien oublier : [Protéger ton serveur](../securite/ton-serveur.md).
+
+## Un bot refait ton serveur ?
+
+Dis-le à Nova **avant** de le lancer : `/securite`, puis **Confiance**, et choisis le bot. Sinon, elle voit des salons supprimés à la chaîne et croit à une attaque.
+
+Un bot de confiance reste surveillé sur un point : s'il bannit beaucoup de monde d'un coup, Nova te prévient. [Quand un bot est piraté](../securite/bots.md)
 
 ## Ton serveur est attaqué ?
 

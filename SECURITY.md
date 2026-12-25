@@ -24,7 +24,7 @@ Merci de prendre le temps de nous prévenir. **N'ouvre pas de signalement public
 
 ## Comment Nova est protégée
 
-[Le dossier de sécurité](securite/README.md) explique chaque protection en 20 pages courtes, et dit aussi ce qu'elle ne peut pas faire.
+[Le dossier de sécurité](securite/README.md) explique chaque protection en 21 pages courtes, et dit aussi ce qu'elle ne peut pas faire.
 
 ## Les audits publiés
 

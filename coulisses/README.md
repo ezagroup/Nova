@@ -19,7 +19,7 @@ Comment chaque partie de Nova marche, avec des schémas. Le code reste privé, l
 | [**Les mises à jour**](../projet/mises-a-jour.md) | Pourquoi Nova redémarre, et comment la musique revient |
 | [**Les technologies**](../projet/technologies.md) | Avec quoi chaque système est fait, et pourquoi ? |
 | [**La sécurité**](securite.md) | Que fait Nova pendant une attaque ? |
-| [**Le dossier de sécurité**](../securite/README.md) | Comment chaque partie est protégée, en 20 pages ? |
+| [**Le dossier de sécurité**](../securite/README.md) | Comment chaque partie est protégée, en 21 pages ? |
 | [**Les audits**](../audits/README.md) | Comment Nova est testée, et avec quels résultats ? |
 | [**L'audit de sécurité**](../audits/securite-2026-12/README.md) | Quelles failles ont été trouvées, et corrigées ? |
 | [**L'audit de vitesse**](../audits/vitesse-2026-12/README.md) | Combien de temps Nova met à répondre, et combien elle peut encaisser ? |

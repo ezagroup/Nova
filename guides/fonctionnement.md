@@ -140,6 +140,7 @@ flowchart TB
 - **Rien ne s'active sans un admin.**
 - **Dans le doute, Nova prévient** au lieu de punir.
 - **Même un admin est surveillé** contre la destruction, car son compte peut être piraté. Seuls le propriétaire et ses personnes de confiance ne le sont pas.
+- **Un bot qui bannit en masse est signalé**, même s'il est de confiance. [Comment ça marche](../securite/bots.md)
 
 Les réglages exacts qui déclenchent une protection ne sont pas écrits ici : ça aiderait surtout ceux qui attaquent.
 

@@ -82,7 +82,7 @@ Nova a été attaquée et chronométrée sur une copie en décembre 2026. Les de
 </table>
 </div>
 
-**[Comment Nova est sécurisée, en 20 pages](securite/README.md)** · [Tous les audits](audits/README.md) · [PDF sécurité](audits/securite-2026-12/audit-securite-nova-2026-12.pdf) · [PDF vitesse](audits/vitesse-2026-12/audit-vitesse-nova-2026-12.pdf) · [Signaler une faille](SECURITY.md)
+**[Comment Nova est sécurisée, en 21 pages](securite/README.md)** · [Tous les audits](audits/README.md) · [PDF sécurité](audits/securite-2026-12/audit-securite-nova-2026-12.pdf) · [PDF vitesse](audits/vitesse-2026-12/audit-vitesse-nova-2026-12.pdf) · [Signaler une faille](SECURITY.md)
 
 <br>
 

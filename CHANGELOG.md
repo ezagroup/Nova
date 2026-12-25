@@ -11,7 +11,7 @@ Les grandes mises à jour de Nova. Le détail, avec les images et les démonstra
 ## 25 décembre 2026 · Un bot aussi peut être piraté
 
 ![Nouveau](https://img.shields.io/badge/Nouveau-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTkuOTM3IDE1LjVBMiAyIDAgMCAwIDguNSAxNC4wNjNsLTYuMTM1LTEuNTgyYS41LjUgMCAwIDEgMC0uOTYyTDguNSA5LjkzNkEyIDIgMCAwIDAgOS45MzcgOC41bDEuNTgyLTYuMTM1YS41LjUgMCAwIDEgLjk2MyAwTDE0LjA2MyA4LjVBMiAyIDAgMCAwIDE1LjUgOS45MzdsNi4xMzUgMS41ODFhLjUuNSAwIDAgMSAwIC45NjRMMTUuNSAxNC4wNjNhMiAyIDAgMCAwLTEuNDM3IDEuNDM3bC0xLjU4MiA2LjEzNWEuNS41IDAgMCAxLS45NjMgMHoiLz4gPHBhdGggZD0iTTIwIDN2NCIvPiA8cGF0aCBkPSJNMjIgNWgtNCIvPiA8cGF0aCBkPSJNNCAxN3YyIi8%2BIDxwYXRoIGQ9Ik01IDE4SDMiLz48L3N2Zz4%3D)
-- Nova prévient quand un bot bannit beaucoup de monde d'un coup, même un bot de confiance. Elle ne le punit pas : [comment ça marche](securite/bots.md)
+- Nova prévient quand un bot bannit beaucoup de monde d'un coup, même un bot de confiance. S'il n'est pas de confiance, elle l'exclut une heure : [comment ça marche](securite/bots.md)
 - Un menu rien que pour les bots de confiance, dans `/securite`
 - [Les 7 cadeaux de Nova](https://nova.ezagroup.fr/cadeaux) : un tirage au sort par jour, du 25 au 31 décembre
 - [Premium Perso](https://nova.ezagroup.fr/offres) existe aussi à l'année
@@ -24,7 +24,7 @@ Les grandes mises à jour de Nova. Le détail, avec les images et les démonstra
 ![Corrigé](https://img.shields.io/badge/Corrig%C3%A9-c98a12?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE0LjcgNi4zYTEgMSAwIDAgMCAwIDEuNGwxLjYgMS42YTEgMSAwIDAgMCAxLjQgMGwzLjc3LTMuNzdhNiA2IDAgMCAxLTcuOTQgNy45NGwtNi45MSA2LjkxYTIuMTIgMi4xMiAwIDAgMS0zLTNsNi45MS02LjkxYTYgNiAwIDAgMSA3Ljk0LTcuOTRsLTMuNzYgMy43NnoiLz48L3N2Zz4%3D)
 - Après une micro-coupure, les salons ouverts 24 h/24 retrouvent leur musique
 
-[Voir la page](https://nova.ezagroup.fr/nouveautes/Bots25Dec)
+[Voir la page](https://nova.ezagroup.fr/nouveautes/Bots25Dec) · [Ce qu'on a changé après réflexion](https://nova.ezagroup.fr/nouveautes/BotsPause)
 
 ## 24 décembre 2026 · Un nouveau visage, et des bêta-testeurs
 
